@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28 22:09",
+  "updatedAt": "2026-11-29 05:59",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -8,13 +8,6 @@
       "ticker": "AAPL",
       "name": "애플",
       "items": [
-        {
-          "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-          "summary": "Lawsuit also alleging pressure on hardware suppliers comes after Apple sued OpenAI for allegedly poaching employeesOpenAI sued Apple on Friday, accusing the company of ⁠stealing its trade secrets ​and discouraging hardware suppliers from working on future OpenAI devices.The suit, filed in northern California federal court, comes after Apple sued OpenAI for allegedly poaching its employees to gain ",
-          "link": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets",
-          "publishedAt": "2026-11-28 08:28",
-          "outlet": "The Guardian Business"
-        },
         {
           "title": "OpenAI Countersues Apple In Trade Secrets Battle - The Information",
           "summary": "OpenAI Countersues Apple In Trade Secrets Battle  The Information",
@@ -36,11 +29,25 @@
       "name": "알파벳 A",
       "items": [
         {
-          "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
-          "summary": "",
-          "link": "https://www.investing.com/news/stock-market-news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex-5054241",
-          "publishedAt": "2026-11-28 18:24",
-          "outlet": "Investing.com"
+          "title": "Google Tightens Its Grip on Gmail Data - The Information",
+          "summary": "Google Tightens Its Grip on Gmail Data  The Information",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTWNQN2MzT0RrYWVCc3FGQjJMNkFhMkM3SmpJek9mOW9FWF96b2lQdW5Td1NQdV92a1RSRUFCekdhdnBmQ1dmZ0RyUTV1SlVUV0g1OW0xcEpxWGRZS3ZPS3I1bjMwZzk0LWFJcG1uVEQ3MVpERy0wYmtGcXo2N09DN3gweW1pT1BwUmJ6UTFRWXhoMzk4Rjd2ZlhhNXE?oc=5",
+          "publishedAt": "2026-11-29 00:00",
+          "outlet": "The Information"
+        },
+        {
+          "title": "Musk says Google is interested in renting more computing capacity from SpaceX - Reuters",
+          "summary": "Musk says Google is interested in renting more computing capacity from SpaceX  Reuters",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYVpCZ09wSmxscjVrdGlzSlp3RkN6bXBWY1dmaTlWcUFMamp2MVVDLXRGSG5PakRfT1ZJYUI1dWVtbHlKZXVFMlZ0N3doYVBScXBObXVMeEEwTGxpdWVWWjhNN1hjZXUtZ01WdHBZOGpSZDh4bHFIUjdqSW0zc2lXMHdEMXNCZE83WFQ4bUczTS1HWGdQRFdNU2Y1OGtFQVpySnFGSkdzYnNTSHFxSzFSYW5WSmhveTk4RHliaDRNV1l1ZDVDZHRj?oc=5",
+          "publishedAt": "2026-11-28 23:41",
+          "outlet": "Reuters Business (via Google News)"
+        },
+        {
+          "title": "Rumors swirl that AI models have already cracked math secrets too dangerous to publish",
+          "summary": "AI's rampage through the frontiers of mathematics is stoking exhilaration — and dread — at the prospect of machines solving the most consequential problem in the history of computer science.Why it matters: Much of modern encryption, which safeguards everything from global financial transactions to nuclear secrets, hinges on certain math problems being extraordinarily difficult to solve.If AI were ",
+          "link": "https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np",
+          "publishedAt": "2026-11-28 22:34",
+          "outlet": "Axios"
         },
         {
           "title": "Cookbook GPT: When AI becomes a Thanksgiving sous-chef",
