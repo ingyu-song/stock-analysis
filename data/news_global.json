@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 19:33",
+  "updatedAt": "2026-11-30 04:21",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -29,6 +29,13 @@
       "name": "알파벳 A",
       "items": [
         {
+          "title": "‘I watch YouTube for six hours then go home’: the ‘quiet quitters’ skiving off work – but still getting paid",
+          "summary": "Some do it to punish their bosses, others because their jobs are no longer rewarding. A few just want more time for household chores. But how do the growing number of slackers get away with it? And what about the poor mugs left working even harder?‘Tomorrow’s going to be a great day,” my friend Nina announced, scrolling through her Google calendar app. We were having an after-work drink and the st",
+          "link": "https://www.theguardian.com/lifeandstyle/2026/nov/29/i-watch-youtube-for-six-hours-then-go-home-the-quiet-quitters-skiving-off-work-but-still-getting-paid",
+          "publishedAt": "2026-11-29 23:00",
+          "outlet": "The Guardian Business"
+        },
+        {
           "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
           "summary": "Kavukcuoglu  tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI",
           "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
@@ -43,13 +50,6 @@
           "outlet": "The Information"
         },
         {
-          "title": "Musk says Google is interested in renting more computing capacity from SpaceX - Reuters",
-          "summary": "Musk says Google is interested in renting more computing capacity from SpaceX  Reuters",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYVpCZ09wSmxscjVrdGlzSlp3RkN6bXBWY1dmaTlWcUFMamp2MVVDLXRGSG5PakRfT1ZJYUI1dWVtbHlKZXVFMlZ0N3doYVBScXBObXVMeEEwTGxpdWVWWjhNN1hjZXUtZ01WdHBZOGpSZDh4bHFIUjdqSW0zc2lXMHdEMXNCZE83WFQ4bUczTS1HWGdQRFdNU2Y1OGtFQVpySnFGSkdzYnNTSHFxSzFSYW5WSmhveTk4RHliaDRNV1l1ZDVDZHRj?oc=5",
-          "publishedAt": "2026-11-28 23:41",
-          "outlet": "Reuters Business (via Google News)"
-        },
-        {
           "title": "Rumors swirl that AI models have already cracked math secrets too dangerous to publish",
           "summary": "AI's rampage through the frontiers of mathematics is stoking exhilaration — and dread — at the prospect of machines solving the most consequential problem in the history of computer science.Why it matters: Much of modern encryption, which safeguards everything from global financial transactions to nuclear secrets, hinges on certain math problems being extraordinarily difficult to solve.If AI were ",
           "link": "https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np",
@@ -62,6 +62,19 @@
           "link": "https://www.axios.com/2026/11/26/ai-thanksgiving-meals-chefs",
           "publishedAt": "2026-11-26 20:00",
           "outlet": "Axios"
+        }
+      ]
+    },
+    {
+      "ticker": "MC.PA",
+      "name": "LVMH 모에헤네시",
+      "items": [
+        {
+          "title": "Louis Vuitton Said to Plan China Chief Change After Sales Plunge - Bloomberg",
+          "summary": "Louis Vuitton Said to Plan China Chief Change After Sales Plunge  Bloomberg",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRWJqOU9mblV5c3ZRQkRoVk1NNjdmVDBEVUkxWnhNc1FZX3NROXlYQzg4Szd1Vi13bzhnZ0VUSjVKNjNweEFvbzlrall0MkNoay1fMlowMDJmcU1MUVdyMGFWVkJwVEhLdUEwRHVEMGFELWZ6bXpDWEpIZnBteGlrNjNuVjhveThYeWk0aV91SGp4Wm0tUWVhd3N4QUg4cl9yczBpM0tfN2FvaVUyMGR6cU5pUzR2QQ?oc=5",
+          "publishedAt": "2026-11-29 22:22",
+          "outlet": "Bloomberg (via Google News)"
         }
       ]
     }
