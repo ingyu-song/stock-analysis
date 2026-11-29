@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 11:12",
+  "updatedAt": "2026-11-29 19:33",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -28,6 +28,13 @@
       "ticker": "GOOGL",
       "name": "알파벳 A",
       "items": [
+        {
+          "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+          "summary": "Kavukcuoglu  tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI",
+          "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
+          "publishedAt": "2026-11-29 14:00",
+          "outlet": "Financial Times"
+        },
         {
           "title": "Google Tightens Its Grip on Gmail Data - The Information",
           "summary": "Google Tightens Its Grip on Gmail Data  The Information",
