@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 05:59",
+  "updatedAt": "2026-11-29 11:12",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -55,19 +55,6 @@
           "link": "https://www.axios.com/2026/11/26/ai-thanksgiving-meals-chefs",
           "publishedAt": "2026-11-26 20:00",
           "outlet": "Axios"
-        }
-      ]
-    },
-    {
-      "ticker": "MC.PA",
-      "name": "LVMH 모에헤네시",
-      "items": [
-        {
-          "title": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
-          "summary": "Bernard Arnault’s children – described as ‘modern-day French royals’ – are subject of rivalry rumours over who will succeed himThey are France’s richest family, leading the world’s biggest luxury goods empire, dressed in matching Dior suits – a clan so powerful they have been described as modern-day French royals.But in recent months, the family dynasty of Bernard Arnault, 77, the billionaire head",
-          "link": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
-          "publishedAt": "2026-11-28 14:00",
-          "outlet": "The Guardian Business"
         }
       ]
     }
