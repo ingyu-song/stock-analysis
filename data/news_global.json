@@ -1,46 +1,26 @@
 {
-  "updatedAt": "2026-11-30 10:58",
+  "updatedAt": "2026-11-30 20:45",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
   "coverage": [
     {
-      "ticker": "AAPL",
-      "name": "애플",
-      "items": [
-        {
-          "title": "OpenAI Countersues Apple In Trade Secrets Battle - The Information",
-          "summary": "OpenAI Countersues Apple In Trade Secrets Battle  The Information",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWElkVUZWcHdsdnJUVHBvd0ZzeTNRbGhQeUM5ZnJzbGdQQzVCYTNIcFdMQzZYNTZ5Z2VTUmlqUUtFdjV4a2NBRXNuVVJCV0xCTmwxVU5xejMxZDllaktNSkx4YTNQVE5EQVM3eHMyM3Nnb3Q5NTZmZ0hZTjZlUVE1VDc5aXRBTkFMWE9tazMxaw?oc=5",
-          "publishedAt": "2026-11-28 04:06",
-          "outlet": "The Information"
-        },
-        {
-          "title": "Apple Pulls MiniMax Chatbot from App Store After Report of Sexualized Content - The Information",
-          "summary": "Apple Pulls MiniMax Chatbot from App Store After Report of Sexualized Content  The Information",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnBvSkttSHlvMkQ2bmlGZXllMkJ2WnU4d2tUQ3J3TGl1SEZRWFMxV01HOTJEcTNCRkNqV010NUNlNEoyb1RWTjZrU2d1MDBDYm5nXzlIOU5JcmxIa3p1MDM5MEhmWlQ3M1Flc1JRVEFqZ1gyQmt3MUZ6RmxwVmtWMWNfOHNCWk5iMV9HWGgyUFZWZUJEaWgwcmlMOFJTZlhkbXNSblA4bw?oc=5",
-          "publishedAt": "2026-11-27 19:27",
-          "outlet": "The Information"
-        }
-      ]
-    },
-    {
       "ticker": "GOOGL",
       "name": "알파벳 A",
       "items": [
         {
-          "title": "‘I watch YouTube for six hours then go home’: the ‘quiet quitters’ skiving off work – but still getting paid",
-          "summary": "Some do it to punish their bosses, others because their jobs are no longer rewarding. A few just want more time for household chores. But how do the growing number of slackers get away with it? And what about the poor mugs left working even harder?‘Tomorrow’s going to be a great day,” my friend Nina announced, scrolling through her Google calendar app. We were having an after-work drink and the st",
-          "link": "https://www.theguardian.com/lifeandstyle/2026/nov/29/i-watch-youtube-for-six-hours-then-go-home-the-quiet-quitters-skiving-off-work-but-still-getting-paid",
-          "publishedAt": "2026-11-29 23:00",
-          "outlet": "The Guardian Business"
+          "title": "Amazon's AWS adds tools to Quick productivity software to rival Google, Microsoft - Reuters",
+          "summary": "Amazon's AWS adds tools to Quick productivity software to rival Google, Microsoft  Reuters",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaTEwUlNhMzc5cXBFWnVXMGROaFE2WFhrUHhreDNuR0hfSnotY05ZUnVjNjh1LU9aWXUycDg1WmpDLS1ZanRHbHFUbDc3T1oyT0ZaeFk5cVdycU5nN281Y09aUkVtdklqMkpXWlBjMjhvZXJrLTJfdWxpaG5ra2RaRW84X0lGODdrTEpoLVg1U3pmT2pBN1cwM0Z6QVA0VEp1dXc4YzFHblRMWnFrR1FJaW0wOXNuN2Q4a0M2YXRnYXNxYXRXUGRYU1BvRENQYlk?oc=5",
+          "publishedAt": "2026-11-30 17:05",
+          "outlet": "Reuters Business (via Google News)"
         },
         {
-          "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
-          "summary": "Kavukcuoglu  tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI",
-          "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
-          "publishedAt": "2026-11-29 14:00",
-          "outlet": "Financial Times"
+          "title": "Tech companies reckon London’s the perfect testing ground for ‘driverless’ cars. Tell that to my mate Pete | Christian Wolmar",
+          "summary": "His nerve-racking ride showed why automated taxis are being pulled from US freeways. Yet plans for the capital’s labyrinthine streets are still forging aheadOver the past 20 years, tens of billions of dollars have been spent on developing driverless cars. Despite this, autonomous vehicles, as they should be known, have just failed the very basic test of being able to drive on motorways without hum",
+          "link": "https://www.theguardian.com/commentisfree/2026/nov/30/tech-companies-london-driverless-cars-automated-taxis",
+          "publishedAt": "2026-11-30 15:00",
+          "outlet": "The Guardian Business"
         },
         {
           "title": "Google Tightens Its Grip on Gmail Data - The Information",
