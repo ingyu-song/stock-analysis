@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-28 13:03",
+  "updatedAt": "2026-11-30 19:46",
   "note": "내 커버리지 — 보유 중이거나 보유했던 단일 종목 + 직접 지정한 종목. ETF는 제외.",
   "names": [
     {
       "ticker": "278470.KS",
       "name": "에이피알",
       "currency": "KRW",
-      "price": 299500.0,
-      "prevClose": 299000.0,
+      "price": 306500.0,
+      "prevClose": 301500.0,
       "newsQuery": "에이피알 메디큐브",
       "newsMatch": [
         "에이피알",
@@ -24,7 +24,7 @@
       "name": "애플",
       "currency": "USD",
       "price": 358.54,
-      "prevClose": 355.0,
+      "prevClose": 359.2894,
       "newsQuery": "애플 AAPL",
       "newsMatch": [
         "애플",
@@ -41,7 +41,7 @@
       "name": "알파벳 A",
       "currency": "USD",
       "price": 274.96,
-      "prevClose": 274.45,
+      "prevClose": 275.9532,
       "newsQuery": "구글 알파벳 주가",
       "newsMatch": [
         "알파벳",
@@ -60,7 +60,7 @@
       "name": "코인베이스 글로벌",
       "currency": "USD",
       "price": 107.04,
-      "prevClose": 106.2462,
+      "prevClose": 107.64,
       "newsQuery": "코인베이스 COIN",
       "newsMatch": [
         "코인베이스",
@@ -77,7 +77,7 @@
       "name": "서클 인터넷 그룹",
       "currency": "USD",
       "price": 49.29,
-      "prevClose": 48.81,
+      "prevClose": 49.53,
       "newsQuery": "서클 CRCL",
       "newsMatch": [
         "서클",
@@ -94,7 +94,7 @@
       "name": "크라우드스트라이크",
       "currency": "USD",
       "price": 217.2,
-      "prevClose": 209.83,
+      "prevClose": 217.1312,
       "newsQuery": "크라우드스트라이크",
       "newsMatch": [
         "크라우드스트라이크",
@@ -110,7 +110,7 @@
       "name": "팰로 앨토 네트웍스",
       "currency": "USD",
       "price": 366.76,
-      "prevClose": 341.49,
+      "prevClose": 367.88,
       "newsQuery": "팔로알토네트웍스",
       "newsMatch": [
         "팔로알토",
@@ -129,7 +129,7 @@
       "name": "프록터 앤드 갬블",
       "currency": "USD",
       "price": 172.86,
-      "prevClose": 173.55,
+      "prevClose": 173.3,
       "newsQuery": "프록터앤드갬블 PG",
       "newsMatch": [
         "프록터",
@@ -147,8 +147,8 @@
       "ticker": "MC.PA",
       "name": "LVMH 모에헤네시",
       "currency": "EUR",
-      "price": 400.95,
-      "prevClose": 401.75,
+      "price": 396.25,
+      "prevClose": 401.9,
       "newsQuery": "LVMH 주가",
       "newsMatch": [
         "LVMH",
@@ -165,7 +165,7 @@
       "name": "인텔",
       "currency": "USD",
       "price": 57.4,
-      "prevClose": 54.3408,
+      "prevClose": 57.05,
       "newsQuery": "인텔 INTC",
       "newsMatch": [
         "인텔",
@@ -182,7 +182,7 @@
       "name": "코닝",
       "currency": "USD",
       "price": 105.08,
-      "prevClose": 100.8086,
+      "prevClose": 104.84,
       "newsQuery": "코닝",
       "newsMatch": [
         "코닝",
@@ -199,7 +199,7 @@
       "name": "소니",
       "currency": "USD",
       "price": 27.97,
-      "prevClose": 28.5,
+      "prevClose": 27.827,
       "newsQuery": "소니 SONY",
       "newsMatch": [
         "소니",
@@ -215,8 +215,8 @@
       "ticker": "080220.KQ",
       "name": "제주반도체",
       "currency": "KRW",
-      "price": 52100.0,
-      "prevClose": 46750.0,
+      "price": 55700.0,
+      "prevClose": 52150.0,
       "newsQuery": "제주반도체",
       "newsMatch": [
         "제주반도체"
@@ -229,8 +229,8 @@
       "ticker": "012450.KS",
       "name": "한화에어로스페이스",
       "currency": "KRW",
-      "price": 663000.0,
-      "prevClose": 627000.0,
+      "price": 679000.0,
+      "prevClose": 661000.0,
       "newsQuery": "한화에어로스페이스",
       "newsMatch": [
         "한화에어로스페이스"
@@ -255,7 +255,7 @@
         "Howmet"
       ],
       "price": 217.41,
-      "prevClose": 211.07,
+      "prevClose": 214.98,
       "nextEarnings": "2027-02-18"
     },
     {
@@ -269,8 +269,8 @@
       "newsAliases": [
         "Robotis"
       ],
-      "price": 302500.0,
-      "prevClose": 283500.0
+      "price": 304500.0,
+      "prevClose": 303500.0
     }
   ]
 }
