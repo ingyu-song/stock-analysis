@@ -1,33 +1,46 @@
 {
-  "updatedAt": "2026-12-01 11:24",
+  "updatedAt": "2026-12-02 06:21",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
   "coverage": [
     {
+      "ticker": "AAPL",
+      "name": "애플",
+      "items": [
+        {
+          "title": "Apple Pays Publishers From a Revenue Pool to Improve its Siri AI News Answers - The Information",
+          "summary": "Apple Pays Publishers From a Revenue Pool to Improve its Siri AI News Answers  The Information",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQUpHeFcyalBTQ2ppcDNpY2ZFREdHbmtaYjVHSmpWSVhxZHVwU21zVWNlWXFzdEFlQzBWTkFaRUppVWZsOGtLendnYS14U1FKaVZyNVBweEQ4RVFFeVVUaVZlY3gyQ19ZUGZRN2FUWEhaTURyb09QQUp6bnpIQ0dZNmliSUJIdkVEUjF4a003VmFiRFdKZmZtaW1INE9hVk1VTHp0YU1wZw?oc=5",
+          "publishedAt": "2026-12-01 00:52",
+          "outlet": "The Information"
+        }
+      ]
+    },
+    {
       "ticker": "GOOGL",
       "name": "알파벳 A",
       "items": [
         {
-          "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks",
+          "title": "Google allocating chips to be at AI frontier \"forever,\" infrastructure chief says",
           "summary": "",
-          "link": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288",
-          "publishedAt": "2026-12-01 08:54",
+          "link": "https://www.investing.com/news/stock-market-news/google-allocating-chips-to-be-ai-frontier-forever-infrastructure-chief-says-5059339",
+          "publishedAt": "2026-12-02 06:00",
           "outlet": "Investing.com"
         },
         {
-          "title": "Google-Tied Prepaid Energy Deal Cut by $1 Billion After Delay - Bloomberg.com",
-          "summary": "Google-Tied Prepaid Energy Deal Cut by $1 Billion After Delay  Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTVN3N0xMTDNZWkFZaW5TYXdCQlVocGxDb3FwYV9uTW96X1dVMUZGVnlsWGhjbVcwUmJMdXpWMlFFWXBIdmdYZW5OQ2VuT0paX1NOWEozSmdnWmc0aVpmXzFoSEdBQ2liTzVJa3hPaGtGZi1TNGhYUDRmYndYR01yY2x2XzVoN043UmVDZVk3MnYtaUoyOWhSUGtMMTdGaVJsR3ByOHRRbHJpZjlXSWNLUg?oc=5",
-          "publishedAt": "2026-12-01 07:10",
-          "outlet": "Bloomberg (via Google News)"
+          "title": "Google expects more partnerships to sell its TPU chips, infrastructure chief says - Reuters",
+          "summary": "Google expects more partnerships to sell its TPU chips, infrastructure chief says  Reuters",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT1JSekF6dHVQSGJ2ZjB6cTNGeUtWVHVRdWQxZ1E5cWJrVHFMT2F5Mi1aMngtaTBhdnVZMmpXWklZX2hkV0ZkUXU3TlRaRDVkb2d3dzdUa1V4VTdndUFZUExwaDE4ZmcwQVpEdHluWW1pblhkelU3ZEFsRnQwQi1SZkJ3aVN1c2Z2QVJtanc1N1JMN2szdzRIRXpqRzl3Z0NOaTdVTkhzUWVLRmpGeURFWnhmMUg?oc=5",
+          "publishedAt": "2026-12-02 03:04",
+          "outlet": "Reuters Business (via Google News)"
         },
         {
-          "title": "Google Tightens Its Grip on Gmail Data - The Information",
-          "summary": "Google Tightens Its Grip on Gmail Data  The Information",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTWNQN2MzT0RrYWVCc3FGQjJMNkFhMkM3SmpJek9mOW9FWF96b2lQdW5Td1NQdV92a1RSRUFCekdhdnBmQ1dmZ0RyUTV1SlVUV0g1OW0xcEpxWGRZS3ZPS3I1bjMwZzk0LWFJcG1uVEQ3MVpERy0wYmtGcXo2N09DN3gweW1pT1BwUmJ6UTFRWXhoMzk4Rjd2ZlhhNXE?oc=5",
-          "publishedAt": "2026-11-29 00:00",
-          "outlet": "The Information"
+          "title": "Samsung foundry could land Amazon, Google server CPU orders - digitimes",
+          "summary": "Samsung foundry could land Amazon, Google server CPU orders  digitimes",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSVhXR0lOdXJGYXVqdnV4SmV6b3ExdDE2d2t0RWdST2VOWWdSYWNCNGJBNmxyVWJYeGlVOW5vcUlDMW1IZmNIM2FwN2ctX21LcHZCUEMyTXdQck96UHpmdmh6ZXdWX1YtU0lRNXFxNnBhQjByUmdabEJrdWZyU2hFaUc3eWhZQ3FHVF9n?oc=5",
+          "publishedAt": "2026-11-30 12:54",
+          "outlet": "DigiTimes"
         }
       ]
     },
