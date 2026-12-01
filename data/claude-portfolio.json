@@ -11,9 +11,9 @@
       "shares": 18,
       "avgCost": 503.80999755859375,
       "firstBought": "2026-08-12",
-      "lastPrice": 492.8500061035156,
-      "lastPriceDate": "2026-11-30",
-      "marketValueKRW": 11786498.038965452
+      "lastPrice": 487.20001220703125,
+      "lastPriceDate": "2026-12-01",
+      "marketValueKRW": 11635330.179528808
     },
     {
       "ticker": "005930.KS",
@@ -22,9 +22,9 @@
       "shares": 85,
       "avgCost": 255500.0,
       "firstBought": "2026-08-12",
-      "lastPrice": 191700.0,
-      "lastPriceDate": "2026-11-30",
-      "marketValueKRW": 16294500.0
+      "lastPrice": 193200.0,
+      "lastPriceDate": "2026-12-01",
+      "marketValueKRW": 16422000.0
     },
     {
       "ticker": "D05.SI",
@@ -33,9 +33,9 @@
       "shares": 32,
       "avgCost": 77.82937431335449,
       "firstBought": "2026-08-12",
-      "lastPrice": 66.19999694824219,
-      "lastPriceDate": "2026-11-30",
-      "marketValueKRW": 2180723.2274707034
+      "lastPrice": 66.5999984741211,
+      "lastPriceDate": "2026-12-01",
+      "marketValueKRW": 2189594.8298339844
     }
   ],
   "decisions": [
@@ -583,9 +583,15 @@
       "totalValue": 38428526.69918438,
       "cash": 8166805.432748223,
       "equityValue": 30261721.266436156
+    },
+    {
+      "date": "2026-12-01",
+      "totalValue": 38413730.442111015,
+      "cash": 8166805.432748223,
+      "equityValue": 30246925.009362794
     }
   ],
-  "lastUpdated": "2026-11-30T19:45:58.097442+09:00",
+  "lastUpdated": "2026-12-01T20:02:18.162014+09:00",
   "cashFlows": [
     {
       "date": "2026-09-28",
