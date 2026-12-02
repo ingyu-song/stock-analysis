@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02 06:21",
+  "updatedAt": "2026-12-03 02:30",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -9,11 +9,18 @@
       "name": "애플",
       "items": [
         {
-          "title": "Apple Pays Publishers From a Revenue Pool to Improve its Siri AI News Answers - The Information",
-          "summary": "Apple Pays Publishers From a Revenue Pool to Improve its Siri AI News Answers  The Information",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQUpHeFcyalBTQ2ppcDNpY2ZFREdHbmtaYjVHSmpWSVhxZHVwU21zVWNlWXFzdEFlQzBWTkFaRUppVWZsOGtLendnYS14U1FKaVZyNVBweEQ4RVFFeVVUaVZlY3gyQ19ZUGZRN2FUWEhaTURyb09QQUp6bnpIQ0dZNmliSUJIdkVEUjF4a003VmFiRFdKZmZtaW1INE9hVk1VTHp0YU1wZw?oc=5",
-          "publishedAt": "2026-12-01 00:52",
-          "outlet": "The Information"
+          "title": "A Christian brick startup shows faith-based consumerism entering the toy aisle",
+          "summary": "Christian brands are heading into Christmas with a new pitch: Faith-based toys can be as polished as anything else under the tree.Why it matters: Christian companies are trying to shed a long-running reputation for message-first, second-rate products — professionalizing at the same moment church affiliation and attendance are weakening.Driving the news: Tektones, a Menlo Park, Calif.-based Christi",
+          "link": "https://www.axios.com/2026/12/02/christian-consumerism-toys-legos-movies",
+          "publishedAt": "2026-12-03 01:00",
+          "outlet": "Axios"
+        },
+        {
+          "title": "Don’t bet your house and prioritise saving: Warren Buffett’s best money tips",
+          "summary": "The US billionaire, who has died aged 96, left behind a wealth of advice on how to make and look after your moneyWarren Buffett, famed investor and philanthropist, dies aged 96Paying cash and ‘swimming naked’: Warren Buffett’s words of wisdomThe world’s most famous investor, Warren Buffett, has died aged 96. His biggest bets included backing now household names, from Apple and American Express to ",
+          "link": "https://www.theguardian.com/business/2026/dec/02/go-long-and-dont-bet-your-house-warren-buffett-best-investment-tips",
+          "publishedAt": "2026-12-03 00:06",
+          "outlet": "The Guardian Business"
         }
       ]
     },
@@ -22,17 +29,24 @@
       "name": "알파벳 A",
       "items": [
         {
-          "title": "Google allocating chips to be at AI frontier \"forever,\" infrastructure chief says",
-          "summary": "",
-          "link": "https://www.investing.com/news/stock-market-news/google-allocating-chips-to-be-ai-frontier-forever-infrastructure-chief-says-5059339",
-          "publishedAt": "2026-12-02 06:00",
-          "outlet": "Investing.com"
+          "title": "Google’s former top scientist raises $1.2bn for AI start-up",
+          "summary": "Investor in Jeffrey Dean’s Discovery Loop predicts it could be ‘the most valuable company in the world’",
+          "link": "https://www.ft.com/content/58cb20e7-359f-4bc3-a30f-eeb271a57235?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-03 00:01",
+          "outlet": "Financial Times"
         },
         {
-          "title": "Google expects more partnerships to sell its TPU chips, infrastructure chief says - Reuters",
-          "summary": "Google expects more partnerships to sell its TPU chips, infrastructure chief says  Reuters",
+          "title": "Top AI builders are telling us plainly: They don't trust themselves to control what they're making",
+          "summary": "The most powerful AI companies, once again, are begging to be slowed down or stopped — acknowledging that otherwise their own creations could slip beyond human control.Why it matters: Since the dawn of capitalism, most businesses have fought limits on pure free-market competition. Now Anthropic and OpenAI are begging for them.The AI builders are telling you, as plainly as they can, that they don't",
+          "link": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea",
+          "publishedAt": "2026-12-02 19:39",
+          "outlet": "Axios"
+        },
+        {
+          "title": "Google seeks shorter lead times for infrastructure buildout - Reuters",
+          "summary": "Google seeks shorter lead times for infrastructure buildout  Reuters",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT1JSekF6dHVQSGJ2ZjB6cTNGeUtWVHVRdWQxZ1E5cWJrVHFMT2F5Mi1aMngtaTBhdnVZMmpXWklZX2hkV0ZkUXU3TlRaRDVkb2d3dzdUa1V4VTdndUFZUExwaDE4ZmcwQVpEdHluWW1pblhkelU3ZEFsRnQwQi1SZkJ3aVN1c2Z2QVJtanc1N1JMN2szdzRIRXpqRzl3Z0NOaTdVTkhzUWVLRmpGeURFWnhmMUg?oc=5",
-          "publishedAt": "2026-12-02 03:04",
+          "publishedAt": "2026-12-02 05:57",
           "outlet": "Reuters Business (via Google News)"
         },
         {
