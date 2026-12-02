@@ -1,7 +1,7 @@
 {
   "startDate": "2026-08-12",
   "note": "시작일 종가를 100으로 본 수익률. 매일 갱신.",
-  "updatedAt": "2026-12-01 20:02",
+  "updatedAt": "2026-12-03 02:40",
   "items": [
     {
       "key": "sp500",
@@ -9,9 +9,9 @@
       "ticker": "^GSPC",
       "currency": "USD",
       "startPrice": 7748.5,
-      "price": 7344.73,
-      "returnPct": -5.21,
-      "returnPctKRW": -10.95,
+      "price": 7418.4,
+      "returnPct": -4.26,
+      "returnPctKRW": -10.16,
       "startDateActual": "2026-08-12"
     },
     {
@@ -20,9 +20,9 @@
       "ticker": "^NDX",
       "currency": "USD",
       "startPrice": 29742.6,
-      "price": 27065.43,
-      "returnPct": -9.0,
-      "returnPctKRW": -14.51,
+      "price": 27462.1,
+      "returnPct": -7.67,
+      "returnPctKRW": -13.35,
       "startDateActual": "2026-08-12"
     },
     {
@@ -38,6 +38,6 @@
     }
   ],
   "fxStart": 1412.18,
-  "fxNow": 1326.73,
-  "fxReturnPct": -6.05
+  "fxNow": 1325.21,
+  "fxReturnPct": -6.16
 }
