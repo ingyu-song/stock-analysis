@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03 02:30",
+  "updatedAt": "2026-12-04 04:35",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -9,10 +9,10 @@
       "name": "애플",
       "items": [
         {
-          "title": "A Christian brick startup shows faith-based consumerism entering the toy aisle",
-          "summary": "Christian brands are heading into Christmas with a new pitch: Faith-based toys can be as polished as anything else under the tree.Why it matters: Christian companies are trying to shed a long-running reputation for message-first, second-rate products — professionalizing at the same moment church affiliation and attendance are weakening.Driving the news: Tektones, a Menlo Park, Calif.-based Christi",
-          "link": "https://www.axios.com/2026/12/02/christian-consumerism-toys-legos-movies",
-          "publishedAt": "2026-12-03 01:00",
+          "title": "\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning",
+          "summary": "Eight tech giants joined federal agencies Wednesday in urging organizations to immediately upgrade their encryption, following private briefings on new AI-driven discoveries that threaten privacy and security online.Why it matters: The urgent push from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — alongside the National Security Agency — makes clear that the frontier",
+          "link": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
+          "publishedAt": "2026-12-03 15:48",
           "outlet": "Axios"
         },
         {
@@ -29,32 +29,65 @@
       "name": "알파벳 A",
       "items": [
         {
-          "title": "Google’s former top scientist raises $1.2bn for AI start-up",
-          "summary": "Investor in Jeffrey Dean’s Discovery Loop predicts it could be ‘the most valuable company in the world’",
-          "link": "https://www.ft.com/content/58cb20e7-359f-4bc3-a30f-eeb271a57235?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-03 00:01",
-          "outlet": "Financial Times"
-        },
-        {
-          "title": "Top AI builders are telling us plainly: They don't trust themselves to control what they're making",
-          "summary": "The most powerful AI companies, once again, are begging to be slowed down or stopped — acknowledging that otherwise their own creations could slip beyond human control.Why it matters: Since the dawn of capitalism, most businesses have fought limits on pure free-market competition. Now Anthropic and OpenAI are begging for them.The AI builders are telling you, as plainly as they can, that they don't",
-          "link": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea",
-          "publishedAt": "2026-12-02 19:39",
+          "title": "The Nvidia scandal is Elizabeth Warren's moment",
+          "summary": "The Nvidia scandal is bringing much of Elizabeth Warren's life's work to a head at an opportune moment as she gears up to take the reins of the Senate Banking Committee next year. Why it matters: Nvidia CEO Jensen Huang's affair with a suspected Chinese spy hits the sweet spot of Warren's longtime policy priorities and political strengths: navigating complex policy and holding powerful corporation",
+          "link": "https://www.axios.com/2026/12/03/elizabeth-warren-nvidia-jensen-huang-senate-banking",
+          "publishedAt": "2026-12-04 02:36",
           "outlet": "Axios"
         },
         {
-          "title": "Google seeks shorter lead times for infrastructure buildout - Reuters",
-          "summary": "Google seeks shorter lead times for infrastructure buildout  Reuters",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT1JSekF6dHVQSGJ2ZjB6cTNGeUtWVHVRdWQxZ1E5cWJrVHFMT2F5Mi1aMngtaTBhdnVZMmpXWklZX2hkV0ZkUXU3TlRaRDVkb2d3dzdUa1V4VTdndUFZUExwaDE4ZmcwQVpEdHluWW1pblhkelU3ZEFsRnQwQi1SZkJ3aVN1c2Z2QVJtanc1N1JMN2szdzRIRXpqRzl3Z0NOaTdVTkhzUWVLRmpGeURFWnhmMUg?oc=5",
-          "publishedAt": "2026-12-02 05:57",
-          "outlet": "Reuters Business (via Google News)"
+          "title": "\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning",
+          "summary": "Eight tech giants joined federal agencies Wednesday in urging organizations to immediately upgrade their encryption, following private briefings on new AI-driven discoveries that threaten privacy and security online.Why it matters: The urgent push from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — alongside the National Security Agency — makes clear that the frontier",
+          "link": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
+          "publishedAt": "2026-12-03 15:48",
+          "outlet": "Axios"
         },
         {
-          "title": "Samsung foundry could land Amazon, Google server CPU orders - digitimes",
-          "summary": "Samsung foundry could land Amazon, Google server CPU orders  digitimes",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSVhXR0lOdXJGYXVqdnV4SmV6b3ExdDE2d2t0RWdST2VOWWdSYWNCNGJBNmxyVWJYeGlVOW5vcUlDMW1IZmNIM2FwN2ctX21LcHZCUEMyTXdQck96UHpmdmh6ZXdWX1YtU0lRNXFxNnBhQjByUmdabEJrdWZyU2hFaUc3eWhZQ3FHVF9n?oc=5",
-          "publishedAt": "2026-11-30 12:54",
-          "outlet": "DigiTimes"
+          "title": "Meta Said To Be Near Deal to Lease TPUs From Google-Blackstone Venture - The Information",
+          "summary": "Meta Said To Be Near Deal to Lease TPUs From Google-Blackstone Venture  The Information",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVVkxZVZsSUNjOVJjQ0JCR1FCNk9rNWtMLXNXOGlYa1ZMNDhhd1NZeEtsSTVQRllZSXIyN0dqLUhkaExOQ1RlWnBZWjlSZFQ2SVo0U3prTG5NNHBjYzdaWDYyODg3RzN5UlNGd0VKVzFQcjF3b1locWswZW9zdGZoOEttS1YxbTNmQ0ZCRlhlMTd6XzJjVk5hMWNtUlBqZw?oc=5",
+          "publishedAt": "2026-12-03 09:29",
+          "outlet": "The Information"
+        },
+        {
+          "title": "Google’s Gemini Becomes Hottest Distillation Target in China After Rivals Crack Down - The Information",
+          "summary": "Google’s Gemini Becomes Hottest Distillation Target in China After Rivals Crack Down  The Information",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSjF1V2tweGRJa1pESjdZbmtlN1lzQmV3WXlITVBmVlAwWE0zT1E4VUNLVHpFc1E4b2NUQ3N1Vnk0aER3T21IZ1FteTdlQkFBNHhVcWFic3hBcjN6SjhoM2xDeUdVZDltNTdwb3RIRDZJUFRrYlZ5RTV0eFp0Zjh2a1VlOURFZU1RWHpUU0pDM0hEaWZYY3hLdmlfT2ViYXphbFZCM2ZQZ294SklxRHc?oc=5",
+          "publishedAt": "2026-12-03 09:00",
+          "outlet": "The Information"
+        }
+      ]
+    },
+    {
+      "ticker": "COIN",
+      "name": "코인베이스 글로벌",
+      "items": [
+        {
+          "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
+          "summary": "Circle, Coinbase and Strategy slump on threat to digital asset infrastructure",
+          "link": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-04 02:08",
+          "outlet": "Financial Times"
+        },
+        {
+          "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+          "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
+          "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+          "publishedAt": "2026-12-04 01:13",
+          "outlet": "CNBC Finance"
+        }
+      ]
+    },
+    {
+      "ticker": "PANW",
+      "name": "팰로 앨토 네트웍스",
+      "items": [
+        {
+          "title": "\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning",
+          "summary": "Eight tech giants joined federal agencies Wednesday in urging organizations to immediately upgrade their encryption, following private briefings on new AI-driven discoveries that threaten privacy and security online.Why it matters: The urgent push from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — alongside the National Security Agency — makes clear that the frontier",
+          "link": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
+          "publishedAt": "2026-12-03 15:48",
+          "outlet": "Axios"
         }
       ]
     },
@@ -63,11 +96,11 @@
       "name": "인텔",
       "items": [
         {
-          "title": "Weekly news roundup: Memory giants strike multi-year deals; Intel 18A hits 70% yield - digitimes",
-          "summary": "Weekly news roundup: Memory giants strike multi-year deals; Intel 18A hits 70% yield  digitimes",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd25fcjlrOUZxU0g3QU8tU1lUZjBRNGpqQWV3ZF9OU3BLaWNzeXpKZkFucXhJeUdud3JlQmVLd0c2UUhoeXpvM0R1ZFk1eS1XeW1BTGRXMGI4YTNRazUzbU5Zamp3MG13OTl1Z1FWMzZucHUzNzd3T1lId0xkTUlZNE8zM2Zkd1lUT3VLZHd2eGZXLTFPSzNkZlU5czNiaDNSbjBrdW85MnY5b3RzcWZLTjBBX0dFNGZ2ODJvU2pB?oc=5",
-          "publishedAt": "2026-11-30 11:20",
-          "outlet": "DigiTimes"
+          "title": "Tom Cotton turns on Trump",
+          "summary": "Tom Cotton, once a close ally to President Trump and a possible cabinet pick, is increasingly at odds with the White House.Why it matters: Few things capture Trump's slipping hold on Republicans more than the Arkansas Republican's public and private challenges to policies the president has personally championed.MAGAnomics: Cotton, 49, warned against price control policies — including a proposal to",
+          "link": "https://www.axios.com/2026/12/03/tom-cotton-trump-white-house",
+          "publishedAt": "2026-12-03 19:20",
+          "outlet": "Axios"
         }
       ]
     }
