@@ -273,6 +273,38 @@
       ],
       "price": 295500.0,
       "prevClose": 304500.0
+    },
+    {
+      "ticker": "UNH",
+      "name": "유나이티드헬스",
+      "currency": "USD",
+      "price": 359.25,
+      "prevClose": 350.6,
+      "newsQuery": "유나이티드헬스 UNH",
+      "newsMatch": [
+        "유나이티드헬스",
+        "UNH"
+      ],
+      "newsAliases": [
+        "UnitedHealth",
+        "UNH"
+      ]
+    },
+    {
+      "ticker": "SMR",
+      "name": "뉴스케일 파워",
+      "currency": "USD",
+      "price": 3.84,
+      "prevClose": 3.85,
+      "newsQuery": "뉴스케일 파워 SMR",
+      "newsMatch": [
+        "뉴스케일",
+        "NuScale"
+      ],
+      "newsAliases": [
+        "NuScale",
+        "SMR"
+      ]
     }
   ]
 }
