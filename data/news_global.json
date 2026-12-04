@@ -1,20 +1,26 @@
 {
-  "updatedAt": "2026-12-04 19:17",
+  "updatedAt": "2026-12-05 04:45",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
   "coverage": [
     {
+      "ticker": "AAPL",
+      "name": "애플",
+      "items": [
+        {
+          "title": "Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them | Jonathan Freedland",
+          "summary": "Clear rules protect society from nuclear risks, bad medicine and dangerous airlines. That AI receives less oversight is a perilous absurdityAs marketing strategies go, it’s certainly bold. This week, yet another tech boss decided the best way to sell his product was to make an already anxious global public freak out just a little more. “Do not ignore this. Do not underestimate it,” the CEO of Clou",
+          "link": "https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai",
+          "publishedAt": "2026-12-05 01:45",
+          "outlet": "The Guardian Business"
+        }
+      ]
+    },
+    {
       "ticker": "GOOGL",
       "name": "알파벳 A",
       "items": [
-        {
-          "title": "China’s DeepSeek and Moonshot push into ‘physical AI’ for robots",
-          "summary": "Leading Chinese labs join Google DeepMind in race to build ‘brain’ that will power humanoids",
-          "link": "https://www.ft.com/content/8591fdf6-be02-4d6c-838c-083c67a6c0de?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-04 14:00",
-          "outlet": "Financial Times"
-        },
         {
           "title": "The $200 Billion Post-Quantum Warning From OpenAI, Google, Cloudflare - Forbes",
           "summary": "The $200 Billion Post-Quantum Warning From OpenAI, Google, Cloudflare  Forbes",
@@ -23,18 +29,11 @@
           "outlet": "Forbes Markets"
         },
         {
-          "title": "The Nvidia scandal is Elizabeth Warren's moment",
-          "summary": "The Nvidia scandal is bringing much of Elizabeth Warren's life's work to a head at an opportune moment as she gears up to take the reins of the Senate Banking Committee next year. Why it matters: Nvidia CEO Jensen Huang's affair with a suspected Chinese spy hits the sweet spot of Warren's longtime policy priorities and political strengths: navigating complex policy and holding powerful corporation",
-          "link": "https://www.axios.com/2026/12/03/elizabeth-warren-nvidia-jensen-huang-senate-banking",
-          "publishedAt": "2026-12-04 02:36",
-          "outlet": "Axios"
-        },
-        {
-          "title": "Google Launches MedGemma 2, Its Most Advanced Healthcare Model Yet - Forbes",
-          "summary": "Google Launches MedGemma 2, Its Most Advanced Healthcare Model Yet  Forbes",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejFHd0xiU1FWRjhCNXdUYks5UVZDUjZGQ19FWE9uR3pqRWd0YTRNNDRqdE5PZEltZXkxdzlweV84S3RGVTVYY1I5eVU2ejU1a3JZYUNESUU4Y3RIdDVjdjlNQjNQbC1lOGtNOVhNNlBSYUNZV1JGa0JLdF9EMTFSazJCVnE1bVpJVkJyNlViQ05XbVZfay11OEdJV0ZhWGNaN0JuWXZQZFNIcDB3M20yQ0ZKOV8?oc=5",
-          "publishedAt": "2026-12-04 02:00",
-          "outlet": "Forbes Markets"
+          "title": "Google’s Gemini Becomes Hottest Distillation Target in China After Rivals Crack Down - The Information",
+          "summary": "Google’s Gemini Becomes Hottest Distillation Target in China After Rivals Crack Down  The Information",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSjF1V2tweGRJa1pESjdZbmtlN1lzQmV3WXlITVBmVlAwWE0zT1E4VUNLVHpFc1E4b2NUQ3N1Vnk0aER3T21IZ1FteTdlQkFBNHhVcWFic3hBcjN6SjhoM2xDeUdVZDltNTdwb3RIRDZJUFRrYlZ5RTV0eFp0Zjh2a1VlOURFZU1RWHpUU0pDM0hEaWZYY3hLdmlfT2ViYXphbFZCM2ZQZ294SklxRHc?oc=5",
+          "publishedAt": "2026-12-03 09:00",
+          "outlet": "The Information"
         }
       ]
     },
@@ -43,24 +42,25 @@
       "name": "코인베이스 글로벌",
       "items": [
         {
+          "title": "Strategy, Coinbase raised to Neutral from Sell at Monness, Crespi, Hardt",
+          "summary": "",
+          "link": "https://seekingalpha.com/news/4679693-strategy-coinbase-raised-to-neutral-from-sell-at-monness-crespi-hardt?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
+          "publishedAt": "2026-12-05 04:19",
+          "outlet": "Business Insider Markets"
+        },
+        {
+          "title": "Coinbase CEO Suddenly Declares ‘Code Red’ As Massive $1 Trillion Crypto Crash Accelerates Bitcoin Price Panic - Forbes",
+          "summary": "Coinbase CEO Suddenly Declares ‘Code Red’ As Massive $1 Trillion Crypto Crash Accelerates Bitcoin Price Panic  Forbes",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQ3dsbkFWNmkyU1kzNEw2MWktRi1vMG1zTWQwSXRHeXQ4Q0FVMnZZZTE4Vkc1aUhUMEhBYWU5aDNheXZzQV9qNVNYRlFTRjBxNzFoQmZtOEhVOEtKT3ZndUF1Ujc1cTllVFV1MXEzajBxem9Yd2pGQzNWUkItZy11Q0VxcWs5SVNZNkl0WE04aGlERmItRHFpeWNudDB6QTduLTViMlljbGh0N2VnWnBzbkpSanJacHQ2TUYwSGFNVHVaVVVLZGhEWV9VSU9pOUpTUXJvMnJVREJuSzY5UE9EVDhOZlNNREYzNUVGRXdfNVg2eFBn?oc=5",
+          "publishedAt": "2026-12-04 17:41",
+          "outlet": "Forbes Markets"
+        },
+        {
           "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
           "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
           "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
           "publishedAt": "2026-12-04 01:13",
           "outlet": "CNBC Finance"
-        }
-      ]
-    },
-    {
-      "ticker": "PG",
-      "name": "프록터 앤드 갬블",
-      "items": [
-        {
-          "title": "Are Tech Stocks a Bargain or Are They Heading for Trouble?",
-          "summary": "The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.",
-          "link": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
-          "publishedAt": "2026-12-04 19:02",
-          "outlet": "NYT Business"
         }
       ]
     }
