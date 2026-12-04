@@ -1,33 +1,27 @@
 {
-  "updatedAt": "2026-12-04 04:35",
+  "updatedAt": "2026-12-04 19:17",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
   "coverage": [
     {
-      "ticker": "AAPL",
-      "name": "애플",
-      "items": [
-        {
-          "title": "\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning",
-          "summary": "Eight tech giants joined federal agencies Wednesday in urging organizations to immediately upgrade their encryption, following private briefings on new AI-driven discoveries that threaten privacy and security online.Why it matters: The urgent push from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — alongside the National Security Agency — makes clear that the frontier",
-          "link": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
-          "publishedAt": "2026-12-03 15:48",
-          "outlet": "Axios"
-        },
-        {
-          "title": "Don’t bet your house and prioritise saving: Warren Buffett’s best money tips",
-          "summary": "The US billionaire, who has died aged 96, left behind a wealth of advice on how to make and look after your moneyWarren Buffett, famed investor and philanthropist, dies aged 96Paying cash and ‘swimming naked’: Warren Buffett’s words of wisdomThe world’s most famous investor, Warren Buffett, has died aged 96. His biggest bets included backing now household names, from Apple and American Express to ",
-          "link": "https://www.theguardian.com/business/2026/dec/02/go-long-and-dont-bet-your-house-warren-buffett-best-investment-tips",
-          "publishedAt": "2026-12-03 00:06",
-          "outlet": "The Guardian Business"
-        }
-      ]
-    },
-    {
       "ticker": "GOOGL",
       "name": "알파벳 A",
       "items": [
+        {
+          "title": "China’s DeepSeek and Moonshot push into ‘physical AI’ for robots",
+          "summary": "Leading Chinese labs join Google DeepMind in race to build ‘brain’ that will power humanoids",
+          "link": "https://www.ft.com/content/8591fdf6-be02-4d6c-838c-083c67a6c0de?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-04 14:00",
+          "outlet": "Financial Times"
+        },
+        {
+          "title": "The $200 Billion Post-Quantum Warning From OpenAI, Google, Cloudflare - Forbes",
+          "summary": "The $200 Billion Post-Quantum Warning From OpenAI, Google, Cloudflare  Forbes",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVHRZNUI2SEhVMl8yZWVleTVuell1NkhPSVNoaXk1Mkd4TTNrTk12YXdEbm9iNkdKdWNKeVlxMFFPSm9DWTNZa2l0cnBPM3hoRFFjaDI3cGJRd3czMF9pY2R1TVdXS0RCeFIxLWxVR2RTelZCb0s3UEJONW5neFFBdk9xVzNmd25VWFFrYlBzRUk1Nmt3Z080M3lvU29FNWNBdjktbTdOWDZfZnp6UWZLemRCY2ppWEZ6aE5B?oc=5",
+          "publishedAt": "2026-12-04 12:32",
+          "outlet": "Forbes Markets"
+        },
         {
           "title": "The Nvidia scandal is Elizabeth Warren's moment",
           "summary": "The Nvidia scandal is bringing much of Elizabeth Warren's life's work to a head at an opportune moment as she gears up to take the reins of the Senate Banking Committee next year. Why it matters: Nvidia CEO Jensen Huang's affair with a suspected Chinese spy hits the sweet spot of Warren's longtime policy priorities and political strengths: navigating complex policy and holding powerful corporation",
@@ -36,25 +30,11 @@
           "outlet": "Axios"
         },
         {
-          "title": "\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning",
-          "summary": "Eight tech giants joined federal agencies Wednesday in urging organizations to immediately upgrade their encryption, following private briefings on new AI-driven discoveries that threaten privacy and security online.Why it matters: The urgent push from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — alongside the National Security Agency — makes clear that the frontier",
-          "link": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
-          "publishedAt": "2026-12-03 15:48",
-          "outlet": "Axios"
-        },
-        {
-          "title": "Meta Said To Be Near Deal to Lease TPUs From Google-Blackstone Venture - The Information",
-          "summary": "Meta Said To Be Near Deal to Lease TPUs From Google-Blackstone Venture  The Information",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVVkxZVZsSUNjOVJjQ0JCR1FCNk9rNWtMLXNXOGlYa1ZMNDhhd1NZeEtsSTVQRllZSXIyN0dqLUhkaExOQ1RlWnBZWjlSZFQ2SVo0U3prTG5NNHBjYzdaWDYyODg3RzN5UlNGd0VKVzFQcjF3b1locWswZW9zdGZoOEttS1YxbTNmQ0ZCRlhlMTd6XzJjVk5hMWNtUlBqZw?oc=5",
-          "publishedAt": "2026-12-03 09:29",
-          "outlet": "The Information"
-        },
-        {
-          "title": "Google’s Gemini Becomes Hottest Distillation Target in China After Rivals Crack Down - The Information",
-          "summary": "Google’s Gemini Becomes Hottest Distillation Target in China After Rivals Crack Down  The Information",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSjF1V2tweGRJa1pESjdZbmtlN1lzQmV3WXlITVBmVlAwWE0zT1E4VUNLVHpFc1E4b2NUQ3N1Vnk0aER3T21IZ1FteTdlQkFBNHhVcWFic3hBcjN6SjhoM2xDeUdVZDltNTdwb3RIRDZJUFRrYlZ5RTV0eFp0Zjh2a1VlOURFZU1RWHpUU0pDM0hEaWZYY3hLdmlfT2ViYXphbFZCM2ZQZ294SklxRHc?oc=5",
-          "publishedAt": "2026-12-03 09:00",
-          "outlet": "The Information"
+          "title": "Google Launches MedGemma 2, Its Most Advanced Healthcare Model Yet - Forbes",
+          "summary": "Google Launches MedGemma 2, Its Most Advanced Healthcare Model Yet  Forbes",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejFHd0xiU1FWRjhCNXdUYks5UVZDUjZGQ19FWE9uR3pqRWd0YTRNNDRqdE5PZEltZXkxdzlweV84S3RGVTVYY1I5eVU2ejU1a3JZYUNESUU4Y3RIdDVjdjlNQjNQbC1lOGtNOVhNNlBSYUNZV1JGa0JLdF9EMTFSazJCVnE1bVpJVkJyNlViQ05XbVZfay11OEdJV0ZhWGNaN0JuWXZQZFNIcDB3M20yQ0ZKOV8?oc=5",
+          "publishedAt": "2026-12-04 02:00",
+          "outlet": "Forbes Markets"
         }
       ]
     },
@@ -62,13 +42,6 @@
       "ticker": "COIN",
       "name": "코인베이스 글로벌",
       "items": [
-        {
-          "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
-          "summary": "Circle, Coinbase and Strategy slump on threat to digital asset infrastructure",
-          "link": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-04 02:08",
-          "outlet": "Financial Times"
-        },
         {
           "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
           "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
@@ -79,28 +52,15 @@
       ]
     },
     {
-      "ticker": "PANW",
-      "name": "팰로 앨토 네트웍스",
+      "ticker": "PG",
+      "name": "프록터 앤드 갬블",
       "items": [
         {
-          "title": "\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning",
-          "summary": "Eight tech giants joined federal agencies Wednesday in urging organizations to immediately upgrade their encryption, following private briefings on new AI-driven discoveries that threaten privacy and security online.Why it matters: The urgent push from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — alongside the National Security Agency — makes clear that the frontier",
-          "link": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
-          "publishedAt": "2026-12-03 15:48",
-          "outlet": "Axios"
-        }
-      ]
-    },
-    {
-      "ticker": "INTC",
-      "name": "인텔",
-      "items": [
-        {
-          "title": "Tom Cotton turns on Trump",
-          "summary": "Tom Cotton, once a close ally to President Trump and a possible cabinet pick, is increasingly at odds with the White House.Why it matters: Few things capture Trump's slipping hold on Republicans more than the Arkansas Republican's public and private challenges to policies the president has personally championed.MAGAnomics: Cotton, 49, warned against price control policies — including a proposal to",
-          "link": "https://www.axios.com/2026/12/03/tom-cotton-trump-white-house",
-          "publishedAt": "2026-12-03 19:20",
-          "outlet": "Axios"
+          "title": "Are Tech Stocks a Bargain or Are They Heading for Trouble?",
+          "summary": "The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.",
+          "link": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
+          "publishedAt": "2026-12-04 19:02",
+          "outlet": "NYT Business"
         }
       ]
     }
