@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04 20:08",
+  "updatedAt": "2026-12-05 12:43",
   "note": "내 커버리지 — 보유 중이거나 보유했던 단일 종목 + 직접 지정한 종목. ETF는 제외.",
   "names": [
     {
@@ -23,8 +23,8 @@
       "ticker": "AAPL",
       "name": "애플",
       "currency": "USD",
-      "price": 346.85,
-      "prevClose": 346.4,
+      "price": 345.87,
+      "prevClose": 346.21,
       "newsQuery": "애플 AAPL",
       "newsMatch": [
         "애플",
@@ -40,8 +40,8 @@
       "ticker": "GOOGL",
       "name": "알파벳 A",
       "currency": "USD",
-      "price": 291.71,
-      "prevClose": 291.745,
+      "price": 285.39,
+      "prevClose": 291.3,
       "newsQuery": "구글 알파벳 주가",
       "newsMatch": [
         "알파벳",
@@ -59,8 +59,8 @@
       "ticker": "COIN",
       "name": "코인베이스 글로벌",
       "currency": "USD",
-      "price": 97.38,
-      "prevClose": 98.2,
+      "price": 91.32,
+      "prevClose": 98.5,
       "newsQuery": "코인베이스 COIN",
       "newsMatch": [
         "코인베이스",
@@ -76,8 +76,8 @@
       "ticker": "CRCL",
       "name": "서클 인터넷 그룹",
       "currency": "USD",
-      "price": 45.61,
-      "prevClose": 45.9822,
+      "price": 44.7,
+      "prevClose": 46.0,
       "newsQuery": "서클 CRCL",
       "newsMatch": [
         "서클",
@@ -94,8 +94,8 @@
       "ticker": "CRWD",
       "name": "크라우드스트라이크",
       "currency": "USD",
-      "price": 271.62,
-      "prevClose": 274.7925,
+      "price": 267.31,
+      "prevClose": 274.3074,
       "newsQuery": "크라우드스트라이크",
       "newsMatch": [
         "크라우드스트라이크",
@@ -111,8 +111,8 @@
       "ticker": "PANW",
       "name": "팰로 앨토 네트웍스",
       "currency": "USD",
-      "price": 461.91,
-      "prevClose": 468.1719,
+      "price": 466.61,
+      "prevClose": 466.0865,
       "newsQuery": "팔로알토네트웍스",
       "newsMatch": [
         "팔로알토",
@@ -130,8 +130,8 @@
       "ticker": "PG",
       "name": "프록터 앤드 갬블",
       "currency": "USD",
-      "price": 175.15,
-      "prevClose": 174.99,
+      "price": 175.88,
+      "prevClose": 174.93,
       "newsQuery": "프록터앤드갬블 PG",
       "newsMatch": [
         "프록터",
@@ -149,7 +149,7 @@
       "ticker": "MC.PA",
       "name": "LVMH 모에헤네시",
       "currency": "EUR",
-      "price": 398.65,
+      "price": 396.65,
       "prevClose": 399.65,
       "newsQuery": "LVMH 주가",
       "newsMatch": [
@@ -166,8 +166,8 @@
       "ticker": "INTC",
       "name": "인텔",
       "currency": "USD",
-      "price": 63.06,
-      "prevClose": 63.0886,
+      "price": 58.51,
+      "prevClose": 62.7423,
       "newsQuery": "인텔 INTC",
       "newsMatch": [
         "인텔",
@@ -183,8 +183,8 @@
       "ticker": "GLW",
       "name": "코닝",
       "currency": "USD",
-      "price": 119.63,
-      "prevClose": 120.6682,
+      "price": 112.93,
+      "prevClose": 119.67,
       "newsQuery": "코닝",
       "newsMatch": [
         "코닝",
@@ -200,8 +200,8 @@
       "ticker": "SONY",
       "name": "소니",
       "currency": "USD",
-      "price": 26.42,
-      "prevClose": 26.6,
+      "price": 26.27,
+      "prevClose": 26.27,
       "newsQuery": "소니 SONY",
       "newsMatch": [
         "소니",
@@ -256,8 +256,8 @@
         "Howmet Aerospace",
         "Howmet"
       ],
-      "price": 231.35,
-      "prevClose": 232.0,
+      "price": 228.64,
+      "prevClose": 231.35,
       "nextEarnings": "2027-02-18"
     },
     {
@@ -278,8 +278,8 @@
       "ticker": "UNH",
       "name": "유나이티드헬스",
       "currency": "USD",
-      "price": 362.97,
-      "prevClose": 363.7467,
+      "price": 362.16,
+      "prevClose": 362.8856,
       "newsQuery": "유나이티드헬스 UNH",
       "newsMatch": [
         "유나이티드헬스",
@@ -295,8 +295,8 @@
       "ticker": "SMR",
       "name": "뉴스케일 파워",
       "currency": "USD",
-      "price": 3.91,
-      "prevClose": 3.94,
+      "price": 3.56,
+      "prevClose": 3.959,
       "newsQuery": "뉴스케일 파워 SMR",
       "newsMatch": [
         "뉴스케일",
