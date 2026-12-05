@@ -11,9 +11,9 @@
       "shares": 18,
       "avgCost": 503.80999755859375,
       "firstBought": "2026-08-12",
-      "lastPrice": 467.1099853515625,
-      "lastPriceDate": "2026-12-04",
-      "marketValueKRW": 11116105.92960205
+      "lastPrice": 450.0,
+      "lastPriceDate": "2026-12-05",
+      "marketValueKRW": 10713870.0
     },
     {
       "ticker": "005930.KS",
@@ -23,7 +23,7 @@
       "avgCost": 255500.0,
       "firstBought": "2026-08-12",
       "lastPrice": 188800.0,
-      "lastPriceDate": "2026-12-04",
+      "lastPriceDate": "2026-12-05",
       "marketValueKRW": 16048000.0
     },
     {
@@ -34,8 +34,8 @@
       "avgCost": 77.82937431335449,
       "firstBought": "2026-08-12",
       "lastPrice": 66.69999694824219,
-      "lastPriceDate": "2026-12-04",
-      "marketValueKRW": 2176084.7324365233
+      "lastPriceDate": "2026-12-05",
+      "marketValueKRW": 2170257.820703125
     }
   ],
   "decisions": [
@@ -601,9 +601,15 @@
       "totalValue": 37506996.09478679,
       "cash": 8166805.432748223,
       "equityValue": 29340190.662038572
+    },
+    {
+      "date": "2026-12-05",
+      "totalValue": 37098933.25345135,
+      "cash": 8166805.432748223,
+      "equityValue": 28932127.820703126
     }
   ],
-  "lastUpdated": "2026-12-04T20:08:48.961631+09:00",
+  "lastUpdated": "2026-12-05T12:43:08.444033+09:00",
   "cashFlows": [
     {
       "date": "2026-09-28",
