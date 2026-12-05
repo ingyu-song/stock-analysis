@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05 21:08",
+  "updatedAt": "2026-12-06 05:37",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -9,11 +9,25 @@
       "name": "애플",
       "items": [
         {
+          "title": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
+          "summary": "AI giants OpenAI and Anthropic and the Trump administration sought Saturday to ease fears about the security of the world's encryption, issuing coordinated statements after a week of alarming warnings and speculation about AI's ability to crack it.Why it matters: The speed at which AI can solve math problems is forcing the government and tech industry to confront a new challenge: How to warn the p",
+          "link": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+          "publishedAt": "2026-12-06 03:50",
+          "outlet": "Axios"
+        },
+        {
           "title": "Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them | Jonathan Freedland",
           "summary": "Clear rules protect society from nuclear risks, bad medicine and dangerous airlines. That AI receives less oversight is a perilous absurdityAs marketing strategies go, it’s certainly bold. This week, yet another tech boss decided the best way to sell his product was to make an already anxious global public freak out just a little more. “Do not ignore this. Do not underestimate it,” the CEO of Clou",
           "link": "https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai",
           "publishedAt": "2026-12-05 01:45",
           "outlet": "The Guardian Business"
+        },
+        {
+          "title": "Apple reportedly faces repair-parts shortages for iPhone Duo amid display complaints - digitimes",
+          "summary": "Apple reportedly faces repair-parts shortages for iPhone Duo amid display complaints  digitimes",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS2FoYXgwLS1rNnNuZTdVZnhzOE9KRC16bDBDaWR3ZkpuOHhaTUxhYzJfd1JhWE54N3dmalp6SkszckZTdUQxengweEJtQ3B1Vzl1TFhuQmtiQnFnZW9HZkhhTkFoNFQtRUl0NWFXMGZQbzBYSWhxZnlUd1dtNERJUnpvU0FMcXo2M1dfMURTeTBnX1E?oc=5",
+          "publishedAt": "2026-12-03 13:10",
+          "outlet": "DigiTimes"
         }
       ]
     },
@@ -22,10 +36,24 @@
       "name": "알파벳 A",
       "items": [
         {
+          "title": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
+          "summary": "AI giants OpenAI and Anthropic and the Trump administration sought Saturday to ease fears about the security of the world's encryption, issuing coordinated statements after a week of alarming warnings and speculation about AI's ability to crack it.Why it matters: The speed at which AI can solve math problems is forcing the government and tech industry to confront a new challenge: How to warn the p",
+          "link": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+          "publishedAt": "2026-12-06 03:50",
+          "outlet": "Axios"
+        },
+        {
+          "title": "ROSEN, SKILLED INVESTOR COUNSEL, Encourages Alphabet Inc. Investors to Secure Counsel in Securities Class Action - GOOGL, GOOG, GOOGM, GOOGN",
+          "summary": "<img src=\"https://api.newsfilecorp.com/newsinfo/327310/208\" id=\"208\" width=\"2\" height=\"2\" style=\"width: 1px;  height: 1px;border: 0px solid;\">New York, New York--(Newsfile Corp. - December 5, 2026) - <b>WHY: </b>Rosen Law Firm, a global investor rights law firm, announces a class action lawsuit on behalf of purchasers of securities of Alphabet Inc.",
+          "link": "https://markets.businessinsider.com/news/stocks/rosen-skilled-investor-counsel-encourages-alphabet-inc.-investors-to-secure-counsel-in-securities-class-action-googl-goog-googm-googn-1036806758",
+          "publishedAt": "2026-12-06 03:19",
+          "outlet": "Business Insider Markets"
+        },
+        {
           "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
           "summary": "",
           "link": "https://www.investing.com/news/stock-market-news/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-5068358",
-          "publishedAt": "2026-12-05 19:48",
+          "publishedAt": "2026-12-05 23:30",
           "outlet": "Investing.com"
         },
         {
@@ -49,18 +77,24 @@
       "name": "코인베이스 글로벌",
       "items": [
         {
-          "title": "Strategy, Coinbase raised to Neutral from Sell at Monness, Crespi, Hardt",
-          "summary": "",
-          "link": "https://seekingalpha.com/news/4679693-strategy-coinbase-raised-to-neutral-from-sell-at-monness-crespi-hardt?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
-          "publishedAt": "2026-12-05 04:19",
-          "outlet": "Business Insider Markets"
-        },
-        {
           "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
           "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
           "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
           "publishedAt": "2026-12-04 01:13",
           "outlet": "CNBC Finance"
+        }
+      ]
+    },
+    {
+      "ticker": "INTC",
+      "name": "인텔",
+      "items": [
+        {
+          "title": "Intel says server CPU demand will outstrip supply in 2027 - digitimes",
+          "summary": "Intel says server CPU demand will outstrip supply in 2027  digitimes",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc2FUMVlMUjhIX3JabWo4ZjU0MXlIUHhzMUNHSlNWeWJqV0RMdzNoZFFMcHE5OEJzQ3JZamlfUm91R3Jpc1N3ckRqZU56ZUEtZkVobTB5dUZrRElMVFpwUjlNdG1lZjNhZDJzZGtWQjZzOUl2RTJEbVBrOFZvUU5NVHNnY21uazVP?oc=5",
+          "publishedAt": "2026-12-03 14:57",
+          "outlet": "DigiTimes"
         }
       ]
     }
