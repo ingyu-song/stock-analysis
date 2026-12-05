@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05 04:45",
+  "updatedAt": "2026-12-05 11:29",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -21,6 +21,13 @@
       "ticker": "GOOGL",
       "name": "알파벳 A",
       "items": [
+        {
+          "title": "Amazon Chases Google’s TPU Momentum With a Fast Inference Chip - The Information",
+          "summary": "Amazon Chases Google’s TPU Momentum With a Fast Inference Chip  The Information",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSENaeFVoRnc2dDZmLWlfRUYtUGQ0N05KNkJBcEhNalltSUNxdHFQTHRFSVdCcklfNmdUV25GWWxDUkE1elB6dWtlbDZJVmMxX2RJM3dnT1l4ZFlWTjdzdlZGejhxUlh2a0NxemFwaU1EWEg0eFZoLUREaEtzZUtMZFBzYnQxenZOMWJpX3NVNFdIYU9fTlpfNzZEak9LVnVTN1N3YU9GRTlMSEU?oc=5",
+          "publishedAt": "2026-12-05 01:00",
+          "outlet": "The Information"
+        },
         {
           "title": "The $200 Billion Post-Quantum Warning From OpenAI, Google, Cloudflare - Forbes",
           "summary": "The $200 Billion Post-Quantum Warning From OpenAI, Google, Cloudflare  Forbes",
@@ -61,6 +68,19 @@
           "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
           "publishedAt": "2026-12-04 01:13",
           "outlet": "CNBC Finance"
+        }
+      ]
+    },
+    {
+      "ticker": "MC.PA",
+      "name": "LVMH 모에헤네시",
+      "items": [
+        {
+          "title": "Damien Bertrand, the luxury veteran stepping up at Louis Vuitton",
+          "summary": "The smooth-talking Frenchman has been tasked with reviving momentum at LVMH’s crown jewel",
+          "link": "https://www.ft.com/content/acd8997a-cc96-4da9-9b96-0d0ad3396837?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-05 03:00",
+          "outlet": "Financial Times"
         }
       ]
     }
