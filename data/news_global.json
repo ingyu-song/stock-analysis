@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05 11:29",
+  "updatedAt": "2026-12-05 21:08",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -22,18 +22,18 @@
       "name": "알파벳 A",
       "items": [
         {
+          "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
+          "summary": "",
+          "link": "https://www.investing.com/news/stock-market-news/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-5068358",
+          "publishedAt": "2026-12-05 19:48",
+          "outlet": "Investing.com"
+        },
+        {
           "title": "Amazon Chases Google’s TPU Momentum With a Fast Inference Chip - The Information",
           "summary": "Amazon Chases Google’s TPU Momentum With a Fast Inference Chip  The Information",
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSENaeFVoRnc2dDZmLWlfRUYtUGQ0N05KNkJBcEhNalltSUNxdHFQTHRFSVdCcklfNmdUV25GWWxDUkE1elB6dWtlbDZJVmMxX2RJM3dnT1l4ZFlWTjdzdlZGejhxUlh2a0NxemFwaU1EWEg0eFZoLUREaEtzZUtMZFBzYnQxenZOMWJpX3NVNFdIYU9fTlpfNzZEak9LVnVTN1N3YU9GRTlMSEU?oc=5",
           "publishedAt": "2026-12-05 01:00",
           "outlet": "The Information"
-        },
-        {
-          "title": "The $200 Billion Post-Quantum Warning From OpenAI, Google, Cloudflare - Forbes",
-          "summary": "The $200 Billion Post-Quantum Warning From OpenAI, Google, Cloudflare  Forbes",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVHRZNUI2SEhVMl8yZWVleTVuell1NkhPSVNoaXk1Mkd4TTNrTk12YXdEbm9iNkdKdWNKeVlxMFFPSm9DWTNZa2l0cnBPM3hoRFFjaDI3cGJRd3czMF9pY2R1TVdXS0RCeFIxLWxVR2RTelZCb0s3UEJONW5neFFBdk9xVzNmd25VWFFrYlBzRUk1Nmt3Z080M3lvU29FNWNBdjktbTdOWDZfZnp6UWZLemRCY2ppWEZ6aE5B?oc=5",
-          "publishedAt": "2026-12-04 12:32",
-          "outlet": "Forbes Markets"
         },
         {
           "title": "Google’s Gemini Becomes Hottest Distillation Target in China After Rivals Crack Down - The Information",
@@ -56,31 +56,11 @@
           "outlet": "Business Insider Markets"
         },
         {
-          "title": "Coinbase CEO Suddenly Declares ‘Code Red’ As Massive $1 Trillion Crypto Crash Accelerates Bitcoin Price Panic - Forbes",
-          "summary": "Coinbase CEO Suddenly Declares ‘Code Red’ As Massive $1 Trillion Crypto Crash Accelerates Bitcoin Price Panic  Forbes",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQ3dsbkFWNmkyU1kzNEw2MWktRi1vMG1zTWQwSXRHeXQ4Q0FVMnZZZTE4Vkc1aUhUMEhBYWU5aDNheXZzQV9qNVNYRlFTRjBxNzFoQmZtOEhVOEtKT3ZndUF1Ujc1cTllVFV1MXEzajBxem9Yd2pGQzNWUkItZy11Q0VxcWs5SVNZNkl0WE04aGlERmItRHFpeWNudDB6QTduLTViMlljbGh0N2VnWnBzbkpSanJacHQ2TUYwSGFNVHVaVVVLZGhEWV9VSU9pOUpTUXJvMnJVREJuSzY5UE9EVDhOZlNNREYzNUVGRXdfNVg2eFBn?oc=5",
-          "publishedAt": "2026-12-04 17:41",
-          "outlet": "Forbes Markets"
-        },
-        {
           "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
           "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
           "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
           "publishedAt": "2026-12-04 01:13",
           "outlet": "CNBC Finance"
-        }
-      ]
-    },
-    {
-      "ticker": "MC.PA",
-      "name": "LVMH 모에헤네시",
-      "items": [
-        {
-          "title": "Damien Bertrand, the luxury veteran stepping up at Louis Vuitton",
-          "summary": "The smooth-talking Frenchman has been tasked with reviving momentum at LVMH’s crown jewel",
-          "link": "https://www.ft.com/content/acd8997a-cc96-4da9-9b96-0d0ad3396837?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-05 03:00",
-          "outlet": "Financial Times"
         }
       ]
     }
