@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06 21:05",
+  "updatedAt": "2026-12-07 05:39",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -8,13 +8,6 @@
       "ticker": "AAPL",
       "name": "애플",
       "items": [
-        {
-          "title": "Apple iPhone 18 Release Date: March 2027 Launch Under Pressure After New Report - Forbes",
-          "summary": "Apple iPhone 18 Release Date: March 2027 Launch Under Pressure After New Report  Forbes",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRXN1MHVfdXNUQ0JwN2Z0bmJLSWZTSDFsUHN0QmdDYnBhZ0EzRzdmZlV6Tks2UVhfUTVjTm9ObGZVN0twOEI1bTVJNEo5RXFGVC16TmZmWHlRMjZNc1luVnpTRU5lbUwtUnR5amZZRnV4Nk1saXloUWZxa0VtaThRRjQ0TG9tSVIxMmFRbFhHQzhaekpTVlQ2UEdNenZaWVVBVnBiT0RnOGxPS2otOHlhN0VNTEtWWC1iMTV1WjduNENzOWtLaUJ2MTBkNA?oc=5",
-          "publishedAt": "2026-12-06 05:00",
-          "outlet": "Forbes Markets"
-        },
         {
           "title": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
           "summary": "AI giants OpenAI and Anthropic and the Trump administration sought Saturday to ease fears about the security of the world's encryption, issuing coordinated statements after a week of alarming warnings and speculation about AI's ability to crack it.Why it matters: The speed at which AI can solve math problems is forcing the government and tech industry to confront a new challenge: How to warn the p",
@@ -29,18 +22,25 @@
       "name": "알파벳 A",
       "items": [
         {
+          "title": "ROSEN, LEADING INVESTOR COUNSEL, Encourages Alphabet Inc. Investors to Secure Counsel in Securities Class Action - GOOGL, GOOG, GOOGM, GOOGN",
+          "summary": "<img src=\"https://api.newsfilecorp.com/newsinfo/327312/208\" id=\"208\" width=\"2\" height=\"2\" style=\"width: 1px;  height: 1px;border: 0px solid;\">New York, New York--(Newsfile Corp. - December 6, 2026) - <b>WHY: </b>Rosen Law Firm, a global investor rights law firm, announces a class action lawsuit on behalf of purchasers of securities of Alphabet Inc.",
+          "link": "https://markets.businessinsider.com/news/stocks/rosen-leading-investor-counsel-encourages-alphabet-inc.-investors-to-secure-counsel-in-securities-class-action-googl-goog-googm-googn-1036827211",
+          "publishedAt": "2026-12-07 03:24",
+          "outlet": "Business Insider Markets"
+        },
+        {
+          "title": "Exclusive: The NSA's secret scramble to slow down AI",
+          "summary": "I spent the week bouncing between D.C. and San Francisco and picked up some very illuminating insight into the encryption firestorm.It's been brewing since summer in private conversations between the Trump administration and the frontier labs. The secret held for months.At least three frontier AI companies — Anthropic, OpenAI and to a lesser extent Google — told the NSA and Center for AI Standards",
+          "link": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+          "publishedAt": "2026-12-06 23:10",
+          "outlet": "Axios"
+        },
+        {
           "title": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
           "summary": "AI giants OpenAI and Anthropic and the Trump administration sought Saturday to ease fears about the security of the world's encryption, issuing coordinated statements after a week of alarming warnings and speculation about AI's ability to crack it.Why it matters: The speed at which AI can solve math problems is forcing the government and tech industry to confront a new challenge: How to warn the p",
           "link": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
           "publishedAt": "2026-12-06 03:50",
           "outlet": "Axios"
-        },
-        {
-          "title": "ROSEN, SKILLED INVESTOR COUNSEL, Encourages Alphabet Inc. Investors to Secure Counsel in Securities Class Action - GOOGL, GOOG, GOOGM, GOOGN",
-          "summary": "<img src=\"https://api.newsfilecorp.com/newsinfo/327310/208\" id=\"208\" width=\"2\" height=\"2\" style=\"width: 1px;  height: 1px;border: 0px solid;\">New York, New York--(Newsfile Corp. - December 5, 2026) - <b>WHY: </b>Rosen Law Firm, a global investor rights law firm, announces a class action lawsuit on behalf of purchasers of securities of Alphabet Inc.",
-          "link": "https://markets.businessinsider.com/news/stocks/rosen-skilled-investor-counsel-encourages-alphabet-inc.-investors-to-secure-counsel-in-securities-class-action-googl-goog-googm-googn-1036806758",
-          "publishedAt": "2026-12-06 03:19",
-          "outlet": "Business Insider Markets"
         },
         {
           "title": "Amazon Chases Google’s TPU Momentum With a Fast Inference Chip - The Information",
@@ -61,6 +61,19 @@
           "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
           "publishedAt": "2026-12-04 01:13",
           "outlet": "CNBC Finance"
+        }
+      ]
+    },
+    {
+      "ticker": "INTC",
+      "name": "인텔",
+      "items": [
+        {
+          "title": "Exclusive: The NSA's secret scramble to slow down AI",
+          "summary": "I spent the week bouncing between D.C. and San Francisco and picked up some very illuminating insight into the encryption firestorm.It's been brewing since summer in private conversations between the Trump administration and the frontier labs. The secret held for months.At least three frontier AI companies — Anthropic, OpenAI and to a lesser extent Google — told the NSA and Center for AI Standards",
+          "link": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+          "publishedAt": "2026-12-06 23:10",
+          "outlet": "Axios"
         }
       ]
     }
