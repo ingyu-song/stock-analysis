@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06 05:37",
+  "updatedAt": "2026-12-06 11:23",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -50,24 +50,10 @@
           "outlet": "Business Insider Markets"
         },
         {
-          "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
-          "summary": "",
-          "link": "https://www.investing.com/news/stock-market-news/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-5068358",
-          "publishedAt": "2026-12-05 23:30",
-          "outlet": "Investing.com"
-        },
-        {
           "title": "Amazon Chases Google’s TPU Momentum With a Fast Inference Chip - The Information",
           "summary": "Amazon Chases Google’s TPU Momentum With a Fast Inference Chip  The Information",
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSENaeFVoRnc2dDZmLWlfRUYtUGQ0N05KNkJBcEhNalltSUNxdHFQTHRFSVdCcklfNmdUV25GWWxDUkE1elB6dWtlbDZJVmMxX2RJM3dnT1l4ZFlWTjdzdlZGejhxUlh2a0NxemFwaU1EWEg0eFZoLUREaEtzZUtMZFBzYnQxenZOMWJpX3NVNFdIYU9fTlpfNzZEak9LVnVTN1N3YU9GRTlMSEU?oc=5",
           "publishedAt": "2026-12-05 01:00",
-          "outlet": "The Information"
-        },
-        {
-          "title": "Google’s Gemini Becomes Hottest Distillation Target in China After Rivals Crack Down - The Information",
-          "summary": "Google’s Gemini Becomes Hottest Distillation Target in China After Rivals Crack Down  The Information",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSjF1V2tweGRJa1pESjdZbmtlN1lzQmV3WXlITVBmVlAwWE0zT1E4VUNLVHpFc1E4b2NUQ3N1Vnk0aER3T21IZ1FteTdlQkFBNHhVcWFic3hBcjN6SjhoM2xDeUdVZDltNTdwb3RIRDZJUFRrYlZ5RTV0eFp0Zjh2a1VlOURFZU1RWHpUU0pDM0hEaWZYY3hLdmlfT2ViYXphbFZCM2ZQZ294SklxRHc?oc=5",
-          "publishedAt": "2026-12-03 09:00",
           "outlet": "The Information"
         }
       ]
