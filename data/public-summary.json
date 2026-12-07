@@ -1,16 +1,39 @@
 {
-  "updatedAt": "2026-12-07 16:49",
+  "updatedAt": "2026-12-07 17:32",
+  "inceptionDate": "2026-08-12",
   "currency": "KRW",
-  "totalAUM": 41853931,
-  "equityValue": 30584337,
-  "cashValue": 11269594,
-  "cashPct": 26.93,
+  "totalAUM": 41785799,
+  "equityValue": 30542648,
+  "cashValue": 11243151,
+  "cashPct": 26.91,
   "totalCost": 32038179,
-  "pnlBase": -1453842,
-  "pnlPct": -4.54,
-  "dailyPnl": -372029,
-  "dailyPct": -0.88,
+  "pnlBase": -1495531,
+  "pnlPct": -4.67,
+  "dailyPnl": -440161,
+  "dailyPct": -1.04,
   "positionsCount": 14,
-  "fxUSD": 1313.63,
-  "fxEUR": 1421.2
+  "fxUSD": 1310.28,
+  "fxEUR": 1421.4,
+  "periods": {
+    "1D": {
+      "returnPct": -1.04,
+      "baseDate": "2026-12-04",
+      "cappedToInception": false
+    },
+    "1W": {
+      "returnPct": -1.49,
+      "baseDate": "2026-11-30",
+      "cappedToInception": false
+    },
+    "1M": {
+      "returnPct": -4.42,
+      "baseDate": "2026-11-06",
+      "cappedToInception": false
+    },
+    "6M": {
+      "returnPct": -4.67,
+      "baseDate": "2026-08-12",
+      "cappedToInception": true
+    }
+  }
 }

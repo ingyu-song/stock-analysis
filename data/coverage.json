@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07 16:49",
+  "updatedAt": "2026-12-07 17:32",
   "note": "내 커버리지 — 보유 중이거나 보유했던 단일 종목 + 직접 지정한 종목. ETF는 제외.",
   "names": [
     {
@@ -16,7 +16,8 @@
       "newsAliases": [
         "Medicube",
         "APR Corp"
-      ]
+      ],
+      "nextEarnings": "2027-02-03"
     },
     {
       "ticker": "AAPL",
@@ -32,7 +33,8 @@
       "newsAliases": [
         "Apple",
         "AAPL"
-      ]
+      ],
+      "nextEarnings": "2027-01-28"
     },
     {
       "ticker": "GOOGL",
@@ -50,7 +52,8 @@
         "Alphabet",
         "Google",
         "GOOGL"
-      ]
+      ],
+      "nextEarnings": "2027-02-03"
     },
     {
       "ticker": "COIN",
@@ -66,7 +69,8 @@
       "newsAliases": [
         "Coinbase",
         "COIN)"
-      ]
+      ],
+      "nextEarnings": "2027-02-11"
     },
     {
       "ticker": "CRCL",
@@ -83,7 +87,8 @@
         "Circle Internet",
         "CRCL",
         "USDC"
-      ]
+      ],
+      "nextEarnings": "2027-02-24"
     },
     {
       "ticker": "CRWD",
@@ -99,7 +104,8 @@
       "newsAliases": [
         "CrowdStrike",
         "CRWD"
-      ]
+      ],
+      "nextEarnings": "2027-03-02"
     },
     {
       "ticker": "PANW",
@@ -117,7 +123,8 @@
       "newsAliases": [
         "Palo Alto Networks",
         "PANW"
-      ]
+      ],
+      "nextEarnings": "2027-02-16"
     },
     {
       "ticker": "PG",
@@ -135,14 +142,15 @@
         "Procter & Gamble",
         "Procter and Gamble",
         "P&G"
-      ]
+      ],
+      "nextEarnings": "2027-01-22"
     },
     {
       "ticker": "MC.PA",
       "name": "LVMH 모에헤네시",
       "currency": "EUR",
-      "price": 396.65,
-      "prevClose": 399.65,
+      "price": 396.0,
+      "prevClose": 395.55,
       "newsQuery": "LVMH 주가",
       "newsMatch": [
         "LVMH",
@@ -151,7 +159,8 @@
       "newsAliases": [
         "LVMH",
         "Louis Vuitton"
-      ]
+      ],
+      "nextEarnings": "2027-01-26"
     },
     {
       "ticker": "INTC",
@@ -167,7 +176,8 @@
       "newsAliases": [
         "Intel",
         "INTC"
-      ]
+      ],
+      "nextEarnings": "2027-01-28"
     },
     {
       "ticker": "GLW",
@@ -183,7 +193,8 @@
       "newsAliases": [
         "Corning",
         "GLW"
-      ]
+      ],
+      "nextEarnings": "2027-01-26"
     },
     {
       "ticker": "SONY",
@@ -199,7 +210,8 @@
       "newsAliases": [
         "Sony",
         "SONY"
-      ]
+      ],
+      "nextEarnings": "2027-02-04"
     },
     {
       "ticker": "080220.KQ",
@@ -227,7 +239,8 @@
       ],
       "newsAliases": [
         "Hanwha Aerospace"
-      ]
+      ],
+      "nextEarnings": "2027-02-12"
     },
     {
       "ticker": "HWM",
@@ -244,7 +257,8 @@
         "Howmet"
       ],
       "price": 228.64,
-      "prevClose": 231.35
+      "prevClose": 231.35,
+      "nextEarnings": "2027-02-18"
     },
     {
       "ticker": "108490.KQ",
@@ -274,7 +288,8 @@
       "newsAliases": [
         "UnitedHealth",
         "UNH"
-      ]
+      ],
+      "nextEarnings": "2027-01-12"
     },
     {
       "ticker": "SMR",
@@ -290,7 +305,8 @@
       "newsAliases": [
         "NuScale",
         "SMR"
-      ]
+      ],
+      "nextEarnings": "2027-02-25"
     }
   ]
 }
