@@ -2,7 +2,7 @@
   "startDate": "2026-08-12",
   "baseCurrency": "KRW",
   "startingAUM": 46500000,
-  "cash": 8166805.432748223,
+  "cash": 12804305.432748223,
   "holdings": [
     {
       "ticker": "MSFT",
@@ -13,18 +13,18 @@
       "firstBought": "2026-08-12",
       "lastPrice": 450.0,
       "lastPriceDate": "2026-12-07",
-      "marketValueKRW": 10613268.0
+      "marketValueKRW": 10618290.197753906
     },
     {
       "ticker": "005930.KS",
       "name": "삼성전자",
       "currency": "KRW",
-      "shares": 85,
+      "shares": 60,
       "avgCost": 255500.0,
       "firstBought": "2026-08-12",
       "lastPrice": 185500.0,
       "lastPriceDate": "2026-12-07",
-      "marketValueKRW": 15767500.0
+      "marketValueKRW": 11130000.0
     },
     {
       "ticker": "D05.SI",
@@ -33,9 +33,9 @@
       "shares": 32,
       "avgCost": 77.82937431335449,
       "firstBought": "2026-08-12",
-      "lastPrice": 65.72000122070312,
+      "lastPrice": 65.7300033569336,
       "lastPriceDate": "2026-12-07",
-      "marketValueKRW": 2131199.745185547
+      "marketValueKRW": 2130998.2900443375
     }
   ],
   "decisions": [
@@ -160,6 +160,26 @@
       ],
       "portfolioValueAfter": 42279491,
       "cashAfter": 8166805,
+      "dryRun": false
+    },
+    {
+      "date": "2026-12-07",
+      "portfolioValueBefore": 36683594,
+      "cashBefore": 8166805,
+      "marketView": "삼성전자는 지난 두 달간 리밸런싱(총 28주 매도)에도 불구하고 주가 추가 하락(-27.4%)으로 여전히 비중이 43.0%에 달해 25% 상한을 크게 초과하고 있습니다. HBM/AI 메모리 수요 확대라는 장기 해자 논지는 유효하다고 판단하나, 레거시 메모리 가격 조정 및 업황 변동성으로 인한 단기 조정이 예상보다 길어지고 있어 단일 종목 집중 리스크를 더 적극적으로 줄일 필요가 있습니다. MSFT는 Azure/오피스 구조적 성장 논지가 유지되고 있으나 평가손 상태(-10.7%)로, 최근 AI 인프라 투자 부담에 대한 우려가 반영된 것으로 보여 추가 매수보다는 보유를 유지합니다. DBS는 안정적 ROE와 배당 기반 금융 코어 포지션으로 계속 보유하며, 이번 달은 신규 종목 편입 없이 삼성전자 비중을 추가로 낮추는 데 집중합니다.",
+      "trades": [
+        {
+          "action": "sell",
+          "ticker": "005930.KS",
+          "name": "삼성전자",
+          "shares": 25,
+          "rationale": "메모리 반도체 과점 사업자로서 HBM 등 AI向 구조적 수요 확대라는 장기 논지는 여전히 유효하나, 레거시 메모리 가격 조정과 재고 우려로 주가 약세가 예상보다 길어지며 평단 대비 -27.4%까지 하락했습니다. 두 차례 리밸런싱에도 비중이 43.0%로 25% 상한을 크게 상회하고 있어 단일 종목 리스크 관리 차원에서 추가 매도가 불가피합니다. 사업 펀더멘털 자체를 부정하는 것이 아니라 포트폴리오 집중도 조절이 목적이며, 매도 후에도 핵심 보유 종목으로는 유지할 계획입니다.",
+          "price": 185500.0,
+          "status": "filled"
+        }
+      ],
+      "portfolioValueAfter": 36683594,
+      "cashAfter": 12804305,
       "dryRun": false
     }
   ],
@@ -610,12 +630,12 @@
     },
     {
       "date": "2026-12-07",
-      "totalValue": 36678773.17793377,
-      "cash": 8166805.432748223,
-      "equityValue": 28511967.745185547
+      "totalValue": 36683594,
+      "cash": 12804305,
+      "equityValue": 23879288
     }
   ],
-  "lastUpdated": "2026-12-07T17:32:14.719142+09:00",
+  "lastUpdated": "2026-12-07T08:47:27.726312+00:00",
   "cashFlows": [
     {
       "date": "2026-09-28",
