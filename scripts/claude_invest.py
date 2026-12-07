@@ -16,6 +16,7 @@ Usage:
 import argparse
 import datetime
 import json
+import math
 import os
 import sys
 from pathlib import Path
@@ -118,10 +119,12 @@ def save_portfolio(portfolio: dict) -> None:
 
 def fetch_price_and_currency(ticker: str):
     tk = yf.Ticker(ticker)
-    hist = tk.history(period="5d")
-    if hist.empty:
+    # yfinance sometimes returns today's row with a NaN close (seen 2026-12-01,
+    # which crashed the monthly run); use the last real close instead
+    closes = tk.history(period="5d")["Close"].dropna()
+    if closes.empty:
         return None, None
-    price = float(hist["Close"].iloc[-1])
+    price = float(closes.iloc[-1])
     currency = None
     try:
         currency = tk.fast_info.get("currency")
@@ -373,6 +376,8 @@ def main():
     equity_before = sum(h["marketValueKRW"] for h in priced_holdings)
     total_before = cash_before + equity_before
     print(f"  AUM before: {total_before:,.0f} KRW (cash {cash_before:,.0f}, equity {equity_before:,.0f})")
+    if not math.isfinite(total_before):
+        sys.exit("AUM before is not a number (a price or FX rate came back empty) — stopping before the Claude API call.")
 
     if args.ask:
         print("Asking Claude (read-only, nothing will be written)...")
