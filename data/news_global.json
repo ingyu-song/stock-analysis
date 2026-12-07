@@ -1,26 +1,20 @@
 {
-  "updatedAt": "2026-12-07 05:39",
+  "updatedAt": "2026-12-07 11:37",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
   "coverage": [
     {
-      "ticker": "AAPL",
-      "name": "애플",
-      "items": [
-        {
-          "title": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
-          "summary": "AI giants OpenAI and Anthropic and the Trump administration sought Saturday to ease fears about the security of the world's encryption, issuing coordinated statements after a week of alarming warnings and speculation about AI's ability to crack it.Why it matters: The speed at which AI can solve math problems is forcing the government and tech industry to confront a new challenge: How to warn the p",
-          "link": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
-          "publishedAt": "2026-12-06 03:50",
-          "outlet": "Axios"
-        }
-      ]
-    },
-    {
       "ticker": "GOOGL",
       "name": "알파벳 A",
       "items": [
+        {
+          "title": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI - The Information",
+          "summary": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI  The Information",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVB3RUt1WDZJNm9MR1lXdFA5UTZFdTFwSFBSZnVRZ1loQTZwdnNRYUpFenk3QmJQR2RKem5sUDZGUWlCWHZiUFJzR3VyQnRtOGdHWUM5OThxaC1iTk5XRkpLOXh5TUNZckUwNXZ4NWV3LUpNZzViZHRELVk4Rk51TUo4SFEwRlB3Q19lUld1d1hEcVAzdks2OTVsUFhuelBNRVE?oc=5",
+          "publishedAt": "2026-12-07 04:00",
+          "outlet": "The Information"
+        },
         {
           "title": "ROSEN, LEADING INVESTOR COUNSEL, Encourages Alphabet Inc. Investors to Secure Counsel in Securities Class Action - GOOGL, GOOG, GOOGM, GOOGN",
           "summary": "<img src=\"https://api.newsfilecorp.com/newsinfo/327312/208\" id=\"208\" width=\"2\" height=\"2\" style=\"width: 1px;  height: 1px;border: 0px solid;\">New York, New York--(Newsfile Corp. - December 6, 2026) - <b>WHY: </b>Rosen Law Firm, a global investor rights law firm, announces a class action lawsuit on behalf of purchasers of securities of Alphabet Inc.",
@@ -33,13 +27,6 @@
           "summary": "I spent the week bouncing between D.C. and San Francisco and picked up some very illuminating insight into the encryption firestorm.It's been brewing since summer in private conversations between the Trump administration and the frontier labs. The secret held for months.At least three frontier AI companies — Anthropic, OpenAI and to a lesser extent Google — told the NSA and Center for AI Standards",
           "link": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
           "publishedAt": "2026-12-06 23:10",
-          "outlet": "Axios"
-        },
-        {
-          "title": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
-          "summary": "AI giants OpenAI and Anthropic and the Trump administration sought Saturday to ease fears about the security of the world's encryption, issuing coordinated statements after a week of alarming warnings and speculation about AI's ability to crack it.Why it matters: The speed at which AI can solve math problems is forcing the government and tech industry to confront a new challenge: How to warn the p",
-          "link": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
-          "publishedAt": "2026-12-06 03:50",
           "outlet": "Axios"
         },
         {
