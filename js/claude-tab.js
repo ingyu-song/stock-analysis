@@ -210,6 +210,19 @@ function renderDecisionLog(p) {
             .join("")
         : `<p class="hint">이번 달은 매매 없이 관망했습니다.</p>`;
 
+      const verdictLabel = { buy: "매수", watch: "관찰", reject: "기각" };
+      const verdictPill = { buy: "good", watch: "warning", reject: "critical" };
+      const candidates = (d.candidatesReviewed || []).length
+        ? `<details style="margin-top:8px;">
+            <summary class="hint" style="cursor:pointer;">검토한 후보 ${d.candidatesReviewed.length}개</summary>
+            ${d.candidatesReviewed
+              .map(c => `<div class="hint" style="margin:6px 0;">
+                <span class="status-pill status-${verdictPill[c.verdict] || "good"}">${verdictLabel[c.verdict] || c.verdict}</span>
+                ${c.ticker} · ${c.name} — ${c.reason}</div>`)
+              .join("")}
+          </details>`
+        : "";
+
       return `
         <div class="pf-decision" style="padding:16px 0; border-bottom:0.5px solid var(--gridline);">
           <div style="display:flex; align-items:center; gap:10px; margin-bottom:8px; flex-wrap:wrap;">
@@ -220,9 +233,32 @@ function renderDecisionLog(p) {
           </div>
           <p style="font-size:13.5px; line-height:1.6; margin-bottom:10px;">${d.marketView}</p>
           ${tradeRows}
+          ${candidates}
         </div>`;
     })
     .join("");
+}
+
+function renderStrategy(p) {
+  const root = document.getElementById("claudeStrategy");
+  const st = p.strategy;
+  if (!root) return;
+  if (!st || !st.houseThesis) {
+    root.innerHTML = `<p class="hint">다음 월간 실행 때 Claude가 운용 논지와 종목별 킬 조건을 처음 작성합니다.</p>`;
+    return;
+  }
+  const rows = Object.entries(st.holdingTheses || {})
+    .map(([tk, t]) => `
+      <div style="padding:8px 0; border-top:0.5px solid var(--gridline);">
+        <strong>${tk}</strong>
+        <div class="hint" style="margin:2px 0;">${t.thesis}</div>
+        <div class="hint" style="margin:2px 0;">킬 조건: ${t.killCriteria}</div>
+      </div>`)
+    .join("");
+  root.innerHTML = `
+    <p style="font-size:13.5px; line-height:1.6; margin-bottom:10px;">${st.houseThesis}</p>
+    <p class="hint">${st.updated} 갱신</p>
+    ${rows}`;
 }
 
 function render(p) {
@@ -230,6 +266,7 @@ function render(p) {
   renderHoldingsTable(p);
   renderAllocationChart(p);
   renderValueChart(p);
+  renderStrategy(p);
   renderDecisionLog(p);
 }
 
