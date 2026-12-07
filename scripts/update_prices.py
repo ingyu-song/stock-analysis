@@ -36,6 +36,59 @@ FX_TICKERS = {"USD": "USDKRW=X", "EUR": "EURKRW=X", "SGD": "SGDKRW=X"}
 KST = zoneinfo.ZoneInfo("Asia/Seoul")
 
 _quote_cache = {}
+_hist_cache = {}
+
+
+def get_history_closes(ticker, days=220):
+    """Cached daily Close series (date -> float) over the last `days` calendar days."""
+    if ticker in _hist_cache:
+        return _hist_cache[ticker]
+    start = (now_kst().date() - datetime.timedelta(days=days)).isoformat()
+    try:
+        hist = yf.Ticker(ticker).history(start=start, auto_adjust=False)
+        closes = hist["Close"].dropna() if not hist.empty else None
+        if closes is not None and len(closes):
+            pts = [(d.date(), float(v)) for d, v in closes.items()]
+            _hist_cache[ticker] = pts
+            return pts
+    except Exception:
+        pass
+    _hist_cache[ticker] = []
+    return []
+
+
+def close_for_window(pts, window_key, inception_date):
+    """Return (base_price, last_price, base_date_str, capped) for 1D, 1W, 1M, 6M."""
+    if not pts:
+        return None, None, None, False
+    last_date, last_px = pts[-1]
+    if window_key == "1D":
+        if len(pts) >= 2:
+            return pts[-2][1], last_px, pts[-2][0].isoformat(), False
+        return last_px, last_px, last_date.isoformat(), False
+
+    delta_days = {"1W": 7, "1M": 30, "6M": 183}[window_key]
+    raw_target = last_date - datetime.timedelta(days=delta_days)
+    capped = window_key == "6M" and raw_target < inception_date
+    target = inception_date if capped else raw_target
+
+    if capped:
+        # First trading close on or after inception (matches existing benchmarks baseline)
+        for d, v in pts:
+            if d >= target:
+                return v, last_px, d.isoformat(), True
+        return pts[0][1], last_px, pts[0][0].isoformat(), True
+
+    # Most recent trading close on or before target
+    cand = None
+    for d, v in pts:
+        if d <= target:
+            cand = (d, v)
+        else:
+            break
+    if cand is None:
+        cand = pts[0]
+    return cand[1], last_px, cand[0].isoformat(), False
 
 
 def quote(ticker):
@@ -210,8 +263,64 @@ def write_public_summary(book, rates, prev_rates):
     daily_base = day_prev + cash_prev
     daily_pct = (daily_pnl / daily_base * 100.0) if daily_base > 0 else 0.0
 
+    # Multi-timeframe aggregate returns: 1D, 1W, 1M, 6M (capped at inception date)
+    inception_str = "2026-08-12"
+    try:
+        bm_meta = json.loads(BENCHMARK_PATH.read_text(encoding="utf-8"))
+        inception_str = bm_meta.get("startDate") or inception_str
+    except Exception:
+        pass
+    inception_date = datetime.date.fromisoformat(inception_str)
+
+    fx_hist = {
+        "USD": get_history_closes(FX_TICKERS["USD"]),
+        "EUR": get_history_closes(FX_TICKERS["EUR"]),
+        "SGD": get_history_closes(FX_TICKERS["SGD"]),
+    }
+
+    def portfolio_window_return(win_key):
+        if win_key == "1D":
+            _, _, bd, _ = close_for_window(fx_hist["USD"], "1D", inception_date)
+            return {"returnPct": round(daily_pct, 2), "baseDate": bd or now_kst().date().isoformat(), "cappedToInception": False}
+        if win_key == "6M":
+            raw_6m = now_kst().date() - datetime.timedelta(days=183)
+            if raw_6m < inception_date:
+                return {"returnPct": round(pnl_pct, 2), "baseDate": inception_str, "cappedToInception": True}
+
+        fx_base = {"KRW": 1.0}
+        base_dates = []
+        capped_flag = False
+        for cur in ("USD", "EUR", "SGD"):
+            bpx, _, bd, cap = close_for_window(fx_hist[cur], win_key, inception_date)
+            fx_base[cur] = bpx if bpx else fx_now.get(cur, 1.0)
+            if bd:
+                base_dates.append(bd)
+            if cap:
+                capped_flag = True
+
+        cash_b = sum(amt * fx_base.get(cur, 1.0) for cur, amt in cash_by_cur.items())
+        eq_b = 0.0
+        for h in holdings:
+            sh = float(h.get("shares") or 0)
+            cur = h.get("currency") or "KRW"
+            pts = get_history_closes(h["ticker"])
+            bpx, _, _, _ = close_for_window(pts, win_key, inception_date)
+            ref_px = bpx if bpx else float(h.get("price") or 0)
+            eq_b += sh * ref_px * fx_base.get(cur, 1.0)
+
+        base_total = cash_b + eq_b
+        ret_w = ((total_aum / base_total) - 1.0) * 100.0 if base_total > 0 else 0.0
+        return {
+            "returnPct": round(ret_w, 2),
+            "baseDate": min(base_dates) if base_dates else inception_str,
+            "cappedToInception": capped_flag,
+        }
+
+    periods = {k: portfolio_window_return(k) for k in ("1D", "1W", "1M", "6M")}
+
     summary = {
         "updatedAt": book.get("updatedAt"),
+        "inceptionDate": inception_str,
         "currency": "KRW",
         "totalAUM": round(total_aum),
         "equityValue": round(equity_val),
@@ -225,9 +334,10 @@ def write_public_summary(book, rates, prev_rates):
         "positionsCount": len(holdings),
         "fxUSD": round(fx_now["USD"], 2),
         "fxEUR": round(fx_now["EUR"], 2),
+        "periods": periods,
     }
     PUBLIC_SUMMARY_PATH.write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"  public-summary.json updated: AUM ₩{summary['totalAUM']:,} ({summary['pnlPct']:+.2f}%, 1D {summary['dailyPct']:+.2f}%)")
+    print(f"  public-summary.json updated: AUM ₩{summary['totalAUM']:,} (1D {periods['1D']['returnPct']:+.2f}%, 1W {periods['1W']['returnPct']:+.2f}%, 1M {periods['1M']['returnPct']:+.2f}%, 6M {periods['6M']['returnPct']:+.2f}%)")
 
 
 def refresh_claude(rates, failures, dry_run):
@@ -320,32 +430,66 @@ def close_on_or_after(ticker, start):
 def refresh_benchmarks(failures, dry_run):
     book = json.loads(BENCHMARK_PATH.read_text(encoding="utf-8"))
     start = book["startDate"]
+    inception_date = datetime.date.fromisoformat(start)
 
-    fx_start, fx_now, _ = close_on_or_after(FX_TICKERS["USD"], start)
+    fx_pts = get_history_closes(FX_TICKERS["USD"])
+    fx_start, fx_now, _, _ = close_for_window(fx_pts, "6M", inception_date)
     if fx_start:
         book["fxStart"] = round(fx_start, 2)
         book["fxNow"] = round(fx_now, 2)
         book["fxReturnPct"] = round((fx_now / fx_start - 1) * 100, 2)
 
+    fx_periods = {}
+    for wk in ("1D", "1W", "1M", "6M"):
+        fb, fn, fbd, fcap = close_for_window(fx_pts, wk, inception_date)
+        fx_periods[wk] = {
+            "fxBase": round(fb, 2) if fb else None,
+            "fxNow": round(fn, 2) if fn else None,
+            "fxReturnPct": round((fn / fb - 1) * 100, 2) if (fb and fn) else 0.0,
+            "baseDate": fbd,
+            "cappedToInception": fcap,
+        }
+    book["periodsMeta"] = fx_periods
+
     local_fail = 0
     for b in book["items"]:
-        first, last, first_date = close_on_or_after(b["ticker"], start)
-        if first is None:
+        pts = get_history_closes(b["ticker"])
+        if not pts:
             local_fail += 1
             failures.append(b["ticker"])
             print(f"  {b['ticker']:<10} FAILED, keeping {b.get('returnPct')}")
             continue
-        b["startPrice"] = round(first, 2)
-        b["startDateActual"] = first_date
-        b["price"] = round(last, 2)
-        b["returnPct"] = round((last / first - 1) * 100, 2)
-        # also stored in won terms: the user's own return carries FX, so the
-        # like-for-like figure is here even though the strip shows the headline one
-        if b["currency"] == "KRW" or not fx_start:
-            b["returnPctKRW"] = b["returnPct"]
-        else:
-            b["returnPctKRW"] = round((last * fx_now) / (first * fx_start) * 100 - 100, 2)
-        print(f"  {b['ticker']:<10} {b['name']:<12} {b['returnPct']:+7.2f}%  (원화 {b['returnPctKRW']:+.2f}%)  기준 {first_date}")
+
+        b_periods = {}
+        for wk in ("1D", "1W", "1M", "6M"):
+            first, last, first_date, cap = close_for_window(pts, wk, inception_date)
+            if first is None:
+                continue
+            ret_loc = round((last / first - 1) * 100, 2)
+            fb = fx_periods[wk]["fxBase"]
+            fn = fx_periods[wk]["fxNow"]
+            if b["currency"] == "KRW" or not fb or not fn:
+                ret_krw = ret_loc
+            else:
+                ret_krw = round((last * fn) / (first * fb) * 100 - 100, 2)
+            b_periods[wk] = {
+                "basePrice": round(first, 2),
+                "baseDate": first_date,
+                "returnPct": ret_loc,
+                "returnPctKRW": ret_krw,
+                "cappedToInception": cap,
+            }
+
+        b["periods"] = b_periods
+        # Preserve top-level inception / 6M fields for backward compatibility
+        inc = b_periods.get("6M") or {}
+        if inc:
+            b["startPrice"] = inc["basePrice"]
+            b["startDateActual"] = inc["baseDate"]
+            b["price"] = round(pts[-1][1], 2)
+            b["returnPct"] = inc["returnPct"]
+            b["returnPctKRW"] = inc["returnPctKRW"]
+        print(f"  {b['ticker']:<10} {b['name']:<12} 1D {b_periods.get('1D',{}).get('returnPctKRW',0):+6.2f}% | 1W {b_periods.get('1W',{}).get('returnPctKRW',0):+6.2f}% | 1M {b_periods.get('1M',{}).get('returnPctKRW',0):+6.2f}% | 6M {b_periods.get('6M',{}).get('returnPctKRW',0):+6.2f}%")
 
     if local_fail >= len(book["items"]):
         print("  all lookups failed — leaving benchmarks.json alone", file=sys.stderr)
