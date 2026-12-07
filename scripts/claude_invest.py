@@ -248,7 +248,20 @@ def ask_claude(prompt: str) -> str:
     return "".join(b.text for b in response.content if b.type == "text").strip()
 
 
-def call_claude(prompt: str) -> dict:
+def call_claude(prompt: str, attempts: int = 3) -> dict:
+    """The tool call sometimes comes back with the trades payload stuffed into
+    market_view (2026-10-01, 2026-12-07). validate_decision catches it; ask
+    again a couple of times before giving up instead of skipping the month."""
+    for i in range(1, attempts + 1):
+        try:
+            return _call_claude_once(prompt)
+        except RuntimeError as e:
+            print(f"  ! attempt {i}/{attempts} rejected: {e}", file=sys.stderr)
+            if i == attempts:
+                raise
+
+
+def _call_claude_once(prompt: str) -> dict:
     import anthropic
 
     client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"])
