@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-05 12:43",
+  "updatedAt": "2026-12-07 16:49",
   "note": "내 커버리지 — 보유 중이거나 보유했던 단일 종목 + 직접 지정한 종목. ETF는 제외.",
   "names": [
     {
       "ticker": "278470.KS",
       "name": "에이피알",
       "currency": "KRW",
-      "price": 307500.0,
-      "prevClose": 315500.0,
+      "price": 303500.0,
+      "prevClose": 305000.0,
       "newsQuery": "에이피알 메디큐브",
       "newsMatch": [
         "에이피알",
@@ -16,8 +16,7 @@
       "newsAliases": [
         "Medicube",
         "APR Corp"
-      ],
-      "nextEarnings": "2027-02-03"
+      ]
     },
     {
       "ticker": "AAPL",
@@ -33,8 +32,7 @@
       "newsAliases": [
         "Apple",
         "AAPL"
-      ],
-      "nextEarnings": "2027-01-28"
+      ]
     },
     {
       "ticker": "GOOGL",
@@ -52,8 +50,7 @@
         "Alphabet",
         "Google",
         "GOOGL"
-      ],
-      "nextEarnings": "2027-02-03"
+      ]
     },
     {
       "ticker": "COIN",
@@ -69,8 +66,7 @@
       "newsAliases": [
         "Coinbase",
         "COIN)"
-      ],
-      "nextEarnings": "2027-02-11"
+      ]
     },
     {
       "ticker": "CRCL",
@@ -87,8 +83,7 @@
         "Circle Internet",
         "CRCL",
         "USDC"
-      ],
-      "nextEarnings": "2027-02-24"
+      ]
     },
     {
       "ticker": "CRWD",
@@ -104,8 +99,7 @@
       "newsAliases": [
         "CrowdStrike",
         "CRWD"
-      ],
-      "nextEarnings": "2027-03-02"
+      ]
     },
     {
       "ticker": "PANW",
@@ -123,8 +117,7 @@
       "newsAliases": [
         "Palo Alto Networks",
         "PANW"
-      ],
-      "nextEarnings": "2027-02-16"
+      ]
     },
     {
       "ticker": "PG",
@@ -142,8 +135,7 @@
         "Procter & Gamble",
         "Procter and Gamble",
         "P&G"
-      ],
-      "nextEarnings": "2027-01-22"
+      ]
     },
     {
       "ticker": "MC.PA",
@@ -159,8 +151,7 @@
       "newsAliases": [
         "LVMH",
         "Louis Vuitton"
-      ],
-      "nextEarnings": "2027-01-26"
+      ]
     },
     {
       "ticker": "INTC",
@@ -176,8 +167,7 @@
       "newsAliases": [
         "Intel",
         "INTC"
-      ],
-      "nextEarnings": "2027-01-28"
+      ]
     },
     {
       "ticker": "GLW",
@@ -193,8 +183,7 @@
       "newsAliases": [
         "Corning",
         "GLW"
-      ],
-      "nextEarnings": "2027-01-26"
+      ]
     },
     {
       "ticker": "SONY",
@@ -210,15 +199,14 @@
       "newsAliases": [
         "Sony",
         "SONY"
-      ],
-      "nextEarnings": "2027-02-04"
+      ]
     },
     {
       "ticker": "080220.KQ",
       "name": "제주반도체",
       "currency": "KRW",
-      "price": 53200.0,
-      "prevClose": 57800.0,
+      "price": 51600.0,
+      "prevClose": 53200.0,
       "newsQuery": "제주반도체",
       "newsMatch": [
         "제주반도체"
@@ -231,16 +219,15 @@
       "ticker": "012450.KS",
       "name": "한화에어로스페이스",
       "currency": "KRW",
-      "price": 721000.0,
-      "prevClose": 751000.0,
+      "price": 709000.0,
+      "prevClose": 722000.0,
       "newsQuery": "한화에어로스페이스",
       "newsMatch": [
         "한화에어로스페이스"
       ],
       "newsAliases": [
         "Hanwha Aerospace"
-      ],
-      "nextEarnings": "2027-02-12"
+      ]
     },
     {
       "ticker": "HWM",
@@ -257,8 +244,7 @@
         "Howmet"
       ],
       "price": 228.64,
-      "prevClose": 231.35,
-      "nextEarnings": "2027-02-18"
+      "prevClose": 231.35
     },
     {
       "ticker": "108490.KQ",
@@ -271,8 +257,8 @@
       "newsAliases": [
         "Robotis"
       ],
-      "price": 265500.0,
-      "prevClose": 298500.0
+      "price": 267000.0,
+      "prevClose": 262500.0
     },
     {
       "ticker": "UNH",
@@ -288,8 +274,7 @@
       "newsAliases": [
         "UnitedHealth",
         "UNH"
-      ],
-      "nextEarnings": "2027-01-12"
+      ]
     },
     {
       "ticker": "SMR",
@@ -305,8 +290,7 @@
       "newsAliases": [
         "NuScale",
         "SMR"
-      ],
-      "nextEarnings": "2027-02-25"
+      ]
     }
   ]
 }
