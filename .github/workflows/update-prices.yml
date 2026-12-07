@@ -62,7 +62,7 @@ jobs:
         run: |
           git config user.name "price-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/my-portfolio.enc.json data/claude-portfolio.json data/coverage.json data/benchmarks.json data/move_reasons.enc.json
+          git add data/my-portfolio.enc.json data/claude-portfolio.json data/coverage.json data/benchmarks.json data/move_reasons.enc.json data/public-summary.json
 
           if git diff --cached --quiet; then
             echo "Prices unchanged — nothing to commit"

@@ -30,6 +30,7 @@ POSITION_PATH = book_crypto.BOOK_PATH
 CLAUDE_PATH = DATA / "claude-portfolio.json"
 COVERAGE_PATH = DATA / "coverage.json"
 BENCHMARK_PATH = DATA / "benchmarks.json"
+PUBLIC_SUMMARY_PATH = DATA / "public-summary.json"
 
 FX_TICKERS = {"USD": "USDKRW=X", "EUR": "EURKRW=X", "SGD": "SGDKRW=X"}
 KST = zoneinfo.ZoneInfo("Asia/Seoul")
@@ -157,7 +158,76 @@ def refresh_positions(rates, prev_rates, failures, dry_run):
     book["source"] = "Yahoo Finance 종가 (scripts/update_prices.py)"
     if not dry_run:
         book_crypto.save(POSITION_PATH, book)
+        write_public_summary(book, rates, prev_rates)
     return True
+
+
+def _norm_cash(cash):
+    if isinstance(cash, (int, float)):
+        return {"KRW": float(cash)}
+    if isinstance(cash, dict):
+        return {k: float(v) for k, v in cash.items() if v}
+    return {}
+
+
+def write_public_summary(book, rates, prev_rates):
+    """Export aggregate fund-level metrics only (no holdings or account names) for IGS Equities."""
+    fx_now = {"KRW": 1.0, "USD": float(book.get("fxRate") or rates.get("USD") or 0), "EUR": float(book.get("fxRateEUR") or rates.get("EUR") or 0), "SGD": float(rates.get("SGD") or 0)}
+    fx_prev = {"KRW": 1.0, "USD": float(book.get("fxRatePrev") or prev_rates.get("USD") or fx_now["USD"]), "EUR": float(book.get("fxRateEURPrev") or prev_rates.get("EUR") or fx_now["EUR"]), "SGD": float(prev_rates.get("SGD") or fx_now["SGD"])}
+
+    cash_by_cur = {}
+    for acc in book.get("accounts") or []:
+        for cur, amt in _norm_cash(acc.get("cash")).items():
+            cash_by_cur[cur] = cash_by_cur.get(cur, 0.0) + amt
+    if not cash_by_cur and book.get("cashAmount"):
+        cash_by_cur["KRW"] = float(book["cashAmount"])
+
+    cash_val = sum(amt * fx_now.get(cur, 1.0) for cur, amt in cash_by_cur.items())
+    cash_prev = sum(amt * fx_prev.get(cur, 1.0) for cur, amt in cash_by_cur.items())
+    fx_on_cash = cash_val - cash_prev
+
+    equity_val = 0.0
+    cost_val = 0.0
+    day_now = 0.0
+    day_prev = 0.0
+    holdings = book.get("holdings") or []
+    for h in holdings:
+        sh = float(h.get("shares") or 0)
+        px = float(h.get("price") or 0)
+        cur = h.get("currency") or "KRW"
+        equity_val += sh * px * fx_now.get(cur, 1.0)
+        cost_val += float(h.get("costKRW") or 0)
+        pc = float(h.get("prevClose") or 0)
+        if pc > 0:
+            day_now += sh * px * fx_now.get(cur, 1.0)
+            day_prev += sh * pc * fx_prev.get(cur, 1.0)
+
+    total_aum = cash_val + equity_val
+    pnl_base = equity_val - cost_val
+    pnl_pct = (pnl_base / cost_val * 100.0) if cost_val > 0 else 0.0
+    cash_pct = (cash_val / total_aum * 100.0) if total_aum > 0 else 0.0
+    daily_pnl = (day_now - day_prev) + fx_on_cash
+    daily_base = day_prev + cash_prev
+    daily_pct = (daily_pnl / daily_base * 100.0) if daily_base > 0 else 0.0
+
+    summary = {
+        "updatedAt": book.get("updatedAt"),
+        "currency": "KRW",
+        "totalAUM": round(total_aum),
+        "equityValue": round(equity_val),
+        "cashValue": round(cash_val),
+        "cashPct": round(cash_pct, 2),
+        "totalCost": round(cost_val),
+        "pnlBase": round(pnl_base),
+        "pnlPct": round(pnl_pct, 2),
+        "dailyPnl": round(daily_pnl),
+        "dailyPct": round(daily_pct, 2),
+        "positionsCount": len(holdings),
+        "fxUSD": round(fx_now["USD"], 2),
+        "fxEUR": round(fx_now["EUR"], 2),
+    }
+    PUBLIC_SUMMARY_PATH.write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"  public-summary.json updated: AUM ₩{summary['totalAUM']:,} ({summary['pnlPct']:+.2f}%, 1D {summary['dailyPct']:+.2f}%)")
 
 
 def refresh_claude(rates, failures, dry_run):
