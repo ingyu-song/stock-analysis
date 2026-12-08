@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07 22:41",
+  "updatedAt": "2026-12-08 12:35",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -9,18 +9,11 @@
       "name": "알파벳 A",
       "items": [
         {
-          "title": "Exclusive: The NSA's secret scramble to slow down AI",
-          "summary": "I spent the week bouncing between D.C. and San Francisco and picked up some very illuminating insight into the encryption firestorm.It's been brewing since summer in private conversations between the Trump administration and the frontier labs. The secret held for months.At least three frontier AI companies — Anthropic, OpenAI and to a lesser extent Google — told the NSA and Center for AI Standards",
-          "link": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
-          "publishedAt": "2026-12-06 23:10",
-          "outlet": "Axios"
-        },
-        {
-          "title": "Amazon Chases Google’s TPU Momentum With a Fast Inference Chip - The Information",
-          "summary": "Amazon Chases Google’s TPU Momentum With a Fast Inference Chip  The Information",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSENaeFVoRnc2dDZmLWlfRUYtUGQ0N05KNkJBcEhNalltSUNxdHFQTHRFSVdCcklfNmdUV25GWWxDUkE1elB6dWtlbDZJVmMxX2RJM3dnT1l4ZFlWTjdzdlZGejhxUlh2a0NxemFwaU1EWEg0eFZoLUREaEtzZUtMZFBzYnQxenZOMWJpX3NVNFdIYU9fTlpfNzZEak9LVnVTN1N3YU9GRTlMSEU?oc=5",
-          "publishedAt": "2026-12-05 01:00",
-          "outlet": "The Information"
+          "title": "Alphabet drone unit Wing, DoorDash expand partnership for faster deliveries - Reuters",
+          "summary": "Alphabet drone unit Wing, DoorDash expand partnership for faster deliveries  Reuters",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV2RRcEZRTXFnbndFbUt1Qjg0a2dsdDNiTUJHZzhLMmwyd2FhenU4MjZMbDg0WkhkT3RlNjQtdUlKSi0yLXFPY3puMmE4LU03ZTBhNm84OUlTV3VCeXJzXzk2dTlteVIzSmRhQzBQUDY5RGVMT0RLMU83X21RNHF3N3QwQlJYUHVtOFJOVTBQNTVQbWdxbTY2c2kyWVEzc3l2NUI3QlRyY2sza0ZzQUg3T1VKajB2UQ?oc=5",
+          "publishedAt": "2026-12-08 01:21",
+          "outlet": "Reuters Business (via Google News)"
         }
       ]
     },
@@ -47,19 +40,6 @@
           "link": "https://markets.businessinsider.com/news/stocks/owlting-group-nasdaq-owls-launches-harbor-express-for-sending-payments-24-7-from-digital-wallets-to-bank-accounts-in-83-markets-1036828314",
           "publishedAt": "2026-12-07 20:30",
           "outlet": "Business Insider Markets"
-        }
-      ]
-    },
-    {
-      "ticker": "INTC",
-      "name": "인텔",
-      "items": [
-        {
-          "title": "Exclusive: The NSA's secret scramble to slow down AI",
-          "summary": "I spent the week bouncing between D.C. and San Francisco and picked up some very illuminating insight into the encryption firestorm.It's been brewing since summer in private conversations between the Trump administration and the frontier labs. The secret held for months.At least three frontier AI companies — Anthropic, OpenAI and to a lesser extent Google — told the NSA and Center for AI Standards",
-          "link": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
-          "publishedAt": "2026-12-06 23:10",
-          "outlet": "Axios"
         }
       ]
     },
