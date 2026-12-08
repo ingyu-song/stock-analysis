@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08 12:35",
+  "updatedAt": "2026-12-09 00:36",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -14,6 +14,13 @@
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV2RRcEZRTXFnbndFbUt1Qjg0a2dsdDNiTUJHZzhLMmwyd2FhenU4MjZMbDg0WkhkT3RlNjQtdUlKSi0yLXFPY3puMmE4LU03ZTBhNm84OUlTV3VCeXJzXzk2dTlteVIzSmRhQzBQUDY5RGVMT0RLMU83X21RNHF3N3QwQlJYUHVtOFJOVTBQNTVQbWdxbTY2c2kyWVEzc3l2NUI3QlRyY2sza0ZzQUg3T1VKajB2UQ?oc=5",
           "publishedAt": "2026-12-08 01:21",
           "outlet": "Reuters Business (via Google News)"
+        },
+        {
+          "title": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI - The Information",
+          "summary": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI  The Information",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVB3RUt1WDZJNm9MR1lXdFA5UTZFdTFwSFBSZnVRZ1loQTZwdnNRYUpFenk3QmJQR2RKem5sUDZGUWlCWHZiUFJzR3VyQnRtOGdHWUM5OThxaC1iTk5XRkpLOXh5TUNZckUwNXZ4NWV3LUpNZzViZHRELVk4Rk51TUo4SFEwRlB3Q19lUld1d1hEcVAzdks2OTVsUFhuelBNRVE?oc=5",
+          "publishedAt": "2026-12-07 04:00",
+          "outlet": "The Information"
         }
       ]
     },
@@ -21,6 +28,13 @@
       "ticker": "COIN",
       "name": "코인베이스 글로벌",
       "items": [
+        {
+          "title": "Meet the \"moonshot billionaires\"",
+          "summary": "Data: UBS, Axios calculations; Chart: Emily Peck/Axios; Note: Wealth is not adjusted for inflationSince 2015, the number of billionaires has nearly doubled, and their wealth has more than tripled, according to a new tally from UBS.Why it matters: There are now so many billionaires that the bank has put 440 into a new category: \"moonshot billionaires.\" These billionaires are using their copious cas",
+          "link": "https://www.axios.com/2026/12/08/billionaires-moonshot-wealth-ubs",
+          "publishedAt": "2026-12-08 19:00",
+          "outlet": "Axios"
+        },
         {
           "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
           "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
@@ -40,6 +54,19 @@
           "link": "https://markets.businessinsider.com/news/stocks/owlting-group-nasdaq-owls-launches-harbor-express-for-sending-payments-24-7-from-digital-wallets-to-bank-accounts-in-83-markets-1036828314",
           "publishedAt": "2026-12-07 20:30",
           "outlet": "Business Insider Markets"
+        }
+      ]
+    },
+    {
+      "ticker": "SONY",
+      "name": "소니",
+      "items": [
+        {
+          "title": "Taiwan approves TSMC-Sony joint venture; Qualcomm acquires eye-tracking firm for NT$2.6 billion - digitimes",
+          "summary": "Taiwan approves TSMC-Sony joint venture; Qualcomm acquires eye-tracking firm for NT$2.6 billion  digitimes",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR0R0S3JiVGVId0JlR3hFTXI5VVdDSnR0aE1GczZUa3Q4d1JBNkRfUlZrZkNZS0pPOFAzOHNnV1NjRGZZVEppaHhBOU9EMENxSmJJY2dLSmdfU2pabGpGdHNJc1FzV0RLV2NiUkxIZ2dXbUJVSk5jVGtpOHc1TEpGSHBORHNlM2NRQ25vQmhacUV2bGNmcEhSMEZtN21ZRXNhWTBzamNvTEtqTWdu?oc=5",
+          "publishedAt": "2026-12-07 10:36",
+          "outlet": "DigiTimes"
         }
       ]
     },
