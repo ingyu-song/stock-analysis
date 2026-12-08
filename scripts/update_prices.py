@@ -183,7 +183,8 @@ def refresh_positions(rates, prev_rates, failures, dry_run):
         book["fxRateEURPrev"] = prev_rates["EUR"]
 
     local_fail = 0
-    for h in book["holdings"]:
+    priced = [h for h in book["holdings"] if not h.get("manualPrice")]
+    for h in priced:
         px, prev = quote(h["ticker"])
         if px is None:
             local_fail += 1
@@ -203,7 +204,7 @@ def refresh_positions(rates, prev_rates, failures, dry_run):
 
     # Every lookup failing means Yahoo is down. Stamping a fresh updatedAt then
     # would push every browser to re-seed identical numbers for nothing.
-    if local_fail >= len(book["holdings"]):
+    if local_fail >= len(priced):
         print(f"  all lookups failed — leaving {POSITION_PATH.name} alone", file=sys.stderr)
         return False
 
