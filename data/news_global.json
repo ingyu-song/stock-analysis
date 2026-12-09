@@ -1,46 +1,19 @@
 {
-  "updatedAt": "2026-12-09 00:36",
+  "updatedAt": "2026-12-09 10:54",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
   "coverage": [
     {
-      "ticker": "GOOGL",
-      "name": "알파벳 A",
+      "ticker": "AAPL",
+      "name": "애플",
       "items": [
         {
-          "title": "Alphabet drone unit Wing, DoorDash expand partnership for faster deliveries - Reuters",
-          "summary": "Alphabet drone unit Wing, DoorDash expand partnership for faster deliveries  Reuters",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV2RRcEZRTXFnbndFbUt1Qjg0a2dsdDNiTUJHZzhLMmwyd2FhenU4MjZMbDg0WkhkT3RlNjQtdUlKSi0yLXFPY3puMmE4LU03ZTBhNm84OUlTV3VCeXJzXzk2dTlteVIzSmRhQzBQUDY5RGVMT0RLMU83X21RNHF3N3QwQlJYUHVtOFJOVTBQNTVQbWdxbTY2c2kyWVEzc3l2NUI3QlRyY2sza0ZzQUg3T1VKajB2UQ?oc=5",
-          "publishedAt": "2026-12-08 01:21",
-          "outlet": "Reuters Business (via Google News)"
-        },
-        {
-          "title": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI - The Information",
-          "summary": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI  The Information",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVB3RUt1WDZJNm9MR1lXdFA5UTZFdTFwSFBSZnVRZ1loQTZwdnNRYUpFenk3QmJQR2RKem5sUDZGUWlCWHZiUFJzR3VyQnRtOGdHWUM5OThxaC1iTk5XRkpLOXh5TUNZckUwNXZ4NWV3LUpNZzViZHRELVk4Rk51TUo4SFEwRlB3Q19lUld1d1hEcVAzdks2OTVsUFhuelBNRVE?oc=5",
-          "publishedAt": "2026-12-07 04:00",
-          "outlet": "The Information"
-        }
-      ]
-    },
-    {
-      "ticker": "COIN",
-      "name": "코인베이스 글로벌",
-      "items": [
-        {
-          "title": "Meet the \"moonshot billionaires\"",
-          "summary": "Data: UBS, Axios calculations; Chart: Emily Peck/Axios; Note: Wealth is not adjusted for inflationSince 2015, the number of billionaires has nearly doubled, and their wealth has more than tripled, according to a new tally from UBS.Why it matters: There are now so many billionaires that the bank has put 440 into a new category: \"moonshot billionaires.\" These billionaires are using their copious cas",
-          "link": "https://www.axios.com/2026/12/08/billionaires-moonshot-wealth-ubs",
-          "publishedAt": "2026-12-08 19:00",
-          "outlet": "Axios"
-        },
-        {
-          "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-          "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
-          "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-          "publishedAt": "2026-12-04 01:13",
-          "outlet": "CNBC Finance"
+          "title": "Apple flags outages in App Store, music and TV streaming",
+          "summary": "",
+          "link": "https://www.investing.com/news/stock-market-news/apple-flags-outages-in-app-store-music-and-tv-streaming-5075171",
+          "publishedAt": "2026-12-09 10:24",
+          "outlet": "Investing.com"
         }
       ]
     },
@@ -54,6 +27,19 @@
           "link": "https://markets.businessinsider.com/news/stocks/owlting-group-nasdaq-owls-launches-harbor-express-for-sending-payments-24-7-from-digital-wallets-to-bank-accounts-in-83-markets-1036828314",
           "publishedAt": "2026-12-07 20:30",
           "outlet": "Business Insider Markets"
+        }
+      ]
+    },
+    {
+      "ticker": "INTC",
+      "name": "인텔",
+      "items": [
+        {
+          "title": "Nvidia's secret deal with China",
+          "summary": "The congressional investigation into Nvidia might have solved a longstanding AI industry mystery and created new questions about a multibillion-dollar deal that had become a hazy memory.Driving the news: Lawmakers yesterday released a 183-page transcript of last week's closed-door hearing with Nvidia general counsel Tim Teter, having previously released a 253-page transcript of a similar interview",
+          "link": "https://www.axios.com/2026/12/08/nvidia-china-mellanox-deepseek-jensen",
+          "publishedAt": "2026-12-09 00:17",
+          "outlet": "Axios"
         }
       ]
     },
