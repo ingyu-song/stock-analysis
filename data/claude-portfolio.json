@@ -13,7 +13,7 @@
       "firstBought": "2026-08-12",
       "lastPrice": 476.8800048828125,
       "lastPriceDate": "2026-12-09",
-      "marketValueKRW": 11313930.427844238
+      "marketValueKRW": 11338051.01849121
     },
     {
       "ticker": "005930.KS",
@@ -22,9 +22,9 @@
       "shares": 32,
       "avgCost": 255500.0,
       "firstBought": "2026-08-12",
-      "lastPrice": 182100.0,
+      "lastPrice": 182400.0,
       "lastPriceDate": "2026-12-09",
-      "marketValueKRW": 5827200.0
+      "marketValueKRW": 5836800.0
     },
     {
       "ticker": "D05.SI",
@@ -33,9 +33,9 @@
       "shares": 32,
       "avgCost": 77.82937431335449,
       "firstBought": "2026-08-12",
-      "lastPrice": 64.5199966430664,
+      "lastPrice": 64.66999816894531,
       "lastPriceDate": "2026-12-09",
-      "marketValueKRW": 2103021.5481811524
+      "marketValueKRW": 2110994.2954296875
     },
     {
       "ticker": "NFLX",
@@ -46,7 +46,7 @@
       "firstBought": "2026-12-07",
       "lastPrice": 59.459999084472656,
       "lastPriceDate": "2026-12-09",
-      "marketValueKRW": 3761820.0860778806
+      "marketValueKRW": 3769840.0507543944
     },
     {
       "ticker": "GOOGL",
@@ -57,7 +57,7 @@
       "firstBought": "2026-12-07",
       "lastPrice": 284.54998779296875,
       "lastPriceDate": "2026-12-09",
-      "marketValueKRW": 3750511.1141052246
+      "marketValueKRW": 3758506.968762207
     },
     {
       "ticker": "JPM",
@@ -68,7 +68,7 @@
       "firstBought": "2026-12-07",
       "lastPrice": 311.5299987792969,
       "lastPriceDate": "2026-12-09",
-      "marketValueKRW": 2463672.6893463135
+      "marketValueKRW": 2468925.0851257322
     },
     {
       "ticker": "105560.KS",
@@ -77,9 +77,9 @@
       "shares": 19,
       "avgCost": 149300.0,
       "firstBought": "2026-12-07",
-      "lastPrice": 154400.0,
+      "lastPrice": 154100.0,
       "lastPriceDate": "2026-12-09",
-      "marketValueKRW": 2933600.0
+      "marketValueKRW": 2927900.0
     }
   ],
   "decisions": [
@@ -820,12 +820,12 @@
     },
     {
       "date": "2026-12-09",
-      "totalValue": 37421503.655125104,
+      "totalValue": 37478765.208133526,
       "cash": 5267747.789570294,
-      "equityValue": 32153755.86555481
+      "equityValue": 32211017.41856323
     }
   ],
-  "lastUpdated": "2026-12-09T14:23:04.846014+09:00",
+  "lastUpdated": "2026-12-09T15:54:43.583118+09:00",
   "cashFlows": [
     {
       "date": "2026-09-28",
