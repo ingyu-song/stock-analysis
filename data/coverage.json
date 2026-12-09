@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-09 14:19",
+  "updatedAt": "2026-12-09 14:23",
   "note": "내 커버리지 — 보유 중이거나 보유했던 단일 종목 + 직접 지정한 종목. ETF는 제외.",
   "names": [
     {
       "ticker": "278470.KS",
       "name": "에이피알",
       "currency": "KRW",
-      "price": 285000.0,
+      "price": 286500.0,
       "prevClose": 289500.0,
       "newsQuery": "에이피알 메디큐브",
       "newsMatch": [
@@ -231,7 +231,7 @@
       "ticker": "012450.KS",
       "name": "한화에어로스페이스",
       "currency": "KRW",
-      "price": 713000.0,
+      "price": 715000.0,
       "prevClose": 716000.0,
       "newsQuery": "한화에어로스페이스",
       "newsMatch": [
@@ -271,7 +271,7 @@
       "newsAliases": [
         "Robotis"
       ],
-      "price": 287500.0,
+      "price": 288000.0,
       "prevClose": 280000.0
     },
     {
