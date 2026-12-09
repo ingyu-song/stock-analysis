@@ -287,7 +287,7 @@ def call_model(prompt):
         "systemInstruction": {"parts": [{"text": SYSTEM_PROMPT}]},
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json",
-                             "responseSchema": TOOL["input_schema"], "maxOutputTokens": 8192},
+                             "responseSchema": TOOL["input_schema"]},
     }).encode()
     last = None
     for model in MODELS:
@@ -302,12 +302,15 @@ def call_model(prompt):
                 print(f"  {last} — 다음 모델", file=sys.stderr)
                 continue
             raise RuntimeError(f"{last}: {e.read().decode()[:200]}") from None
-        parts = (data.get("candidates") or [{}])[0].get("content", {}).get("parts", [])
+        cand = (data.get("candidates") or [{}])[0]
+        parts = cand.get("content", {}).get("parts", [])
         text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
         try:
             return json.loads(text), model
         except json.JSONDecodeError:
-            return None, model
+            # 2026-12-09: gemini-4-hydrogen returned unreadable JSON twice in a row; the next model is the cure
+            last = f"{model} JSON 불량 (finishReason={cand.get('finishReason')}, {len(text)}자)"
+            print(f"  {last} — 다음 모델", file=sys.stderr)
     raise RuntimeError(f"모든 모델 실패 ({last})")
 
 
@@ -371,9 +374,6 @@ def main():
             result, used = call_model(prompt)
         except Exception as err:
             print(f"  호출 실패: {type(err).__name__}: {str(err)[:140]}", file=sys.stderr)
-            continue
-        if result is None:
-            print(f"  {used}: JSON 응답을 읽지 못함", file=sys.stderr)
             continue
         cleaned, problems = validate(result, expected, numbered)
         print(f"  통과 {len(cleaned)}/{len(expected)}" + (f" · 문제 {len(problems)}건" if problems else ""))
