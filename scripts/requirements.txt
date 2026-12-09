@@ -1,4 +1,4 @@
 yfinance>=0.2.40
-anthropic>=1.2.0
+anthropic>=1.2.0  # claude_invest.py (월간 모의투자)
 feedparser>=6.0
 cryptography>=42
