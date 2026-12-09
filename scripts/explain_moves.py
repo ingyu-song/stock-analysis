@@ -7,7 +7,7 @@
 기사 번호를 돌려받아 링크는 스크립트가 직접 붙인다 — 모델이 URL을 만들어낼 수 없다.
 
 Usage:
-    python scripts/explain_moves.py             # 실제 호출 (ANTHROPIC_API_KEY 필요)
+    python scripts/explain_moves.py             # 실제 호출 (GEMINI_API_KEY 필요)
     python scripts/explain_moves.py --dry-run   # 프롬프트만 출력, API 호출 안 함
 """
 import argparse
@@ -16,6 +16,9 @@ import json
 import os
 import re
 import sys
+import time
+import urllib.error
+import urllib.request
 import zoneinfo
 from pathlib import Path
 
@@ -28,7 +31,9 @@ OUT_PATH = book_crypto.REASONS_PATH
 NEWS_FILES = ("news.json", "news_global.json")
 
 KST = zoneinfo.ZoneInfo("Asia/Seoul")
-MODEL = "claude-sonnet-5"
+# Gemini 무료 API (2026-12-09 Claude API 크레딧을 아끼려고 전환). 앞 모델이 과부하(503)·한도(429)면 다음 모델로.
+MODELS = ("gemini-4-hydrogen", "gemini-3.8-flash", "gemini-flash-latest")
+GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 WINDOW_DAYS = 6        # 수집 상한(안전장치). 실제 필터는 각 종목의 거래일 전후로 좁힌다
 MAX_HEADLINES = 6      # 종목당 모델에 보여주는 기사 수
 ATTEMPTS = 3
@@ -66,7 +71,7 @@ SYSTEM_PROMPT = """\
 - 기사가 그날의 주가 움직임을 직접 설명해야 basis=news 입니다. 같은 시기에 나온 사건 보도라는 이유만으로
   원인으로 삼지 마세요. 업종 전체가 함께 움직였다면(같은 날 비슷한 종목들이 같은 방향) 개별 호재가 아니라
   업종·시장 요인입니다. 오래전부터 이어진 배경 사실(수주 지연 등)을 그날 급락·급등의 원인으로 단정하지 마세요.
-- 반드시 record_move_reasons 도구로 제출합니다. 요청받은 모든 티커를 빠짐없이 포함합니다.
+- 정해진 JSON 형식(moves 배열)으로만 답합니다. 요청받은 모든 티커를 빠짐없이 포함합니다.
 """
 
 TOOL = {
@@ -229,7 +234,7 @@ def build_prompt(holdings, now):
         else:
             lines.append("    (수집된 관련 기사 없음)")
         lines.append("")
-    lines.append("위 종목 전부에 대해 record_move_reasons 도구로 설명을 제출하세요.")
+    lines.append("위 종목 전부에 대해 설명을 JSON으로 제출하세요.")
     return "\n".join(lines), numbered
 
 
@@ -255,7 +260,7 @@ def validate(result, expected, numbered):
         if not isinstance(reason, str) or not (6 <= len(reason.strip()) <= 320):
             problems.append(f"{tk}: reason 길이/형식 이상")
             continue
-        if any(x in reason for x in ("<", ">", "parameter", "record_move_reasons")):
+        if any(x in reason for x in ("<", ">", "parameter", "record_move_reasons", "headline_ids")):
             problems.append(f"{tk}: reason 에 도구 호출 조각이 섞임")
             continue
         basis = m.get("basis")
@@ -275,21 +280,35 @@ def validate(result, expected, numbered):
 
 
 def call_model(prompt):
-    import anthropic
-
-    client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"])
-    resp = client.messages.create(
-        model=MODEL,
-        max_tokens=4096,
-        system=SYSTEM_PROMPT,
-        tools=[TOOL],
-        tool_choice={"type": "tool", "name": "record_move_reasons"},
-        messages=[{"role": "user", "content": prompt}],
-    )
-    for block in resp.content:
-        if block.type == "tool_use" and block.name == "record_move_reasons":
-            return block.input
-    return None
+    """Gemini generateContent with a JSON response schema (same shape the old Claude tool took).
+    Returns (parsed_json_or_None, model_used). Tries MODELS in order on 503/429."""
+    key = os.environ["GEMINI_API_KEY"]
+    body = json.dumps({
+        "systemInstruction": {"parts": [{"text": SYSTEM_PROMPT}]},
+        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+        "generationConfig": {"responseMimeType": "application/json",
+                             "responseSchema": TOOL["input_schema"], "maxOutputTokens": 8192},
+    }).encode()
+    last = None
+    for model in MODELS:
+        req = urllib.request.Request(GEMINI_URL.format(model=model), data=body,
+                                     headers={"Content-Type": "application/json", "x-goog-api-key": key})
+        try:
+            with urllib.request.urlopen(req, timeout=180) as r:
+                data = json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            last = f"{model} HTTP {e.code}"
+            if e.code in (429, 500, 503):
+                print(f"  {last} — 다음 모델", file=sys.stderr)
+                continue
+            raise RuntimeError(f"{last}: {e.read().decode()[:200]}") from None
+        parts = (data.get("candidates") or [{}])[0].get("content", {}).get("parts", [])
+        text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
+        try:
+            return json.loads(text), model
+        except json.JSONDecodeError:
+            return None, model
+    raise RuntimeError(f"모든 모델 실패 ({last})")
 
 
 def main():
@@ -339,16 +358,22 @@ def main():
         print("\n----- PROMPT -----\n" + prompt + "\n----- END -----")
         return 0
 
-    cleaned, problems = {}, []
+    if not os.environ.get("GEMINI_API_KEY"):
+        print("GEMINI_API_KEY 가 없어 설명 생성을 건너뜁니다.", file=sys.stderr)
+        return 0
+
+    cleaned, problems, used = {}, [], MODELS[0]
     for attempt in range(1, ATTEMPTS + 1):
-        print(f"\nClaude 호출 {attempt}/{ATTEMPTS}...")
+        if attempt > 1:
+            time.sleep(30)
+        print(f"\nGemini 호출 {attempt}/{ATTEMPTS}...")
         try:
-            result = call_model(prompt)
+            result, used = call_model(prompt)
         except Exception as err:
             print(f"  호출 실패: {type(err).__name__}: {str(err)[:140]}", file=sys.stderr)
             continue
         if result is None:
-            print("  도구 호출이 반환되지 않음", file=sys.stderr)
+            print(f"  {used}: JSON 응답을 읽지 못함", file=sys.stderr)
             continue
         cleaned, problems = validate(result, expected, numbered)
         print(f"  통과 {len(cleaned)}/{len(expected)}" + (f" · 문제 {len(problems)}건" if problems else ""))
@@ -381,7 +406,7 @@ def main():
 
     out = {
         "generatedAt": now.strftime("%Y-%m-%d %H:%M"),
-        "model": MODEL,
+        "model": used,
         "windowDays": WINDOW_DAYS,
         "moves": moves,
     }
