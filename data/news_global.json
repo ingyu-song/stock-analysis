@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09 23:59",
+  "updatedAt": "2026-12-10 14:44",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -18,14 +18,14 @@
       ]
     },
     {
-      "ticker": "SONY",
-      "name": "소니",
+      "ticker": "INTC",
+      "name": "인텔",
       "items": [
         {
-          "title": "Taiwan approves TSMC-Sony joint venture; Qualcomm acquires eye-tracking firm for NT$2.6 billion - digitimes",
-          "summary": "Taiwan approves TSMC-Sony joint venture; Qualcomm acquires eye-tracking firm for NT$2.6 billion  digitimes",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR0R0S3JiVGVId0JlR3hFTXI5VVdDSnR0aE1GczZUa3Q4d1JBNkRfUlZrZkNZS0pPOFAzOHNnV1NjRGZZVEppaHhBOU9EMENxSmJJY2dLSmdfU2pabGpGdHNJc1FzV0RLV2NiUkxIZ2dXbUJVSk5jVGtpOHc1TEpGSHBORHNlM2NRQ25vQmhacUV2bGNmcEhSMEZtN21ZRXNhWTBzamNvTEtqTWdu?oc=5",
-          "publishedAt": "2026-12-07 10:36",
+          "title": "Intel EMIB-T to ramp production in 2027 as EMIB targets 14 reticles - digitimes",
+          "summary": "Intel EMIB-T to ramp production in 2027 as EMIB targets 14 reticles  digitimes",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaXZaVmFYYUw4eks2LWxkTVZVd1YzU0N5Q2NHUjdnNTZHSjdIbHk3SG5uY3dnemdMc2l6S2VvcmpHYXRwMk1RYUJ0WjlrVlFnTFF3MUVJalM1dDd1RkFuNUZ4eG5ZcGZwLXZLcDhLdnlkN0FzOVdWM1QtZjFjX2V5S3dQa2lvY2x1WWhtcDZ0MndXMFhWczN1YXRZSlg?oc=5",
+          "publishedAt": "2026-12-08 12:06",
           "outlet": "DigiTimes"
         }
       ]
