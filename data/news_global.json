@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 14:44",
+  "updatedAt": "2026-12-11 07:58",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -9,10 +9,10 @@
       "name": "알파벳 A",
       "items": [
         {
-          "title": "Inside San Francisco's twin feelings of AI awe and dread as a city living years in the future",
-          "summary": "Living in San Francisco these days can feel like living a few years ahead of the rest of the country — experiencing both the wonderment of what AI is making possible and the dread of what it might take away.Increasingly, those two emotions reside in the very same people.Why it matters: The epicenter of the AI boom offers a glimpse of the technological changes ahead for the rest of the world and al",
-          "link": "https://www.axios.com/2026/12/09/san-francisco-ai-boom-awe-dread",
-          "publishedAt": "2026-12-09 19:00",
+          "title": "Behind the Curtain: Unsafe AI houses",
+          "summary": "The most powerful and dangerous advanced AI models are being built in ordinary, loosely secured office buildings that national security officials worry are highly vulnerable to hacking or espionage, multiple officials told Axios. Why it matters: The NSA stress-tests these models and sometimes slows their release for security reasons. But the government lets the companies self-police and self-secur",
+          "link": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
+          "publishedAt": "2026-12-10 19:45",
           "outlet": "Axios"
         }
       ]
@@ -21,6 +21,13 @@
       "ticker": "INTC",
       "name": "인텔",
       "items": [
+        {
+          "title": "Intel says Intel 3 supply, not roadmap, will set the pace of its 2027 server growth - digitimes",
+          "summary": "Intel says Intel 3 supply, not roadmap, will set the pace of its 2027 server growth  digitimes",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa2dWMWNiU3RZOHU5NG1VTFFuam55UjQ5ZlpJNHA2TXQ1Tk1rODZ0aDM1UFpPTnBva21nQW9SVk5JOVJUbHJjRDFjVWtXUzhiRjRHT2tVWDRNMjNYbnRVWVZkdXlxTzhlWUI0UUxXLXp4YTBUcU9hai0zOHBUQlY3S1ZGTXdSLUNpek52RQ?oc=5",
+          "publishedAt": "2026-12-09 11:47",
+          "outlet": "DigiTimes"
+        },
         {
           "title": "Intel EMIB-T to ramp production in 2027 as EMIB targets 14 reticles - digitimes",
           "summary": "Intel EMIB-T to ramp production in 2027 as EMIB targets 14 reticles  digitimes",
