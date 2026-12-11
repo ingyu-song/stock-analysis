@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 07:58",
+  "updatedAt": "2026-12-11 21:04",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -9,10 +9,10 @@
       "name": "알파벳 A",
       "items": [
         {
-          "title": "Behind the Curtain: Unsafe AI houses",
-          "summary": "The most powerful and dangerous advanced AI models are being built in ordinary, loosely secured office buildings that national security officials worry are highly vulnerable to hacking or espionage, multiple officials told Axios. Why it matters: The NSA stress-tests these models and sometimes slows their release for security reasons. But the government lets the companies self-police and self-secur",
-          "link": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
-          "publishedAt": "2026-12-10 19:45",
+          "title": "Exclusive: AI \"soft nationalization\" hits U.S. security clearance snag",
+          "summary": "Many of America's top AI researchers would face significant hurdles to obtaining the most sensitive level of U.S. security clearance because of their backgrounds or unconventional lifestyles, industry and government sources tell Axios.Why it matters: U.S. national security officials and top AI companies are privately discussing a modified version of nationalizing AI — potentially classifying front",
+          "link": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
+          "publishedAt": "2026-12-11 19:42",
           "outlet": "Axios"
         }
       ]
@@ -26,13 +26,6 @@
           "summary": "Intel says Intel 3 supply, not roadmap, will set the pace of its 2027 server growth  digitimes",
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa2dWMWNiU3RZOHU5NG1VTFFuam55UjQ5ZlpJNHA2TXQ1Tk1rODZ0aDM1UFpPTnBva21nQW9SVk5JOVJUbHJjRDFjVWtXUzhiRjRHT2tVWDRNMjNYbnRVWVZkdXlxTzhlWUI0UUxXLXp4YTBUcU9hai0zOHBUQlY3S1ZGTXdSLUNpek52RQ?oc=5",
           "publishedAt": "2026-12-09 11:47",
-          "outlet": "DigiTimes"
-        },
-        {
-          "title": "Intel EMIB-T to ramp production in 2027 as EMIB targets 14 reticles - digitimes",
-          "summary": "Intel EMIB-T to ramp production in 2027 as EMIB targets 14 reticles  digitimes",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaXZaVmFYYUw4eks2LWxkTVZVd1YzU0N5Q2NHUjdnNTZHSjdIbHk3SG5uY3dnemdMc2l6S2VvcmpHYXRwMk1RYUJ0WjlrVlFnTFF3MUVJalM1dDd1RkFuNUZ4eG5ZcGZwLXZLcDhLdnlkN0FzOVdWM1QtZjFjX2V5S3dQa2lvY2x1WWhtcDZ0MndXMFhWczN1YXRZSlg?oc=5",
-          "publishedAt": "2026-12-08 12:06",
           "outlet": "DigiTimes"
         }
       ]
