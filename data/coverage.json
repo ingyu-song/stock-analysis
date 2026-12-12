@@ -307,6 +307,22 @@
         "SMR"
       ],
       "nextEarnings": "2027-02-25"
+    },
+    {
+      "ticker": "TSLA",
+      "name": "테슬라",
+      "currency": "USD",
+      "price": 347.87,
+      "prevClose": 349.02,
+      "newsQuery": "테슬라 TSLA",
+      "newsMatch": [
+        "테슬라",
+        "TSLA"
+      ],
+      "newsAliases": [
+        "Tesla",
+        "TSLA"
+      ]
     }
   ]
 }
