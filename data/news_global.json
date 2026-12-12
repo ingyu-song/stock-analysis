@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 21:04",
+  "updatedAt": "2026-12-12 14:55",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -8,6 +8,20 @@
       "ticker": "GOOGL",
       "name": "알파벳 A",
       "items": [
+        {
+          "title": "Google Pauses Work With AI Data Labeler Mercor - Forbes",
+          "summary": "Google Pauses Work With AI Data Labeler Mercor  Forbes",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNmluMGFKc2RwX21IbVJETDBPTjRQZUpDeDI5VW5PVlFBZ29LeGxiZ0NZN0NvYmtYcTFKTG50ZlpKMFN2MnhlamJnZXhPYXliREQwUlhfR0N2MHloS3RaU0dQeVRYbkNsWWdVRW0xQlppcnlpOXlvTm1YU2FVUUVXdGUwSWJiMDQ4WmxLUHV6ZTlUUmdxUElYTGZHbnR6TFM5NktaRTBkZw?oc=5",
+          "publishedAt": "2026-12-12 07:53",
+          "outlet": "Forbes Markets"
+        },
+        {
+          "title": "Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’",
+          "summary": "The Connecticut senator said federal agencies should investigate whether Google exploited its large presence in U.S. schools to push its A.I. into classrooms.",
+          "link": "https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html",
+          "publishedAt": "2026-12-12 01:36",
+          "outlet": "NYT Business"
+        },
         {
           "title": "Exclusive: AI \"soft nationalization\" hits U.S. security clearance snag",
           "summary": "Many of America's top AI researchers would face significant hurdles to obtaining the most sensitive level of U.S. security clearance because of their backgrounds or unconventional lifestyles, industry and government sources tell Axios.Why it matters: U.S. national security officials and top AI companies are privately discussing a modified version of nationalizing AI — potentially classifying front",
@@ -22,11 +36,11 @@
       "name": "인텔",
       "items": [
         {
-          "title": "Intel says Intel 3 supply, not roadmap, will set the pace of its 2027 server growth - digitimes",
-          "summary": "Intel says Intel 3 supply, not roadmap, will set the pace of its 2027 server growth  digitimes",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa2dWMWNiU3RZOHU5NG1VTFFuam55UjQ5ZlpJNHA2TXQ1Tk1rODZ0aDM1UFpPTnBva21nQW9SVk5JOVJUbHJjRDFjVWtXUzhiRjRHT2tVWDRNMjNYbnRVWVZkdXlxTzhlWUI0UUxXLXp4YTBUcU9hai0zOHBUQlY3S1ZGTXdSLUNpek52RQ?oc=5",
-          "publishedAt": "2026-12-09 11:47",
-          "outlet": "DigiTimes"
+          "title": "Bipartisan AI safeguards jammed by Congress",
+          "summary": "Congressional dysfunction is delaying even the earliest, bipartisan efforts to keep sensitive computer chips out of China.Several AI national security bills were on track to pass with the annual National Defense Authorization Act, but senators now worry they may get kicked down the road.Why it matters: Government and industry are pleading for action. But it's a sign of the hurdles ahead in getting",
+          "link": "https://www.axios.com/2026/12/11/bipartisan-ai-safeguards-jammed-by-congress",
+          "publishedAt": "2026-12-12 05:37",
+          "outlet": "Axios"
         }
       ]
     }
