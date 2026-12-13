@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13 07:21",
+  "updatedAt": "2026-12-13 19:01",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -9,11 +9,11 @@
       "name": "알파벳 A",
       "items": [
         {
-          "title": "Google Pauses Work With AI Data Labeler Mercor - Forbes",
-          "summary": "Google Pauses Work With AI Data Labeler Mercor  Forbes",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNmluMGFKc2RwX21IbVJETDBPTjRQZUpDeDI5VW5PVlFBZ29LeGxiZ0NZN0NvYmtYcTFKTG50ZlpKMFN2MnhlamJnZXhPYXliREQwUlhfR0N2MHloS3RaU0dQeVRYbkNsWWdVRW0xQlppcnlpOXlvTm1YU2FVUUVXdGUwSWJiMDQ4WmxLUHV6ZTlUUmdxUElYTGZHbnR6TFM5NktaRTBkZw?oc=5",
-          "publishedAt": "2026-12-12 07:53",
-          "outlet": "Forbes Markets"
+          "title": "Download with care: fake mobile apps can cost you dear",
+          "summary": "Icons in Google Play Store are faked to resemble Roblox, PayPal or Netflix – and the scam is often aimed at childrenYour son wants to play Roblox on your phone. You don’t have the app installed so you hand over the handset and let him download it and sign in.Shortly afterwards, he asks you for your credit card details saying he wants to buy more coins. You look at the phone and see that there is a",
+          "link": "https://www.theguardian.com/technology/2026/dec/13/download-fake-google-play-store-apps-cost-scam-roblox-paypal-netflix",
+          "publishedAt": "2026-12-13 16:00",
+          "outlet": "The Guardian Business"
         }
       ]
     },
@@ -34,6 +34,19 @@
           "link": "https://www.axios.com/2026/12/11/bipartisan-ai-safeguards-jammed-by-congress",
           "publishedAt": "2026-12-12 05:37",
           "outlet": "Axios"
+        }
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "name": "테슬라",
+      "items": [
+        {
+          "title": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled",
+          "summary": "",
+          "link": "https://www.investing.com/news/stock-market-news/5-big-analyst-ai-moves-micron-and-tesla-downgraded-2027-top-picks-unveiled-5083619",
+          "publishedAt": "2026-12-13 18:00",
+          "outlet": "Investing.com"
         }
       ]
     }
