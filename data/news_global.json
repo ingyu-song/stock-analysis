@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13 19:01",
+  "updatedAt": "2026-12-14 10:58",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -9,30 +9,17 @@
       "name": "알파벳 A",
       "items": [
         {
-          "title": "Download with care: fake mobile apps can cost you dear",
-          "summary": "Icons in Google Play Store are faked to resemble Roblox, PayPal or Netflix – and the scam is often aimed at childrenYour son wants to play Roblox on your phone. You don’t have the app installed so you hand over the handset and let him download it and sign in.Shortly afterwards, he asks you for your credit card details saying he wants to buy more coins. You look at the phone and see that there is a",
-          "link": "https://www.theguardian.com/technology/2026/dec/13/download-fake-google-play-store-apps-cost-scam-roblox-paypal-netflix",
-          "publishedAt": "2026-12-13 16:00",
-          "outlet": "The Guardian Business"
-        }
-      ]
-    },
-    {
-      "ticker": "INTC",
-      "name": "인텔",
-      "items": [
-        {
-          "title": "AI-fueled chaos marches into everyday life",
-          "summary": "This week, we got a look at our new normal of tech-induced chaos — a steady drumbeat of scary, disruptive and increasingly consequential hacks, outages and security breaches.All year, heads of the top AI labs, alongside intel and cyber experts, have been warning us about what's coming as AI rapidly advances. This is what they're talking about.Why it matters: You might not feel it yet. But that's s",
-          "link": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
-          "publishedAt": "2026-12-12 20:00",
-          "outlet": "Axios"
+          "title": "Billionaire Meta AI Chief Taunts Mercor As Google Pauses Work - Forbes",
+          "summary": "Billionaire Meta AI Chief Taunts Mercor As Google Pauses Work  Forbes",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzV4STZ4VXY5MjRQdVlfaW5Sb3ZCcDNUR1hFVEQyYW9LN0txUkE1UzFRRjlwbFFkVnUxU2FHQmRnOEJZamxTd3o0UTJ5X2pNajZTUmx1TXBwcFR0YjdxeHBOMlNNSHBLQ3pFMEJyZ2tfV1E0cDd3SXE0MksybkVvMWNDbFhoWlJHZkN2dkI2UXh3NjFuR3puX0xXUzBMdHJWVVZxT2lQeTFRV21kNzRLVVp6Ylg?oc=5",
+          "publishedAt": "2026-12-14 03:24",
+          "outlet": "Forbes Markets"
         },
         {
-          "title": "Bipartisan AI safeguards jammed by Congress",
-          "summary": "Congressional dysfunction is delaying even the earliest, bipartisan efforts to keep sensitive computer chips out of China.Several AI national security bills were on track to pass with the annual National Defense Authorization Act, but senators now worry they may get kicked down the road.Why it matters: Government and industry are pleading for action. But it's a sign of the hurdles ahead in getting",
-          "link": "https://www.axios.com/2026/12/11/bipartisan-ai-safeguards-jammed-by-congress",
-          "publishedAt": "2026-12-12 05:37",
+          "title": "The AI race's ultimate endgame: One company",
+          "summary": "The race to build superintelligence is raising a radical possibility: that humanity's most consequential technology could — or perhaps should — be controlled by a single company.Why it matters: Anthropic's ascent in the AI race has conferred the company both enormous wealth and an intimate understanding of the technology's dangers. Its leaders openly question whether the competitive forces driving",
+          "link": "https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence",
+          "publishedAt": "2026-12-13 22:53",
           "outlet": "Axios"
         }
       ]
@@ -42,11 +29,11 @@
       "name": "테슬라",
       "items": [
         {
-          "title": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled",
-          "summary": "",
-          "link": "https://www.investing.com/news/stock-market-news/5-big-analyst-ai-moves-micron-and-tesla-downgraded-2027-top-picks-unveiled-5083619",
-          "publishedAt": "2026-12-13 18:00",
-          "outlet": "Investing.com"
+          "title": "SpaceX-Tesla Merger Fails to Launch - WSJ",
+          "summary": "SpaceX-Tesla Merger Fails to Launch  WSJ",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTXZ5RUhVQ0E5b3FSa3VOSDF0OGVpcWs0bzhKUmhueWFlQS1MVWZXSFJPMlJ0NW94cnplQzFsVGo1STktbXJtX1M4WE9qWDdDNEZlbjRJTUhldDJhRldWeFI0bDBqNERmQXowUmZaSXpUbjJDQUp4ejJBZmRobnNFeFY0d3A2Zw?oc=5",
+          "publishedAt": "2026-12-14 02:07",
+          "outlet": "WSJ Markets"
         }
       ]
     }
