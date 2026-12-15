@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15 02:35",
+  "updatedAt": "2026-12-15 23:03",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -9,11 +9,11 @@
       "name": "애플",
       "items": [
         {
-          "title": "US Supreme Court turns down Apple Watch import ban case",
-          "summary": "",
-          "link": "https://www.investing.com/news/stock-market-news/us-supreme-court-turns-down-apple-watch-import-ban-case-5085569",
-          "publishedAt": "2026-12-15 02:07",
-          "outlet": "Investing.com"
+          "title": "My first day with Skydive — and the future of computing",
+          "summary": "Imagine going through your workday without touching a keyboard or mouse. Until Monday, I'd never seriously considered the possibility.And yet, I'm writing this article entirely by dictating some words, having AI compose others and telling my computer what I want it to do. I'm also recording my screen so my colleagues can see how it all works.Why it matters: As I wrote Monday, OpenAI's new Skydive ",
+          "link": "https://www.axios.com/2026/12/15/openai-skydive-review-future-computing",
+          "publishedAt": "2026-12-15 19:00",
+          "outlet": "Axios"
         }
       ]
     },
@@ -22,25 +22,11 @@
       "name": "알파벳 A",
       "items": [
         {
-          "title": "Google launches Gemini AI agent to automate everyday tasks",
-          "summary": "",
-          "link": "https://www.investing.com/news/stock-market-news/google-launches-gemini-ai-agent-to-automate-everyday-tasks-5085691",
-          "publishedAt": "2026-12-15 02:08",
-          "outlet": "Investing.com"
-        },
-        {
-          "title": "Mark Zuckerberg Passes Google’s Larry Page To Become World’s Third-Richest - Forbes",
-          "summary": "Mark Zuckerberg Passes Google’s Larry Page To Become World’s Third-Richest  Forbes",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUHA3SFNpS1VOV0pNMFRNbEZ3RXBsWWtsSWFuY3MtLXV5eDZ1X244N0k0TVUyQl9WVWE2bHlkN2hZODhzallhZGMzZDRyOU42Y1MxQ09zU0Z6OEgxeW5ySzgwY1d3UzYzclFyVDZzZktNVFV4bVBWdnhXc2NjNWJUV2wzdXRGWkQxRFVDM29UQ3Roem9RTmQ0bGE1WmlZS1B4WklqODZKOTNUZVVsYXdyY2RzOFNvbTRaU0ppU3hQVmIxd2Y0Q2pN?oc=5",
-          "publishedAt": "2026-12-14 06:40",
-          "outlet": "Forbes Markets"
-        },
-        {
-          "title": "Billionaire Meta AI Chief Taunts Mercor As Google Pauses Work - Forbes",
-          "summary": "Billionaire Meta AI Chief Taunts Mercor As Google Pauses Work  Forbes",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzV4STZ4VXY5MjRQdVlfaW5Sb3ZCcDNUR1hFVEQyYW9LN0txUkE1UzFRRjlwbFFkVnUxU2FHQmRnOEJZamxTd3o0UTJ5X2pNajZTUmx1TXBwcFR0YjdxeHBOMlNNSHBLQ3pFMEJyZ2tfV1E0cDd3SXE0MksybkVvMWNDbFhoWlJHZkN2dkI2UXh3NjFuR3puX0xXUzBMdHJWVVZxT2lQeTFRV21kNzRLVVp6Ylg?oc=5",
-          "publishedAt": "2026-12-14 03:24",
-          "outlet": "Forbes Markets"
+          "title": "Google Adds AI Agent to Gemini App - The Information",
+          "summary": "Google Adds AI Agent to Gemini App  The Information",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6TW5ZcXVSM3NYdkM0ZHV1OUtVZ1ZLLUt6YTl0SmZzeEFIMUlGWnZyX255TmNmMVlxakFPaVdDaFEyNnNKU1phNzI5eEFNY1YzNmN4aEphZWFnNmk0ZEdlN2lEV3ZnWjJTS250QlNQc2xiaG9jQXByc3NnTmI?oc=5",
+          "publishedAt": "2026-12-15 02:00",
+          "outlet": "The Information"
         }
       ]
     },
@@ -49,23 +35,10 @@
       "name": "인텔",
       "items": [
         {
-          "title": "Intel says 14A process yields are improving ahead of 2027 risk production - digitimes",
-          "summary": "Intel says 14A process yields are improving ahead of 2027 risk production  digitimes",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMjFMdTFRS2ZUTU5rREZDQWliSVJ1cEE4LWl0cjdwYXhxWVB3WWN6SXlldERBUkFXMW12SEx5TlQtenBKczc2Wld0dFZtblJDNWRuTGMyY1BKV3dCcDlWZGo0WWFkVUtHS2RKYVgzdGNxa3UxSlNPN1FLRGlhNU9ib0xkWjJtX3VQNDVlSWI0R2pmRTlOWEJyWnBvcw?oc=5",
-          "publishedAt": "2026-12-14 17:43",
-          "outlet": "DigiTimes"
-        }
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "name": "테슬라",
-      "items": [
-        {
-          "title": "Samsung, TSMC, Tesla compete for engineers in Texas - digitimes",
-          "summary": "Samsung, TSMC, Tesla compete for engineers in Texas  digitimes",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOHBmaU04QTM3eGhfRFlqU1Z0ckdyVGxMSF9heUUtdnppV3Jsck1GZVVKeF80YVJ2aWxkTFVhYWJCS3V5NG5tYUk1NFhpUzFRMmtFcFdSYmF3S0RQbnJEb0tiUDdXQzE3d1I3dnZHRjNOb0ctZmljUXh4RFhMUHNGLXBreDR1RVVEdE8xcl9jNA?oc=5",
-          "publishedAt": "2026-12-12 15:19",
+          "title": "Intel reshuffles Intel 3 capacity to meet CPU demand, says Microsoft chose existing EMIB over EMIB-T - digitimes",
+          "summary": "Intel reshuffles Intel 3 capacity to meet CPU demand, says Microsoft chose existing EMIB over EMIB-T  digitimes",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdUp0elduRi0ySUNmTWZSVHNPTWs5TDZBRlJOSHhtUEp6UlNRZExRUDJSUWZMcGRGYnB1OHdzQlVoRjdvZ3FhR3R5SEd2OTNXWDdiRE5lRElHS1pkR0ZfN0haTTNFLTNZVzFpRThRZFJhREZ1Z0FMWTNObGwzaWlsWWhXWUZMODcxMklxUHh3?oc=5",
+          "publishedAt": "2026-12-14 08:23",
           "outlet": "DigiTimes"
         }
       ]
