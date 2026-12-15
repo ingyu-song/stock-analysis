@@ -324,6 +324,22 @@
         "TSLA"
       ],
       "nextEarnings": "2027-01-27"
+    },
+    {
+      "ticker": "VIXY",
+      "name": "ProShares VIX 단기선물 ETF",
+      "currency": "USD",
+      "price": 21.83,
+      "prevClose": 21.33,
+      "newsQuery": "VIX 변동성지수",
+      "newsMatch": [
+        "VIX",
+        "변동성지수"
+      ],
+      "newsAliases": [
+        "VIXY",
+        "VIX"
+      ]
     }
   ]
 }
