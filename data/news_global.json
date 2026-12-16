@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15 23:03",
+  "updatedAt": "2026-12-16 16:00",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -8,6 +8,13 @@
       "ticker": "AAPL",
       "name": "애플",
       "items": [
+        {
+          "title": "iOS 27.3—Apple Just Gave iPhone Users 130 Reasons To Update Now - Forbes",
+          "summary": "iOS 27.3—Apple Just Gave iPhone Users 130 Reasons To Update Now  Forbes",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR1JpUmR4Q1pPcmlwdjNJRTRMUnEtb0xST1JQQTR3S0J5cW41QTd0SlJXSVVudXUxZldIMTRpeUNFUXN3WlY1dFl0cmthZmM2NktuOHVLSUNISjhuN29TOGZ5YlZaOE5UbWJJc3l2cmRVU0k0RC03LUc2WTBQTE5MTnBvQlM4R0NRcVFIZlFGaXV5Qkl3SktjNm40bkcwdTJUaTZlQnFkVEt5UXMwZ0JObTFGS3l4Yy1XYUFz?oc=5",
+          "publishedAt": "2026-12-16 00:33",
+          "outlet": "Forbes Markets"
+        },
         {
           "title": "My first day with Skydive — and the future of computing",
           "summary": "Imagine going through your workday without touching a keyboard or mouse. Until Monday, I'd never seriously considered the possibility.And yet, I'm writing this article entirely by dictating some words, having AI compose others and telling my computer what I want it to do. I'm also recording my screen so my colleagues can see how it all works.Why it matters: As I wrote Monday, OpenAI's new Skydive ",
@@ -22,24 +29,64 @@
       "name": "알파벳 A",
       "items": [
         {
-          "title": "Google Adds AI Agent to Gemini App - The Information",
-          "summary": "Google Adds AI Agent to Gemini App  The Information",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6TW5ZcXVSM3NYdkM0ZHV1OUtVZ1ZLLUt6YTl0SmZzeEFIMUlGWnZyX255TmNmMVlxakFPaVdDaFEyNnNKU1phNzI5eEFNY1YzNmN4aEphZWFnNmk0ZEdlN2lEV3ZnWjJTS250QlNQc2xiaG9jQXByc3NnTmI?oc=5",
-          "publishedAt": "2026-12-15 02:00",
+          "title": "A Hack At $20 Billion AI Startup Mercor Hit Both OpenAI And Google - Forbes",
+          "summary": "A Hack At $20 Billion AI Startup Mercor Hit Both OpenAI And Google  Forbes",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd1Y5YmNrMTMxOUgzcmlyZ0FDSXpmU1V5VGxvak9YbHNua1J0UHh2djhSdXJPbHdiaC1FdnZ1M183d01qanhZem9nY1B4T3YzOEVhRnFCd2NuUmIzSm9wanhodTJZMFVOVUVPUzRWa2RVdTNaSEdZeGFnbDJNeVY4d0Jpckkxdw?oc=5",
+          "publishedAt": "2026-12-16 08:00",
+          "outlet": "Forbes Markets"
+        },
+        {
+          "title": "Nscale Said to Have Discussed Google Investment, Chip Deal - The Information",
+          "summary": "Nscale Said to Have Discussed Google Investment, Chip Deal  The Information",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ3hPdGo2UlVhS1lUU2d4aDFIbnU1Qm1MMHIyLV8zZkZhZEY4N2UzbVFCTTZFVFJmcFAtRlNnSjItcXZkZDdncGMxbk5wZ09RTDlzYlRrN2hETVRJRHp4UmpaUDdMRzFJTkNpUkdGY2NaZ0pvY082Ymwxc0RFUU1nS1pwbk1GcnBod2I5RUhmSjFhNGth?oc=5",
+          "publishedAt": "2026-12-15 09:02",
           "outlet": "The Information"
         }
       ]
     },
     {
-      "ticker": "INTC",
-      "name": "인텔",
+      "ticker": "COIN",
+      "name": "코인베이스 글로벌",
       "items": [
         {
-          "title": "Intel reshuffles Intel 3 capacity to meet CPU demand, says Microsoft chose existing EMIB over EMIB-T - digitimes",
-          "summary": "Intel reshuffles Intel 3 capacity to meet CPU demand, says Microsoft chose existing EMIB over EMIB-T  digitimes",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdUp0elduRi0ySUNmTWZSVHNPTWs5TDZBRlJOSHhtUEp6UlNRZExRUDJSUWZMcGRGYnB1OHdzQlVoRjdvZ3FhR3R5SEd2OTNXWDdiRE5lRElHS1pkR0ZfN0haTTNFLTNZVzFpRThRZFJhREZ1Z0FMWTNObGwzaWlsWWhXWUZMODcxMklxUHh3?oc=5",
-          "publishedAt": "2026-12-14 08:23",
-          "outlet": "DigiTimes"
+          "title": "How Top Tier Firms From Coinbase To BlackRock Are Racing To Save Crypto From An Existential Security Threat - Forbes",
+          "summary": "How Top Tier Firms From Coinbase To BlackRock Are Racing To Save Crypto From An Existential Security Threat  Forbes",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVDRualdqeWxQakJhd1VEVkFyc2NxX1dxVzZmVEN1aVhJV1RtVkhIVU42b2FTMjlaVHVwWUhsSTN6TFJUYkFzdDU4RGYxbWZKN2RqcTJGYVdsT3VER0ZkWlFTM25oSzNiME0wdGpkaF9XXzYyMUtmOVBBVVlRWk9hOGZnWnBDTjFkSTNXbmotbFVHS2pyQm90YmtMa0xQcExDRGNHUHc0M0FDMnNvb0Jsb2RCUFhicHA2RW5Fc0huU0dyNTVNSVVJS00xVzRySDlRWnZDa0UxbGIteUgxdjFZcGZ0cVdIRjBSc1BJLTNKQ0lRQ00tMGc?oc=5",
+          "publishedAt": "2026-12-15 20:30",
+          "outlet": "Forbes Markets"
+        }
+      ]
+    },
+    {
+      "ticker": "UNH",
+      "name": "유나이티드헬스",
+      "items": [
+        {
+          "title": "Judge Dismisses Medicare Fraud Lawsuit Against UnitedHealth",
+          "summary": "The giant insurance company had been accused of overbilling the U.S. government by billions of dollars for payments to its private Medicare Advantage plans.",
+          "link": "https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html",
+          "publishedAt": "2026-12-16 05:13",
+          "outlet": "NYT Business"
+        }
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "name": "테슬라",
+      "items": [
+        {
+          "title": "Former Tesla Executive Sterling Anderson Could Succeed Mary Barra at GM",
+          "summary": "General Motors appointed Sterling Anderson, a former Tesla executive, its next president, a position from which he could become chief executive when Ms. Barra retires.",
+          "link": "https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html",
+          "publishedAt": "2026-12-16 02:23",
+          "outlet": "NYT Business"
+        },
+        {
+          "title": "Tesla's self-driving system approved for whole of EU",
+          "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+          "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-15 23:06",
+          "outlet": "BBC Business"
         }
       ]
     }
