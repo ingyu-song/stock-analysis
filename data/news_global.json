@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18 04:04",
+  "updatedAt": "2026-12-18 07:51",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -12,7 +12,7 @@
           "title": "Inside Google’s Decision to Roll Out A.I. for Kids",
           "summary": "The Federal Trade Commission’s 49-page complaint laid out details from internal company documents showing how Google promoted its Gemini chatbot for children.",
           "link": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html",
-          "publishedAt": "2026-12-18 03:03",
+          "publishedAt": "2026-12-18 05:24",
           "outlet": "NYT Business"
         },
         {
@@ -21,20 +21,6 @@
           "link": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0?syn-25a6b1a6=1",
           "publishedAt": "2026-12-17 14:00",
           "outlet": "Financial Times"
-        },
-        {
-          "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement - Reuters",
-          "summary": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement  Reuters",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
-          "publishedAt": "2026-12-17 07:11",
-          "outlet": "Reuters Business (via Google News)"
-        },
-        {
-          "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-          "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-          "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-17 06:15",
-          "outlet": "BBC Business"
         }
       ]
     },
@@ -55,19 +41,6 @@
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMXNCZENpTE9JX19CbWF5OFVCd3o2ajd5QkMzS004SVJ5MHJfSk92ai1WcWRpNmc0dHpEbXliOFB6YjcyTFAzLWItOWhXRENDMjFUUVVkYjFHVDJlYXBsRWszYU1ocHB0LU55ZGhyeHFGal94dF9Cd2JacDlkdHBVV0xHVEhBRDdhNWhRQ3ljbVVNYWc?oc=5",
           "publishedAt": "2026-12-15 08:35",
           "outlet": "DigiTimes"
-        }
-      ]
-    },
-    {
-      "ticker": "UNH",
-      "name": "유나이티드헬스",
-      "items": [
-        {
-          "title": "UnitedHealth restructures pharmacy benefit unit as sector scrutiny grows - Reuters",
-          "summary": "UnitedHealth restructures pharmacy benefit unit as sector scrutiny grows  Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNGt1RFNLbzZtS2FxWFJQRkdXQmVJUENxTFlzVGs5a1Rqd0FUbXFWNmcxWVhXU21pc0ZvTlU4WEpWTW13bGd6THpYV3BJNU1GWmRXN2NNaXZXOHh3MkVBRnlPajdUWXdkWFEzdkJtMkFkTU15dTlWV3RZWHlqZldzMW9kNUZ4S0tGdVRsWWQzNmlWSFJIVFFRSmRpaUdZb0M4NG1kd1JCWDFpMDNUWkhkNnhYX2xPRXJfNGc?oc=5",
-          "publishedAt": "2026-12-17 05:40",
-          "outlet": "Reuters Business (via Google News)"
         }
       ]
     }
