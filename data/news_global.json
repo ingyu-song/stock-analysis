@@ -1,26 +1,20 @@
 {
-  "updatedAt": "2026-12-17 22:19",
+  "updatedAt": "2026-12-18 04:04",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
   "coverage": [
     {
-      "ticker": "AAPL",
-      "name": "애플",
-      "items": [
-        {
-          "title": "Fired Apple employees set up worker-owned rival to company’s ‘Genius Bar’",
-          "summary": "Maryland store was first to unionize, and after Apple shut it down workers decided to stay togetherFormer Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the company’s “Genius Bar” repair service.The worker co-op is to be called Acore, a reference to the union’s name, Apple Coalition of Organized Retail Employees, and is expected to open in",
-          "link": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
-          "publishedAt": "2026-12-17 21:00",
-          "outlet": "The Guardian Business"
-        }
-      ]
-    },
-    {
       "ticker": "GOOGL",
       "name": "알파벳 A",
       "items": [
+        {
+          "title": "Inside Google’s Decision to Roll Out A.I. for Kids",
+          "summary": "The Federal Trade Commission’s 49-page complaint laid out details from internal company documents showing how Google promoted its Gemini chatbot for children.",
+          "link": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html",
+          "publishedAt": "2026-12-18 03:03",
+          "outlet": "NYT Business"
+        },
         {
           "title": "Sergey Brin’s remaking of Google",
           "summary": "The co-founder’s emergence as a key figure in the tech giant’s AI strategy has marked a shift away from the pursuit of knowledge and towards commercial goals",
@@ -54,6 +48,26 @@
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ2kwRktyTnUtYm9sNFFONFBScEhHSUNKN2lDRW5vTVJHUHpCNWVjMnMteHgwckFKUllpdnROVE5mZzh1RjdockFlTUplQjQ5NFBGQnZmOVNzTElOS2ZKS2xPa2RjRWJ2dG84WFZhNXhHODNsbFFUdVI3c1phY25ZSXBWOFo2aDd4b2kxSnU4QjdqcVhXbm91Tm5RSVpGdw?oc=5",
           "publishedAt": "2026-12-15 16:20",
           "outlet": "DigiTimes"
+        },
+        {
+          "title": "LG reportedly evaluates Qualcomm, Intel chips for humanoid robots - digitimes",
+          "summary": "LG reportedly evaluates Qualcomm, Intel chips for humanoid robots  digitimes",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMXNCZENpTE9JX19CbWF5OFVCd3o2ajd5QkMzS004SVJ5MHJfSk92ai1WcWRpNmc0dHpEbXliOFB6YjcyTFAzLWItOWhXRENDMjFUUVVkYjFHVDJlYXBsRWszYU1ocHB0LU55ZGhyeHFGal94dF9Cd2JacDlkdHBVV0xHVEhBRDdhNWhRQ3ljbVVNYWc?oc=5",
+          "publishedAt": "2026-12-15 08:35",
+          "outlet": "DigiTimes"
+        }
+      ]
+    },
+    {
+      "ticker": "UNH",
+      "name": "유나이티드헬스",
+      "items": [
+        {
+          "title": "UnitedHealth restructures pharmacy benefit unit as sector scrutiny grows - Reuters",
+          "summary": "UnitedHealth restructures pharmacy benefit unit as sector scrutiny grows  Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNGt1RFNLbzZtS2FxWFJQRkdXQmVJUENxTFlzVGs5a1Rqd0FUbXFWNmcxWVhXU21pc0ZvTlU4WEpWTW13bGd6THpYV3BJNU1GWmRXN2NNaXZXOHh3MkVBRnlPajdUWXdkWFEzdkJtMkFkTU15dTlWV3RZWHlqZldzMW9kNUZ4S0tGdVRsWWQzNmlWSFJIVFFRSmRpaUdZb0M4NG1kd1JCWDFpMDNUWkhkNnhYX2xPRXJfNGc?oc=5",
+          "publishedAt": "2026-12-17 05:40",
+          "outlet": "Reuters Business (via Google News)"
         }
       ]
     }
