@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 03:03",
+  "updatedAt": "2026-12-17 09:14",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -9,39 +9,32 @@
       "name": "알파벳 A",
       "items": [
         {
+          "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+          "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+          "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-17 06:15",
+          "outlet": "BBC Business"
+        },
+        {
           "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
           "summary": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.",
           "link": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
-          "publishedAt": "2026-12-17 02:57",
+          "publishedAt": "2026-12-17 05:56",
           "outlet": "NYT Business"
-        },
-        {
-          "title": "Exclusive-Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-          "summary": "",
-          "link": "https://www.investing.com/news/stock-market-news/exclusivegoogle-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement-5090532",
-          "publishedAt": "2026-12-17 02:12",
-          "outlet": "Investing.com"
         },
         {
           "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
           "summary": "Four state attorneys general have filed a federal lawsuit against frontier AI companies, alleging they are knowingly developing unsafe products and seeking to halt training and development of new models.Why it matters: The suit amounts to one of the most serious challenges to companies racing to build systems some of their own employees fear they cannot control.State of play: The lawsuit, filed in",
           "link": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
-          "publishedAt": "2026-12-16 22:08",
+          "publishedAt": "2026-12-17 04:25",
           "outlet": "Axios"
         },
         {
-          "title": "A Hack At $20 Billion AI Startup Mercor Hit Both OpenAI And Google - Forbes",
-          "summary": "A Hack At $20 Billion AI Startup Mercor Hit Both OpenAI And Google  Forbes",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd1Y5YmNrMTMxOUgzcmlyZ0FDSXpmU1V5VGxvak9YbHNua1J0UHh2djhSdXJPbHdiaC1FdnZ1M183d01qanhZem9nY1B4T3YzOEVhRnFCd2NuUmIzSm9wanhodTJZMFVOVUVPUzRWa2RVdTNaSEdZeGFnbDJNeVY4d0Jpckkxdw?oc=5",
-          "publishedAt": "2026-12-16 08:00",
-          "outlet": "Forbes Markets"
-        },
-        {
-          "title": "Nscale Said to Have Discussed Google Investment, Chip Deal - The Information",
-          "summary": "Nscale Said to Have Discussed Google Investment, Chip Deal  The Information",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ3hPdGo2UlVhS1lUU2d4aDFIbnU1Qm1MMHIyLV8zZkZhZEY4N2UzbVFCTTZFVFJmcFAtRlNnSjItcXZkZDdncGMxbk5wZ09RTDlzYlRrN2hETVRJRHp4UmpaUDdMRzFJTkNpUkdGY2NaZ0pvY082Ymwxc0RFUU1nS1pwbk1GcnBod2I5RUhmSjFhNGth?oc=5",
-          "publishedAt": "2026-12-15 09:02",
-          "outlet": "The Information"
+          "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+          "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+          "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-17 04:05",
+          "outlet": "BBC Business"
         }
       ]
     },
@@ -61,13 +54,6 @@
           "summary": "MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case  digitimes",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ2kwRktyTnUtYm9sNFFONFBScEhHSUNKN2lDRW5vTVJHUHpCNWVjMnMteHgwckFKUllpdnROVE5mZzh1RjdockFlTUplQjQ5NFBGQnZmOVNzTElOS2ZKS2xPa2RjRWJ2dG84WFZhNXhHODNsbFFUdVI3c1phY25ZSXBWOFo2aDd4b2kxSnU4QjdqcVhXbm91Tm5RSVpGdw?oc=5",
           "publishedAt": "2026-12-15 16:20",
-          "outlet": "DigiTimes"
-        },
-        {
-          "title": "Intel reshuffles Intel 3 capacity to meet CPU demand, says Microsoft chose existing EMIB over EMIB-T - digitimes",
-          "summary": "Intel reshuffles Intel 3 capacity to meet CPU demand, says Microsoft chose existing EMIB over EMIB-T  digitimes",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdUp0elduRi0ySUNmTWZSVHNPTWs5TDZBRlJOSHhtUEp6UlNRZExRUDJSUWZMcGRGYnB1OHdzQlVoRjdvZ3FhR3R5SEd2OTNXWDdiRE5lRElHS1pkR0ZfN0haTTNFLTNZVzFpRThRZFJhREZ1Z0FMWTNObGwzaWlsWWhXWUZMODcxMklxUHh3?oc=5",
-          "publishedAt": "2026-12-14 08:23",
           "outlet": "DigiTimes"
         }
       ]
