@@ -1,9 +1,22 @@
 {
-  "updatedAt": "2026-12-17 15:07",
+  "updatedAt": "2026-12-17 22:19",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
   "coverage": [
+    {
+      "ticker": "AAPL",
+      "name": "애플",
+      "items": [
+        {
+          "title": "Fired Apple employees set up worker-owned rival to company’s ‘Genius Bar’",
+          "summary": "Maryland store was first to unionize, and after Apple shut it down workers decided to stay togetherFormer Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the company’s “Genius Bar” repair service.The worker co-op is to be called Acore, a reference to the union’s name, Apple Coalition of Organized Retail Employees, and is expected to open in",
+          "link": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
+          "publishedAt": "2026-12-17 21:00",
+          "outlet": "The Guardian Business"
+        }
+      ]
+    },
     {
       "ticker": "GOOGL",
       "name": "알파벳 A",
@@ -16,11 +29,11 @@
           "outlet": "Financial Times"
         },
         {
-          "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-          "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-          "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-17 10:19",
-          "outlet": "BBC Business"
+          "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement - Reuters",
+          "summary": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement  Reuters",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
+          "publishedAt": "2026-12-17 07:11",
+          "outlet": "Reuters Business (via Google News)"
         },
         {
           "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
@@ -28,27 +41,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2026-12-17 06:15",
           "outlet": "BBC Business"
-        },
-        {
-          "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
-          "summary": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.",
-          "link": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
-          "publishedAt": "2026-12-17 05:56",
-          "outlet": "NYT Business"
-        },
-        {
-          "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
-          "summary": "Four state attorneys general have filed a federal lawsuit against frontier AI companies, alleging they are knowingly developing unsafe products and seeking to halt training and development of new models.Why it matters: The suit amounts to one of the most serious challenges to companies racing to build systems some of their own employees fear they cannot control.State of play: The lawsuit, filed in",
-          "link": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
-          "publishedAt": "2026-12-17 04:25",
-          "outlet": "Axios"
-        },
-        {
-          "title": "Google Unveils New Cybersecurity Model, Gemini Titanium - The Information",
-          "summary": "Google Unveils New Cybersecurity Model, Gemini Titanium  The Information",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcXppTXNUZ3czMFdJZ2liSU41OV9kNVJZNElBV0hHUzZCYkN0Q0RjczBVWjJNYVk1eVlBR2d5MnUtZGJzRHhPdklURDVvUUN1MlNuQnpmSC0zWFhhSi01c1AyRks5dDBjdHRGeE43ZUdNcnpSUGZ5bjdsYVd5bmVvdkVTN1Vqdl9WeHpRTzBxMEZ2bDFpekJ5M2dBSQ?oc=5",
-          "publishedAt": "2026-12-17 01:01",
-          "outlet": "The Information"
         }
       ]
     },
