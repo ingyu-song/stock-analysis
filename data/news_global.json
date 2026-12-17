@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 09:14",
+  "updatedAt": "2026-12-17 15:07",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -8,6 +8,20 @@
       "ticker": "GOOGL",
       "name": "알파벳 A",
       "items": [
+        {
+          "title": "Sergey Brin’s remaking of Google",
+          "summary": "The co-founder’s emergence as a key figure in the tech giant’s AI strategy has marked a shift away from the pursuit of knowledge and towards commercial goals",
+          "link": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-17 14:00",
+          "outlet": "Financial Times"
+        },
+        {
+          "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+          "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+          "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-17 10:19",
+          "outlet": "BBC Business"
+        },
         {
           "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
           "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
@@ -30,11 +44,11 @@
           "outlet": "Axios"
         },
         {
-          "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-          "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-          "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-17 04:05",
-          "outlet": "BBC Business"
+          "title": "Google Unveils New Cybersecurity Model, Gemini Titanium - The Information",
+          "summary": "Google Unveils New Cybersecurity Model, Gemini Titanium  The Information",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcXppTXNUZ3czMFdJZ2liSU41OV9kNVJZNElBV0hHUzZCYkN0Q0RjczBVWjJNYVk1eVlBR2d5MnUtZGJzRHhPdklURDVvUUN1MlNuQnpmSC0zWFhhSi01c1AyRks5dDBjdHRGeE43ZUdNcnpSUGZ5bjdsYVd5bmVvdkVTN1Vqdl9WeHpRTzBxMEZ2bDFpekJ5M2dBSQ?oc=5",
+          "publishedAt": "2026-12-17 01:01",
+          "outlet": "The Information"
         }
       ]
     },
@@ -42,13 +56,6 @@
       "ticker": "INTC",
       "name": "인텔",
       "items": [
-        {
-          "title": "Exclusive: Sen. Mark Warner plans a 60-day \"AI sprint\" as new Senate Intel chair",
-          "summary": "Sen. Mark Warner (D-Va.) plans to make AI a central focus of the Intelligence Committee when he becomes chair next year, according to plans shared first with Axios. Why it matters: All eyes will be on the committee as AI-driven cyber attacks ramp up and calls for government intervention grow. \"Artificial intelligence is going to fundamentally change the business of intelligence — how we collect it",
-          "link": "https://www.axios.com/2026/12/16/mark-warner-senate-intelligence-ai-review-41",
-          "publishedAt": "2026-12-16 19:00",
-          "outlet": "Axios"
-        },
         {
           "title": "MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case - digitimes",
           "summary": "MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case  digitimes",
