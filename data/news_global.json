@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19 01:19",
+  "updatedAt": "2026-12-19 06:12",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -22,11 +22,38 @@
       "name": "알파벳 A",
       "items": [
         {
+          "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
+          "summary": "I spent years trying to ensure we would notice before AIs go rogue. I’m quitting to focus on buying the world timeLead Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdownI just resigned from Google, where I led the interpretability team. AI interpretability, a field I helped build, is the study of how to read the “minds” – understand the reasoning – of AIs. A central h",
+          "link": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+          "publishedAt": "2026-12-19 04:38",
+          "outlet": "The Guardian Business"
+        },
+        {
+          "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+          "summary": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operateI’m resigning from Google DeepMind. We must slow AI development – nowA leading researcher in Google’s elite artificial intelligence division has resigned with a warning that the industry could trigger an “AI Chernobyl”.Neel Nanda said he believed the artificial intelligence indust",
+          "link": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+          "publishedAt": "2026-12-19 04:37",
+          "outlet": "The Guardian Business"
+        },
+        {
           "title": "Warby Parker’s Next Big Bet: Smart Glasses",
           "summary": "The eyewear brand has started shipping smart glasses powered by Google software, the latest shift for the company.",
           "link": "https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html",
-          "publishedAt": "2026-12-18 22:01",
+          "publishedAt": "2026-12-19 04:25",
           "outlet": "NYT Business"
+        }
+      ]
+    },
+    {
+      "ticker": "INTC",
+      "name": "인텔",
+      "items": [
+        {
+          "title": "Schumer plans 100 days of temptation for Senate Republicans",
+          "summary": "Chuck Schumer's first 100 days are designed to make Republicans squirm.Why it matters: Rather than jumping straight to ambitious progressive show votes, the incoming Senate Majority Leader laid out a plan today to tackle popular bills that could tempt Republicans.\"We'll open the Congress with simple, impactful bills that can pass both chambers quickly and show Americans we can deliver and deliver ",
+          "link": "https://www.axios.com/2026/12/18/schumer-senate-republicans-trump",
+          "publishedAt": "2026-12-19 05:39",
+          "outlet": "Axios"
         }
       ]
     }
