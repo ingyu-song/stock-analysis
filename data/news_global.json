@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18 18:46",
+  "updatedAt": "2026-12-19 01:19",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -22,10 +22,10 @@
       "name": "알파벳 A",
       "items": [
         {
-          "title": "Inside Google’s Decision to Roll Out A.I. for Kids",
-          "summary": "The Federal Trade Commission’s 49-page complaint laid out details from internal company documents showing how Google promoted its Gemini chatbot for children.",
-          "link": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html",
-          "publishedAt": "2026-12-18 05:24",
+          "title": "Warby Parker’s Next Big Bet: Smart Glasses",
+          "summary": "The eyewear brand has started shipping smart glasses powered by Google software, the latest shift for the company.",
+          "link": "https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html",
+          "publishedAt": "2026-12-18 22:01",
           "outlet": "NYT Business"
         }
       ]
