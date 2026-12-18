@@ -1,13 +1,40 @@
 {
-  "updatedAt": "2026-12-18 07:51",
+  "updatedAt": "2026-12-18 11:26",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
   "coverage": [
     {
+      "ticker": "AAPL",
+      "name": "애플",
+      "items": [
+        {
+          "title": "Apple, AMD, Broadcom and Qualcomm cheer TSMC's 2nm Texas fab. Nvidia is missing - digitimes",
+          "summary": "Apple, AMD, Broadcom and Qualcomm cheer TSMC's 2nm Texas fab. Nvidia is missing  digitimes",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRC1DSVJBX1ZYYkJnNkg1d2twN1RoYWdSMHZkbnk4VU4tSmpaX0x6dzQwaWczZG81UTlHbWpGekg4aENKNlBJWXY3a0VaZlc5eTZ0OGhWR21BUTJXR1RfWEFlQ3VFUkVhQi1ObXAydVg0REJjNHdwR29DOTA4RlJuZG5JWnEwcU9N?oc=5",
+          "publishedAt": "2026-12-17 08:04",
+          "outlet": "DigiTimes"
+        }
+      ]
+    },
+    {
       "ticker": "GOOGL",
       "name": "알파벳 A",
       "items": [
+        {
+          "title": "Reddit’s Google risk explained as data deal enters final 120-day stage",
+          "summary": "",
+          "link": "https://www.investing.com/news/stock-market-news/reddits-google-risk-explained-as-data-deal-enters-final-120day-stage-93CH-5094051",
+          "publishedAt": "2026-12-18 11:02",
+          "outlet": "Investing.com"
+        },
+        {
+          "title": "Reddit shares slip as Google deal enters final 120-day period, renewal unclear",
+          "summary": "",
+          "link": "https://www.investing.com/news/stock-market-news/reddit-shares-slip-as-google-deal-enters-final-120day-period-renewal-unclear-5094039",
+          "publishedAt": "2026-12-18 10:59",
+          "outlet": "Investing.com"
+        },
         {
           "title": "Inside Google’s Decision to Roll Out A.I. for Kids",
           "summary": "The Federal Trade Commission’s 49-page complaint laid out details from internal company documents showing how Google promoted its Gemini chatbot for children.",
@@ -33,13 +60,6 @@
           "summary": "MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case  digitimes",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ2kwRktyTnUtYm9sNFFONFBScEhHSUNKN2lDRW5vTVJHUHpCNWVjMnMteHgwckFKUllpdnROVE5mZzh1RjdockFlTUplQjQ5NFBGQnZmOVNzTElOS2ZKS2xPa2RjRWJ2dG84WFZhNXhHODNsbFFUdVI3c1phY25ZSXBWOFo2aDd4b2kxSnU4QjdqcVhXbm91Tm5RSVpGdw?oc=5",
           "publishedAt": "2026-12-15 16:20",
-          "outlet": "DigiTimes"
-        },
-        {
-          "title": "LG reportedly evaluates Qualcomm, Intel chips for humanoid robots - digitimes",
-          "summary": "LG reportedly evaluates Qualcomm, Intel chips for humanoid robots  digitimes",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMXNCZENpTE9JX19CbWF5OFVCd3o2ajd5QkMzS004SVJ5MHJfSk92ai1WcWRpNmc0dHpEbXliOFB6YjcyTFAzLWItOWhXRENDMjFUUVVkYjFHVDJlYXBsRWszYU1ocHB0LU55ZGhyeHFGal94dF9Cd2JacDlkdHBVV0xHVEhBRDdhNWhRQ3ljbVVNYWc?oc=5",
-          "publishedAt": "2026-12-15 08:35",
           "outlet": "DigiTimes"
         }
       ]
