@@ -11,9 +11,9 @@
       "shares": 18,
       "avgCost": 503.80999755859375,
       "firstBought": "2026-08-12",
-      "lastPrice": 422.2900085449219,
-      "lastPriceDate": "2026-12-17",
-      "marketValueKRW": 10250853.475023193
+      "lastPrice": 439.2,
+      "lastPriceDate": "2026-12-18",
+      "marketValueKRW": 10605204.287999999
     },
     {
       "ticker": "005930.KS",
@@ -22,9 +22,9 @@
       "shares": 32,
       "avgCost": 255500.0,
       "firstBought": "2026-08-12",
-      "lastPrice": 178300.0,
-      "lastPriceDate": "2026-12-17",
-      "marketValueKRW": 5705600.0
+      "lastPrice": 179200.0,
+      "lastPriceDate": "2026-12-18",
+      "marketValueKRW": 5734400.0
     },
     {
       "ticker": "D05.SI",
@@ -33,9 +33,9 @@
       "shares": 32,
       "avgCost": 77.82937431335449,
       "firstBought": "2026-08-12",
-      "lastPrice": 59.38999938964844,
-      "lastPriceDate": "2026-12-17",
-      "marketValueKRW": 1966274.597392578
+      "lastPrice": 59.900001525878906,
+      "lastPriceDate": "2026-12-18",
+      "marketValueKRW": 1977428.4343725587
     },
     {
       "ticker": "NFLX",
@@ -44,9 +44,9 @@
       "shares": 48,
       "avgCost": 57.97999954223633,
       "firstBought": "2026-12-07",
-      "lastPrice": 59.599998474121094,
-      "lastPriceDate": "2026-12-17",
-      "marketValueKRW": 3858017.565227051
+      "lastPrice": 60.48,
+      "lastPriceDate": "2026-12-18",
+      "marketValueKRW": 3894370.0992
     },
     {
       "ticker": "GOOGL",
@@ -55,9 +55,9 @@
       "shares": 10,
       "avgCost": 285.3900146484375,
       "firstBought": "2026-12-07",
-      "lastPrice": 266.0,
-      "lastPriceDate": "2026-12-17",
-      "marketValueKRW": 3587222.8
+      "lastPrice": 279.92,
+      "lastPriceDate": "2026-12-18",
+      "marketValueKRW": 3755070.8160000006
     },
     {
       "ticker": "JPM",
@@ -66,9 +66,9 @@
       "shares": 6,
       "avgCost": 317.8500061035156,
       "firstBought": "2026-12-07",
-      "lastPrice": 292.010009765625,
-      "lastPriceDate": "2026-12-17",
-      "marketValueKRW": 2362793.153818359
+      "lastPrice": 300.9,
+      "lastPriceDate": "2026-12-18",
+      "marketValueKRW": 2421907.9919999996
     },
     {
       "ticker": "105560.KS",
@@ -77,9 +77,9 @@
       "shares": 19,
       "avgCost": 149300.0,
       "firstBought": "2026-12-07",
-      "lastPrice": 135800.0,
-      "lastPriceDate": "2026-12-17",
-      "marketValueKRW": 2580200.0
+      "lastPrice": 137700.0,
+      "lastPriceDate": "2026-12-18",
+      "marketValueKRW": 2616300.0
     }
   ],
   "decisions": [
@@ -853,9 +853,15 @@
       "totalValue": 35578709.381031476,
       "cash": 5267747.789570294,
       "equityValue": 30310961.59146118
+    },
+    {
+      "date": "2026-12-18",
+      "totalValue": 36272429.41914286,
+      "cash": 5267747.789570294,
+      "equityValue": 31004681.62957256
     }
   ],
-  "lastUpdated": "2026-12-17T11:38:22.563499+09:00",
+  "lastUpdated": "2026-12-18T10:37:07.179139+09:00",
   "cashFlows": [
     {
       "date": "2026-09-28",
