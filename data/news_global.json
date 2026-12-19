@@ -1,22 +1,9 @@
 {
-  "updatedAt": "2026-12-19 15:23",
+  "updatedAt": "2026-12-19 22:20",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
   "coverage": [
-    {
-      "ticker": "AAPL",
-      "name": "애플",
-      "items": [
-        {
-          "title": "Apple, AMD, Broadcom and Qualcomm cheer TSMC's 2nm Texas fab. Nvidia is missing - digitimes",
-          "summary": "Apple, AMD, Broadcom and Qualcomm cheer TSMC's 2nm Texas fab. Nvidia is missing  digitimes",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRC1DSVJBX1ZYYkJnNkg1d2twN1RoYWdSMHZkbnk4VU4tSmpaX0x6dzQwaWczZG81UTlHbWpGekg4aENKNlBJWXY3a0VaZlc5eTZ0OGhWR21BUTJXR1RfWEFlQ3VFUkVhQi1ObXAydVg0REJjNHdwR29DOTA4RlJuZG5JWnEwcU9N?oc=5",
-          "publishedAt": "2026-12-17 08:04",
-          "outlet": "DigiTimes"
-        }
-      ]
-    },
     {
       "ticker": "GOOGL",
       "name": "알파벳 A",
@@ -34,13 +21,6 @@
           "link": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
           "publishedAt": "2026-12-19 04:37",
           "outlet": "The Guardian Business"
-        },
-        {
-          "title": "Warby Parker’s Next Big Bet: Smart Glasses",
-          "summary": "The eyewear brand has started shipping smart glasses powered by Google software, the latest shift for the company.",
-          "link": "https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html",
-          "publishedAt": "2026-12-19 04:25",
-          "outlet": "NYT Business"
         }
       ]
     },
@@ -62,11 +42,11 @@
       "name": "테슬라",
       "items": [
         {
-          "title": "Tesla's assisted driving breakthrough in EU opens new competitive front in software-defined vehicles - digitimes",
-          "summary": "Tesla's assisted driving breakthrough in EU opens new competitive front in software-defined vehicles  digitimes",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb21iLU1FazNxMzBfQ1JTSjNCbWhwLWJXMS1Ic3lONjVOVHFkY2NaVnJYUlM2dU43ZktkSmJoQURYdWZhWHRxSHA0QXE3ME5WODFyRk5FaWprNTk5YmFqZ0toRk1lei1UbjhBQmpNU0xQbkFZUDlkLVllU040Q0NFX0NvdFJ4cmtobTR0ZWtVaFBGcnhTeFJNM3JIWGZDdjZ2TVdVUw?oc=5",
-          "publishedAt": "2026-12-16 18:54",
-          "outlet": "DigiTimes"
+          "title": "What is the revenue and earnings potential for Tesla from FSD EU adoption",
+          "summary": "",
+          "link": "https://www.investing.com/news/stock-market-news/what-is-the-revenue-and-earnings-potential-for-tesla-from-fsd-eu-adoption-5096313",
+          "publishedAt": "2026-12-19 16:49",
+          "outlet": "Investing.com"
         }
       ]
     }
