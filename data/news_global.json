@@ -1,13 +1,40 @@
 {
-  "updatedAt": "2026-12-19 22:20",
+  "updatedAt": "2026-12-20 03:30",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
   "coverage": [
     {
+      "ticker": "AAPL",
+      "name": "애플",
+      "items": [
+        {
+          "title": "Apple Loop: iPhone 18 Release Date, MacBook Neo 2 Details, iPhone 20 Pro Leaks - Forbes",
+          "summary": "Apple Loop: iPhone 18 Release Date, MacBook Neo 2 Details, iPhone 20 Pro Leaks  Forbes",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZGxqV3ZEY3VLQXpTOThSYkFQSzdaeVZkLVhXYnRjSmxLTFpNZGsyTGtQVHBMQ3VZVDdtTnlVTjBLRlJSdXA5LXRQTld2R3RIOFhEX0h2WkcwaGdvMVkwY0RzQ0VBNDc2OU5sU3lZNFMtQlhZMDdzVVJZOHcxQ3BFc296SVF4d2Rpd3NxNHdVQ3BEZ0loN25tRVVtU0xQN2Y5TGQtYUw4bk1KNUd2OWNrMkpxZGtmc0ZTaFdyNGp1WmtONWV0M2xaeDkzZ1VZeVdM?oc=5",
+          "publishedAt": "2026-12-19 08:48",
+          "outlet": "Forbes Markets"
+        },
+        {
+          "title": "Apple, AMD, Broadcom and Qualcomm cheer TSMC's 2nm Texas fab. Nvidia is missing - digitimes",
+          "summary": "Apple, AMD, Broadcom and Qualcomm cheer TSMC's 2nm Texas fab. Nvidia is missing  digitimes",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRC1DSVJBX1ZYYkJnNkg1d2twN1RoYWdSMHZkbnk4VU4tSmpaX0x6dzQwaWczZG81UTlHbWpGekg4aENKNlBJWXY3a0VaZlc5eTZ0OGhWR21BUTJXR1RfWEFlQ3VFUkVhQi1ObXAydVg0REJjNHdwR29DOTA4RlJuZG5JWnEwcU9N?oc=5",
+          "publishedAt": "2026-12-17 08:04",
+          "outlet": "DigiTimes"
+        }
+      ]
+    },
+    {
       "ticker": "GOOGL",
       "name": "알파벳 A",
       "items": [
+        {
+          "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+          "summary": "About two dozen senior safety researchers, engineers and ethics leaders have left top U.S. AI companies since June, an exodus that grew Friday with the resignation of a top Google leader who warned of an \"AI Chernobyl.\"Why it matters: The departures from OpenAI, Anthropic and Google point to a troubling reality Axios has documented for months: frontier AI is racing far ahead of the industry's abil",
+          "link": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
+          "publishedAt": "2026-12-20 00:05",
+          "outlet": "Axios"
+        },
         {
           "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
           "summary": "I spent years trying to ensure we would notice before AIs go rogue. I’m quitting to focus on buying the world timeLead Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdownI just resigned from Google, where I led the interpretability team. AI interpretability, a field I helped build, is the study of how to read the “minds” – understand the reasoning – of AIs. A central h",
