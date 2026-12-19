@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19 09:37",
+  "updatedAt": "2026-12-19 15:23",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -54,6 +54,19 @@
           "link": "https://www.axios.com/2026/12/18/schumer-senate-republicans-trump",
           "publishedAt": "2026-12-19 05:39",
           "outlet": "Axios"
+        }
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "name": "테슬라",
+      "items": [
+        {
+          "title": "Tesla's assisted driving breakthrough in EU opens new competitive front in software-defined vehicles - digitimes",
+          "summary": "Tesla's assisted driving breakthrough in EU opens new competitive front in software-defined vehicles  digitimes",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb21iLU1FazNxMzBfQ1JTSjNCbWhwLWJXMS1Ic3lONjVOVHFkY2NaVnJYUlM2dU43ZktkSmJoQURYdWZhWHRxSHA0QXE3ME5WODFyRk5FaWprNTk5YmFqZ0toRk1lei1UbjhBQmpNU0xQbkFZUDlkLVllU040Q0NFX0NvdFJ4cmtobTR0ZWtVaFBGcnhTeFJNM3JIWGZDdjZ2TVdVUw?oc=5",
+          "publishedAt": "2026-12-16 18:54",
+          "outlet": "DigiTimes"
         }
       ]
     }
