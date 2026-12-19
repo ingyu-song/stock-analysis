@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20 03:30",
+  "updatedAt": "2026-12-20 07:15",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -61,19 +61,6 @@
           "link": "https://www.axios.com/2026/12/18/schumer-senate-republicans-trump",
           "publishedAt": "2026-12-19 05:39",
           "outlet": "Axios"
-        }
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "name": "테슬라",
-      "items": [
-        {
-          "title": "What is the revenue and earnings potential for Tesla from FSD EU adoption",
-          "summary": "",
-          "link": "https://www.investing.com/news/stock-market-news/what-is-the-revenue-and-earnings-potential-for-tesla-from-fsd-eu-adoption-5096313",
-          "publishedAt": "2026-12-19 16:49",
-          "outlet": "Investing.com"
         }
       ]
     }
