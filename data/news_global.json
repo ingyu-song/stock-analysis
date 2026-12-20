@@ -1,26 +1,27 @@
 {
-  "updatedAt": "2026-12-20 22:28",
+  "updatedAt": "2026-12-21 03:32",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
   "coverage": [
     {
-      "ticker": "AAPL",
-      "name": "애플",
-      "items": [
-        {
-          "title": "Apple iPhone 18 Release Date And Design Update: Report Reveals Slim Camera Panel - Forbes",
-          "summary": "Apple iPhone 18 Release Date And Design Update: Report Reveals Slim Camera Panel  Forbes",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQVplVFR1TXBMYW9UVjI4ZS00NFVYamxZMkQtRXdQUGZHREgzbVlXa3R3aFo2S3Z1ZDFYcUFwa3Zlc0o4MnJvd3BRczZMaGJuSHAtNGRWdjZ0b3FpS0Ztb1RIbHc0VzFJRUxVZVI1X0lhWU1tanExdHVTUV9nSU1IUVRyUUtqZDY1OVBGMEZ5UGw4MER2Q2RIbXN5Q3duUEg4c0NyZWwxbmJMdXR1WFdhN3MyN0MxeXZZTjkzUk9pQXg5Q1JHdHFCQzB4T3M?oc=5",
-          "publishedAt": "2026-12-20 05:00",
-          "outlet": "Forbes Markets"
-        }
-      ]
-    },
-    {
       "ticker": "GOOGL",
       "name": "알파벳 A",
       "items": [
+        {
+          "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
+          "summary": "",
+          "link": "https://www.investing.com/news/stock-market-news/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-5097104",
+          "publishedAt": "2026-12-20 23:18",
+          "outlet": "Investing.com"
+        },
+        {
+          "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales - Reuters",
+          "summary": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales  Reuters",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTXFBNGJDZkRISTdwUURZRHFyTFAySHpXekU4eHlTcEs5SWQ0NGJzaElxc3FRZ0Q4Z3VER2Y3SEtuNHo5X2FiTXNQOWRwNlJ4Y2w5UnpzN2d0YjRkX3k2ZjdaNHFkSEJfVXlQRnc1eFczY0FpSjJ4SWVVdUVEcF9VdEU1b2NBajgzaE5XcHAtZ1VrVWY3eTdpMjlRakwtdElCR1ZGWU1DZ2lCX1V3UnI3cG1QRm5FREo3M3FubjVzN05zeVJlS1dRaVRtd0l1RktGVVE?oc=5",
+          "publishedAt": "2026-12-20 23:15",
+          "outlet": "Reuters Business (via Google News)"
+        },
         {
           "title": "Google Helium上線！Token用量減逾40％、AI程式設計速度翻倍- 國際 - 工商時報",
           "summary": "Google Helium上線！Token用量減逾40％、AI程式設計速度翻倍- 國際  工商時報",
@@ -49,31 +50,11 @@
       "name": "인텔",
       "items": [
         {
-          "title": "Schumer plans 100 days of temptation for Senate Republicans",
-          "summary": "Chuck Schumer's first 100 days are designed to make Republicans squirm.Why it matters: Rather than jumping straight to ambitious progressive show votes, the incoming Senate Majority Leader laid out a plan today to tackle popular bills that could tempt Republicans.\"We'll open the Congress with simple, impactful bills that can pass both chambers quickly and show Americans we can deliver and deliver ",
-          "link": "https://www.axios.com/2026/12/18/schumer-senate-republicans-trump",
-          "publishedAt": "2026-12-19 05:39",
-          "outlet": "Axios"
-        },
-        {
           "title": "Intel reportedly offers Korean chipmakers design services without a foundry switch - digitimes",
           "summary": "Intel reportedly offers Korean chipmakers design services without a foundry switch  digitimes",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYV81YmpiYy1BdTdUbXdIUFBhUllxbHdDWkNxbWZpQmlnU29EZFFwZnBQcjg2bGw2dnh3UW80RGVzM2ZKMXRoVHpPa2Fsb09jSmtRYV82YTdnLU1fbnlWdW5MSjF1c1B1ajU5SE82b3NoYmpIX3lNbkNBd3V5amV2d3RqdXBWT0N2eEtNUjJVdUlWY0NhZlI2MU5RY2M5czlBeDB2TA?oc=5",
           "publishedAt": "2026-12-18 16:50",
           "outlet": "DigiTimes"
-        }
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "name": "테슬라",
-      "items": [
-        {
-          "title": "Tesla’s Cybertruck Has a Powerful New Mode: Collectible - Bloomberg",
-          "summary": "Tesla’s Cybertruck Has a Powerful New Mode: Collectible  Bloomberg",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOTVJYjcyZU1NT0p0Sk1mb2tmd3E1TlZSeEFhUEd6X2VSZmlMcnlmakJSRS1VdzVFbTBlLW5aTFZrRHFVUmNtYno0QXIxMmJhRFFWQ01PRGVJVXEzQ2IzU2xsZGJsQ2lOOFlocEU2ZHdldTFJS05ldmppYlNhUlBQSGlaZUVTSi1IV2RKSmVSWThSc1pTSUlsSExaRXY2Tmt2WWRFbXJXUGpQdnVTQlhmM2hLeDk0RFdxMDFlYVNFSU4?oc=5",
-          "publishedAt": "2026-12-20 01:00",
-          "outlet": "Bloomberg (via Google News)"
         }
       ]
     }
