@@ -1,13 +1,33 @@
 {
-  "updatedAt": "2026-12-20 15:30",
+  "updatedAt": "2026-12-20 22:28",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
   "coverage": [
     {
+      "ticker": "AAPL",
+      "name": "애플",
+      "items": [
+        {
+          "title": "Apple iPhone 18 Release Date And Design Update: Report Reveals Slim Camera Panel - Forbes",
+          "summary": "Apple iPhone 18 Release Date And Design Update: Report Reveals Slim Camera Panel  Forbes",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQVplVFR1TXBMYW9UVjI4ZS00NFVYamxZMkQtRXdQUGZHREgzbVlXa3R3aFo2S3Z1ZDFYcUFwa3Zlc0o4MnJvd3BRczZMaGJuSHAtNGRWdjZ0b3FpS0Ztb1RIbHc0VzFJRUxVZVI1X0lhWU1tanExdHVTUV9nSU1IUVRyUUtqZDY1OVBGMEZ5UGw4MER2Q2RIbXN5Q3duUEg4c0NyZWwxbmJMdXR1WFdhN3MyN0MxeXZZTjkzUk9pQXg5Q1JHdHFCQzB4T3M?oc=5",
+          "publishedAt": "2026-12-20 05:00",
+          "outlet": "Forbes Markets"
+        }
+      ]
+    },
+    {
       "ticker": "GOOGL",
       "name": "알파벳 A",
       "items": [
+        {
+          "title": "Google Helium上線！Token用量減逾40％、AI程式設計速度翻倍- 國際 - 工商時報",
+          "summary": "Google Helium上線！Token用量減逾40％、AI程式設計速度翻倍- 國際  工商時報",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kLVphejRMMENpSktoNExUb2NTMHVWRUVtb213SXhfZ2k4MmF0MHNUZnZyQUVZQXRKU2hpN1kwdG9pdklWR3BkTjNoR3paT3otZTNnbHBfQW5zaGg5QXA4?oc=5",
+          "publishedAt": "2026-12-20 22:06",
+          "outlet": "Commercial Times 工商時報"
+        },
         {
           "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
           "summary": "About two dozen senior safety researchers, engineers and ethics leaders have left top U.S. AI companies since June, an exodus that grew Friday with the resignation of a top Google leader who warned of an \"AI Chernobyl.\"Why it matters: The departures from OpenAI, Anthropic and Google point to a troubling reality Axios has documented for months: frontier AI is racing far ahead of the industry's abil",
@@ -20,13 +40,6 @@
           "summary": "I spent years trying to ensure we would notice before AIs go rogue. I’m quitting to focus on buying the world timeLead Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdownI just resigned from Google, where I led the interpretability team. AI interpretability, a field I helped build, is the study of how to read the “minds” – understand the reasoning – of AIs. A central h",
           "link": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
           "publishedAt": "2026-12-19 04:38",
-          "outlet": "The Guardian Business"
-        },
-        {
-          "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-          "summary": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operateI’m resigning from Google DeepMind. We must slow AI development – nowA leading researcher in Google’s elite artificial intelligence division has resigned with a warning that the industry could trigger an “AI Chernobyl”.Neel Nanda said he believed the artificial intelligence indust",
-          "link": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-          "publishedAt": "2026-12-19 04:37",
           "outlet": "The Guardian Business"
         }
       ]
@@ -56,8 +69,8 @@
       "name": "테슬라",
       "items": [
         {
-          "title": "Tesla’s Cybertruck Has a Powerful New Mode: Collectible - Bloomberg.com",
-          "summary": "Tesla’s Cybertruck Has a Powerful New Mode: Collectible  Bloomberg.com",
+          "title": "Tesla’s Cybertruck Has a Powerful New Mode: Collectible - Bloomberg",
+          "summary": "Tesla’s Cybertruck Has a Powerful New Mode: Collectible  Bloomberg",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOTVJYjcyZU1NT0p0Sk1mb2tmd3E1TlZSeEFhUEd6X2VSZmlMcnlmakJSRS1VdzVFbTBlLW5aTFZrRHFVUmNtYno0QXIxMmJhRFFWQ01PRGVJVXEzQ2IzU2xsZGJsQ2lOOFlocEU2ZHdldTFJS05ldmppYlNhUlBQSGlaZUVTSi1IV2RKSmVSWThSc1pTSUlsSExaRXY2Tmt2WWRFbXJXUGpQdnVTQlhmM2hLeDk0RFdxMDFlYVNFSU4?oc=5",
           "publishedAt": "2026-12-20 01:00",
           "outlet": "Bloomberg (via Google News)"
