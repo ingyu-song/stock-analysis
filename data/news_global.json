@@ -1,29 +1,9 @@
 {
-  "updatedAt": "2026-12-20 07:15",
+  "updatedAt": "2026-12-20 10:08",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
   "coverage": [
-    {
-      "ticker": "AAPL",
-      "name": "애플",
-      "items": [
-        {
-          "title": "Apple Loop: iPhone 18 Release Date, MacBook Neo 2 Details, iPhone 20 Pro Leaks - Forbes",
-          "summary": "Apple Loop: iPhone 18 Release Date, MacBook Neo 2 Details, iPhone 20 Pro Leaks  Forbes",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZGxqV3ZEY3VLQXpTOThSYkFQSzdaeVZkLVhXYnRjSmxLTFpNZGsyTGtQVHBMQ3VZVDdtTnlVTjBLRlJSdXA5LXRQTld2R3RIOFhEX0h2WkcwaGdvMVkwY0RzQ0VBNDc2OU5sU3lZNFMtQlhZMDdzVVJZOHcxQ3BFc296SVF4d2Rpd3NxNHdVQ3BEZ0loN25tRVVtU0xQN2Y5TGQtYUw4bk1KNUd2OWNrMkpxZGtmc0ZTaFdyNGp1WmtONWV0M2xaeDkzZ1VZeVdM?oc=5",
-          "publishedAt": "2026-12-19 08:48",
-          "outlet": "Forbes Markets"
-        },
-        {
-          "title": "Apple, AMD, Broadcom and Qualcomm cheer TSMC's 2nm Texas fab. Nvidia is missing - digitimes",
-          "summary": "Apple, AMD, Broadcom and Qualcomm cheer TSMC's 2nm Texas fab. Nvidia is missing  digitimes",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRC1DSVJBX1ZYYkJnNkg1d2twN1RoYWdSMHZkbnk4VU4tSmpaX0x6dzQwaWczZG81UTlHbWpGekg4aENKNlBJWXY3a0VaZlc5eTZ0OGhWR21BUTJXR1RfWEFlQ3VFUkVhQi1ObXAydVg0REJjNHdwR29DOTA4RlJuZG5JWnEwcU9N?oc=5",
-          "publishedAt": "2026-12-17 08:04",
-          "outlet": "DigiTimes"
-        }
-      ]
-    },
     {
       "ticker": "GOOGL",
       "name": "알파벳 A",
@@ -61,6 +41,19 @@
           "link": "https://www.axios.com/2026/12/18/schumer-senate-republicans-trump",
           "publishedAt": "2026-12-19 05:39",
           "outlet": "Axios"
+        }
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "name": "테슬라",
+      "items": [
+        {
+          "title": "Tesla’s Cybertruck Has a Powerful New Mode: Collectible - Bloomberg",
+          "summary": "Tesla’s Cybertruck Has a Powerful New Mode: Collectible  Bloomberg",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOTVJYjcyZU1NT0p0Sk1mb2tmd3E1TlZSeEFhUEd6X2VSZmlMcnlmakJSRS1VdzVFbTBlLW5aTFZrRHFVUmNtYno0QXIxMmJhRFFWQ01PRGVJVXEzQ2IzU2xsZGJsQ2lOOFlocEU2ZHdldTFJS05ldmppYlNhUlBQSGlaZUVTSi1IV2RKSmVSWThSc1pTSUlsSExaRXY2Tmt2WWRFbXJXUGpQdnVTQlhmM2hLeDk0RFdxMDFlYVNFSU4?oc=5",
+          "publishedAt": "2026-12-20 01:00",
+          "outlet": "Bloomberg (via Google News)"
         }
       ]
     }
