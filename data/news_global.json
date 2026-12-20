@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20 10:08",
+  "updatedAt": "2026-12-20 15:30",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -41,6 +41,13 @@
           "link": "https://www.axios.com/2026/12/18/schumer-senate-republicans-trump",
           "publishedAt": "2026-12-19 05:39",
           "outlet": "Axios"
+        },
+        {
+          "title": "Intel reportedly offers Korean chipmakers design services without a foundry switch - digitimes",
+          "summary": "Intel reportedly offers Korean chipmakers design services without a foundry switch  digitimes",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYV81YmpiYy1BdTdUbXdIUFBhUllxbHdDWkNxbWZpQmlnU29EZFFwZnBQcjg2bGw2dnh3UW80RGVzM2ZKMXRoVHpPa2Fsb09jSmtRYV82YTdnLU1fbnlWdW5MSjF1c1B1ajU5SE82b3NoYmpIX3lNbkNBd3V5amV2d3RqdXBWT0N2eEtNUjJVdUlWY0NhZlI2MU5RY2M5czlBeDB2TA?oc=5",
+          "publishedAt": "2026-12-18 16:50",
+          "outlet": "DigiTimes"
         }
       ]
     },
@@ -49,8 +56,8 @@
       "name": "테슬라",
       "items": [
         {
-          "title": "Tesla’s Cybertruck Has a Powerful New Mode: Collectible - Bloomberg",
-          "summary": "Tesla’s Cybertruck Has a Powerful New Mode: Collectible  Bloomberg",
+          "title": "Tesla’s Cybertruck Has a Powerful New Mode: Collectible - Bloomberg.com",
+          "summary": "Tesla’s Cybertruck Has a Powerful New Mode: Collectible  Bloomberg.com",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOTVJYjcyZU1NT0p0Sk1mb2tmd3E1TlZSeEFhUEd6X2VSZmlMcnlmakJSRS1VdzVFbTBlLW5aTFZrRHFVUmNtYno0QXIxMmJhRFFWQ01PRGVJVXEzQ2IzU2xsZGJsQ2lOOFlocEU2ZHdldTFJS05ldmppYlNhUlBQSGlaZUVTSi1IV2RKSmVSWThSc1pTSUlsSExaRXY2Tmt2WWRFbXJXUGpQdnVTQlhmM2hLeDk0RFdxMDFlYVNFSU4?oc=5",
           "publishedAt": "2026-12-20 01:00",
           "outlet": "Bloomberg (via Google News)"
