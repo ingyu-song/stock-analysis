@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21 18:11",
+  "updatedAt": "2026-12-22 04:08",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -14,6 +14,13 @@
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPODBLS21XVm9PNUpjSjBsVGRwS2xjeVhieGpybU9ESVVnWDFsU3lMQUMxaXllOHI1c1RmWHJWNXI3RE5Tb2czVUtERndfVUkwNzh4QWdJTE5ia1NtMGNzaW8xUU9DaTV6bElYQTBoRlFWNnc5SjFSaWl1eTFWRkZpM01WUFBYOE5oY1dHek1QZ2RqMDJVY3c?oc=5",
           "publishedAt": "2026-12-20 01:10",
           "outlet": "DigiTimes"
+        },
+        {
+          "title": "Beyond billions in subsidies: Can Apple, Micron break America's dependence on Asian-made memory? - digitimes",
+          "summary": "Beyond billions in subsidies: Can Apple, Micron break America's dependence on Asian-made memory?  digitimes",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQUVMbktxSXE3MGQ2NjZpSk5rWmRocTlUNEVnc3kyVXZZeTB3dnJYVThjNUl4d2ZGU0x6a1Vub0dmWW5QeUhqRzVPUVVneHVFVXo4dHR4ckZTbE9sajFaU0h2M2p0UERfVnNxblkyY0xfclp1cXNhYnByU2NjRk9zLVhnM2pmaVZ2X3hibjNkMFFJaGR2ZlZVdnRzTmZNV2M?oc=5",
+          "publishedAt": "2026-12-19 09:22",
+          "outlet": "DigiTimes"
         }
       ]
     },
@@ -22,11 +29,11 @@
       "name": "알파벳 A",
       "items": [
         {
-          "title": "Alphabet pays $362 mln in EU tax outside Ireland despite $100 bln in European sales - Reuters",
-          "summary": "Alphabet pays $362 mln in EU tax outside Ireland despite $100 bln in European sales  Reuters",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTXFBNGJDZkRISTdwUURZRHFyTFAySHpXekU4eHlTcEs5SWQ0NGJzaElxc3FRZ0Q4Z3VER2Y3SEtuNHo5X2FiTXNQOWRwNlJ4Y2w5UnpzN2d0YjRkX3k2ZjdaNHFkSEJfVXlQRnc1eFczY0FpSjJ4SWVVdUVEcF9VdEU1b2NBajgzaE5XcHAtZ1VrVWY3eTdpMjlRakwtdElCR1ZGWU1DZ2lCX1V3UnI3cG1QRm5FREo3M3FubjVzN05zeVJlS1dRaVRtd0l1RktGVVE?oc=5",
-          "publishedAt": "2026-12-21 16:11",
-          "outlet": "Reuters Business (via Google News)"
+          "title": "The Guardian view on AI’s hidden thoughts: machines know more about us than we know about them | Editorial",
+          "summary": "The resignation of a leading Google safety researcher exposes a dangerous gulf between the capabilities of machine intelligence and human understandingIn Greek mythology, the priestess Cassandra was granted the gift of prophecy, but cursed never to be believed. In AI, safety researchers are increasingly being heard. But their warnings have yet to produce corporate restraint on the scale they want.",
+          "link": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-ais-hidden-thoughts-machines-know-more-about-us-than-we-know-about-them",
+          "publishedAt": "2026-12-22 03:25",
+          "outlet": "The Guardian Business"
         },
         {
           "title": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
@@ -34,26 +41,19 @@
           "link": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
           "publishedAt": "2026-12-21 11:49",
           "outlet": "Axios"
-        },
-        {
-          "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
-          "summary": "I spent years trying to ensure we would notice before AIs go rogue. I’m quitting to focus on buying the world timeLead Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdownI just resigned from Google, where I led the interpretability team. AI interpretability, a field I helped build, is the study of how to read the “minds” – understand the reasoning – of AIs. A central h",
-          "link": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
-          "publishedAt": "2026-12-19 04:38",
-          "outlet": "The Guardian Business"
         }
       ]
     },
     {
-      "ticker": "COIN",
-      "name": "코인베이스 글로벌",
+      "ticker": "TSLA",
+      "name": "테슬라",
       "items": [
         {
-          "title": "Kakao Pay and Coinbase to explore Korean won stablecoin",
-          "summary": "",
-          "link": "https://www.investing.com/news/stock-market-news/kakao-pay-and-coinbase-to-explore-korean-won-stablecoin-93CH-5097633",
-          "publishedAt": "2026-12-21 17:39",
-          "outlet": "Investing.com"
+          "title": "SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI",
+          "summary": "OpenAI and Anthropic have floated selling access to frontier, unreleased AI models with powerful new capabilities to potential partners, proposals that some businesses see as coercive, sources told Axios.Some potential partnerships involved discussions of nine-figure deals, though deal structures are bespoke and vary based on the partner and usage, the sources said.Driving the news: OpenAI is roll",
+          "link": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+          "publishedAt": "2026-12-21 22:45",
+          "outlet": "Axios"
         }
       ]
     }
