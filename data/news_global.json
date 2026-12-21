@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21 07:30",
+  "updatedAt": "2026-12-21 11:16",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -9,25 +9,11 @@
       "name": "알파벳 A",
       "items": [
         {
-          "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
-          "summary": "",
-          "link": "https://www.investing.com/news/stock-market-news/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-5097104",
-          "publishedAt": "2026-12-21 04:06",
-          "outlet": "Investing.com"
-        },
-        {
           "title": "Alphabet pays $362 mln in EU tax outside Ireland despite $100 bln in European sales - Reuters",
           "summary": "Alphabet pays $362 mln in EU tax outside Ireland despite $100 bln in European sales  Reuters",
           "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTXFBNGJDZkRISTdwUURZRHFyTFAySHpXekU4eHlTcEs5SWQ0NGJzaElxc3FRZ0Q4Z3VER2Y3SEtuNHo5X2FiTXNQOWRwNlJ4Y2w5UnpzN2d0YjRkX3k2ZjdaNHFkSEJfVXlQRnc1eFczY0FpSjJ4SWVVdUVEcF9VdEU1b2NBajgzaE5XcHAtZ1VrVWY3eTdpMjlRakwtdElCR1ZGWU1DZ2lCX1V3UnI3cG1QRm5FREo3M3FubjVzN05zeVJlS1dRaVRtd0l1RktGVVE?oc=5",
           "publishedAt": "2026-12-21 04:05",
           "outlet": "Reuters Business (via Google News)"
-        },
-        {
-          "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
-          "summary": "About two dozen senior safety researchers, engineers and ethics leaders have left top U.S. AI companies since June, an exodus that grew Friday with the resignation of a top Google leader who warned of an \"AI Chernobyl.\"Why it matters: The departures from OpenAI, Anthropic and Google point to a troubling reality Axios has documented for months: frontier AI is racing far ahead of the industry's abil",
-          "link": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
-          "publishedAt": "2026-12-20 00:05",
-          "outlet": "Axios"
         },
         {
           "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
