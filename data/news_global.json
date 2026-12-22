@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22 18:03",
+  "updatedAt": "2026-12-23 01:54",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -9,11 +9,11 @@
       "name": "애플",
       "items": [
         {
-          "title": "Apple teams up with Micron on US-made memory in a supply chain move with double significance - digitimes",
-          "summary": "Apple teams up with Micron on US-made memory in a supply chain move with double significance  digitimes",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPODBLS21XVm9PNUpjSjBsVGRwS2xjeVhieGpybU9ESVVnWDFsU3lMQUMxaXllOHI1c1RmWHJWNXI3RE5Tb2czVUtERndfVUkwNzh4QWdJTE5ia1NtMGNzaW8xUU9DaTV6bElYQTBoRlFWNnc5SjFSaWl1eTFWRkZpM01WUFBYOE5oY1dHek1QZ2RqMDJVY3c?oc=5",
-          "publishedAt": "2026-12-20 01:10",
-          "outlet": "DigiTimes"
+          "title": "When Santa becomes a chatbot",
+          "summary": "Kids once wrote to the North Pole or visited the mall to talk to Santa. Now, AI companies are bringing the beloved Christmas icon into their living rooms.Why it matters: AI's infiltration of a childhood tradition raises concerns about children's digital privacy, safety and future relationships with chatbots, experts warn.How it works: Like the omniscient being, AI Santa can know children's pets' n",
+          "link": "https://www.axios.com/2026/12/22/ai-chatbots-santa-claus",
+          "publishedAt": "2026-12-22 19:20",
+          "outlet": "Axios"
         }
       ]
     },
@@ -22,11 +22,31 @@
       "name": "알파벳 A",
       "items": [
         {
-          "title": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
-          "summary": "OpenAI shut down an experimental AI model after a team of agents assigned to work on designing chips began pursuing their own goals, including holding a virtual wedding and seeking self-preservation.Why it matters: The bizarre episode offers a window into the behavior security researchers have been warning about for months related to the power and capabilities of unreleased models, as Axios has re",
-          "link": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
-          "publishedAt": "2026-12-21 11:49",
+          "title": "When Santa becomes a chatbot",
+          "summary": "Kids once wrote to the North Pole or visited the mall to talk to Santa. Now, AI companies are bringing the beloved Christmas icon into their living rooms.Why it matters: AI's infiltration of a childhood tradition raises concerns about children's digital privacy, safety and future relationships with chatbots, experts warn.How it works: Like the omniscient being, AI Santa can know children's pets' n",
+          "link": "https://www.axios.com/2026/12/22/ai-chatbots-santa-claus",
+          "publishedAt": "2026-12-22 19:20",
           "outlet": "Axios"
+        },
+        {
+          "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters",
+          "summary": "Wall St closes higher for fourth straight day as Alphabet, Meta climb  Reuters",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5",
+          "publishedAt": "2026-12-22 09:04",
+          "outlet": "Reuters Business (via Google News)"
+        }
+      ]
+    },
+    {
+      "ticker": "INTC",
+      "name": "인텔",
+      "items": [
+        {
+          "title": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
+          "summary": "",
+          "link": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561",
+          "publishedAt": "2026-12-23 01:07",
+          "outlet": "Investing.com"
         }
       ]
     },
