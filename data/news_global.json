@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23 01:54",
+  "updatedAt": "2026-12-23 07:05",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -22,43 +22,17 @@
       "name": "알파벳 A",
       "items": [
         {
+          "title": "Trump bets old laws can contain new AI threats",
+          "summary": "President Trump's AI task force called on federal agencies to use laws already on the books to address the dangers of artificial intelligence, even as pressure mounts on Washington to pass new laws.Why it matters: AI has made it easier to steal Americans' money, exploit their children and attack critical infrastructure. It also raises a harder legal question: How do you hold people and corporation",
+          "link": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws",
+          "publishedAt": "2026-12-23 02:12",
+          "outlet": "Axios"
+        },
+        {
           "title": "When Santa becomes a chatbot",
           "summary": "Kids once wrote to the North Pole or visited the mall to talk to Santa. Now, AI companies are bringing the beloved Christmas icon into their living rooms.Why it matters: AI's infiltration of a childhood tradition raises concerns about children's digital privacy, safety and future relationships with chatbots, experts warn.How it works: Like the omniscient being, AI Santa can know children's pets' n",
           "link": "https://www.axios.com/2026/12/22/ai-chatbots-santa-claus",
           "publishedAt": "2026-12-22 19:20",
-          "outlet": "Axios"
-        },
-        {
-          "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters",
-          "summary": "Wall St closes higher for fourth straight day as Alphabet, Meta climb  Reuters",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5",
-          "publishedAt": "2026-12-22 09:04",
-          "outlet": "Reuters Business (via Google News)"
-        }
-      ]
-    },
-    {
-      "ticker": "INTC",
-      "name": "인텔",
-      "items": [
-        {
-          "title": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
-          "summary": "",
-          "link": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561",
-          "publishedAt": "2026-12-23 01:07",
-          "outlet": "Investing.com"
-        }
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "name": "테슬라",
-      "items": [
-        {
-          "title": "SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI",
-          "summary": "OpenAI and Anthropic have floated selling access to frontier, unreleased AI models with powerful new capabilities to potential partners, proposals that some businesses see as coercive, sources told Axios.Some potential partnerships involved discussions of nine-figure deals, though deal structures are bespoke and vary based on the partner and usage, the sources said.Driving the news: OpenAI is roll",
-          "link": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
-          "publishedAt": "2026-12-21 22:45",
           "outlet": "Axios"
         }
       ]
