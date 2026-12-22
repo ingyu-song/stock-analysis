@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22 10:33",
+  "updatedAt": "2026-12-22 18:03",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -22,38 +22,11 @@
       "name": "알파벳 A",
       "items": [
         {
-          "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb",
-          "summary": "",
-          "link": "https://www.investing.com/news/stock-market-news/wall-st-futures-edge-up-as-chips-megacaps-fuel-yearend-rally-hopes-5097760",
-          "publishedAt": "2026-12-22 09:06",
-          "outlet": "Investing.com"
-        },
-        {
-          "title": "The Guardian view on AI’s hidden thoughts: machines know more about us than we know about them | Editorial",
-          "summary": "The resignation of a leading Google safety researcher exposes a dangerous gulf between the capabilities of machine intelligence and human understandingIn Greek mythology, the priestess Cassandra was granted the gift of prophecy, but cursed never to be believed. In AI, safety researchers are increasingly being heard. But their warnings have yet to produce corporate restraint on the scale they want.",
-          "link": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-ais-hidden-thoughts-machines-know-more-about-us-than-we-know-about-them",
-          "publishedAt": "2026-12-22 03:25",
-          "outlet": "The Guardian Business"
-        },
-        {
           "title": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
           "summary": "OpenAI shut down an experimental AI model after a team of agents assigned to work on designing chips began pursuing their own goals, including holding a virtual wedding and seeking self-preservation.Why it matters: The bizarre episode offers a window into the behavior security researchers have been warning about for months related to the power and capabilities of unreleased models, as Axios has re",
           "link": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
           "publishedAt": "2026-12-21 11:49",
           "outlet": "Axios"
-        }
-      ]
-    },
-    {
-      "ticker": "SONY",
-      "name": "소니",
-      "items": [
-        {
-          "title": "Sony pulls bid for Japanese lens maker Tamron",
-          "summary": "",
-          "link": "https://www.investing.com/news/stock-market-news/sony-pulls-bid-for-japanese-lens-maker-tamron-5099270",
-          "publishedAt": "2026-12-22 10:12",
-          "outlet": "Investing.com"
         }
       ]
     },
