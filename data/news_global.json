@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23 07:05",
+  "updatedAt": "2026-12-23 11:31",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -34,6 +34,19 @@
           "link": "https://www.axios.com/2026/12/22/ai-chatbots-santa-claus",
           "publishedAt": "2026-12-22 19:20",
           "outlet": "Axios"
+        }
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "name": "테슬라",
+      "items": [
+        {
+          "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+          "summary": "",
+          "link": "https://www.investing.com/news/stock-market-news/tesla-sued-over-fatal-2025-crash-tied-to-driverassistance-technology-5101904",
+          "publishedAt": "2026-12-23 11:24",
+          "outlet": "Investing.com"
         }
       ]
     }
