@@ -1,21 +1,7 @@
 {
-  "updatedAt": "2026-12-23 19:18",
+  "updatedAt": "2026-12-24 02:55",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
-  "coverage": [
-    {
-      "ticker": "GOOGL",
-      "name": "알파벳 A",
-      "items": [
-        {
-          "title": "Trump bets old laws can contain new AI threats",
-          "summary": "President Trump's AI task force called on federal agencies to use laws already on the books to address the dangers of artificial intelligence, even as pressure mounts on Washington to pass new laws.Why it matters: AI has made it easier to steal Americans' money, exploit their children and attack critical infrastructure. It also raises a harder legal question: How do you hold people and corporation",
-          "link": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws",
-          "publishedAt": "2026-12-23 02:12",
-          "outlet": "Axios"
-        }
-      ]
-    }
-  ]
+  "coverage": []
 }
