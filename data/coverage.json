@@ -340,6 +340,24 @@
         "VIXY",
         "VIX"
       ]
+    },
+    {
+      "ticker": "411060.KS",
+      "name": "ACE KRX금현물",
+      "currency": "KRW",
+      "price": 21615,
+      "prevClose": 21795,
+      "newsQuery": "금값 금 현물",
+      "newsMatch": [
+        "금값",
+        "금 현물",
+        "금시세",
+        "KRX금"
+      ],
+      "newsAliases": [
+        "gold price",
+        "KRX금현물"
+      ]
     }
   ]
 }
