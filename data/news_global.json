@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2026-12-24 08:08",
+  "updatedAt": "2026-12-24 12:23",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
-  "coverage": []
+  "coverage": [
+    {
+      "ticker": "GOOGL",
+      "name": "알파벳 A",
+      "items": [
+        {
+          "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation - Reuters",
+          "summary": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation  Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVJaWkQ4Njh4ZUpDMWc2dk02XzJpbjRqVFhPQkpIeGJXc0JCcldfWm5XRzQ5WXpiaGIxUTJfNklZMHhaakFkYXJsQW9nZ1IwemktTG9xWFhxS2E2eW5OUzRKNmtZZHpPUU9NNW5GYzVmbEt5R3owUkdmZTgweGxZOS1mQmc0ekYxVzl3MngzcGhYRExjQ3pwa21FaUVCS1hwQ1JSZTVPTHpIWldfVFhXM3ZUS1ZnM2ZiWUVlUDRyb2lFT01UYWRoSA?oc=5",
+          "publishedAt": "2026-12-24 03:02",
+          "outlet": "Reuters Business (via Google News)"
+        }
+      ]
+    },
+    {
+      "ticker": "INTC",
+      "name": "인텔",
+      "items": [
+        {
+          "title": "Intel reportedly taps TSMC for more Nova Lake chips - digitimes",
+          "summary": "Intel reportedly taps TSMC for more Nova Lake chips  digitimes",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNek9IRWZJYVl4RFhXQ3pZNDZxNFZDVVczdWI3MHFwUVNDSFAxVUM3SmROMy1CVmh0MkxmbWRTMV82NUo3MldKMHA1OEhOUmdlRjRUUVAzSk8zal9tLVRrc1NJTlp0SnVHM2Q1Ti1mQ3E0dUxOdy1waGsxSW1Ga1RPblp2NTQ2a1dKUVJSd1FadUEtck0?oc=5",
+          "publishedAt": "2026-12-23 09:20",
+          "outlet": "DigiTimes"
+        }
+      ]
+    }
+  ]
 }
