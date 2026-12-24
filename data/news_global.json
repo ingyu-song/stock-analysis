@@ -1,19 +1,32 @@
 {
-  "updatedAt": "2026-12-24 12:23",
+  "updatedAt": "2026-12-24 20:38",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
   "coverage": [
     {
+      "ticker": "AAPL",
+      "name": "애플",
+      "items": [
+        {
+          "title": "Have You Found These Features in Your Phone’s Web Browser?",
+          "summary": "Google Chrome and Apple’s Safari have gained new skills in recent updates, but you need to know where to look for them.",
+          "link": "https://www.nytimes.com/2026/12/24/technology/personaltech/chrome-safari-browser-new-features.html",
+          "publishedAt": "2026-12-24 19:02",
+          "outlet": "NYT Business"
+        }
+      ]
+    },
+    {
       "ticker": "GOOGL",
       "name": "알파벳 A",
       "items": [
         {
-          "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation - Reuters",
-          "summary": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation  Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVJaWkQ4Njh4ZUpDMWc2dk02XzJpbjRqVFhPQkpIeGJXc0JCcldfWm5XRzQ5WXpiaGIxUTJfNklZMHhaakFkYXJsQW9nZ1IwemktTG9xWFhxS2E2eW5OUzRKNmtZZHpPUU9NNW5GYzVmbEt5R3owUkdmZTgweGxZOS1mQmc0ekYxVzl3MngzcGhYRExjQ3pwa21FaUVCS1hwQ1JSZTVPTHpIWldfVFhXM3ZUS1ZnM2ZiWUVlUDRyb2lFT01UYWRoSA?oc=5",
-          "publishedAt": "2026-12-24 03:02",
-          "outlet": "Reuters Business (via Google News)"
+          "title": "Have You Found These Features in Your Phone’s Web Browser?",
+          "summary": "Google Chrome and Apple’s Safari have gained new skills in recent updates, but you need to know where to look for them.",
+          "link": "https://www.nytimes.com/2026/12/24/technology/personaltech/chrome-safari-browser-new-features.html",
+          "publishedAt": "2026-12-24 19:02",
+          "outlet": "NYT Business"
         }
       ]
     },
@@ -21,6 +34,13 @@
       "ticker": "INTC",
       "name": "인텔",
       "items": [
+        {
+          "title": "Intel reportedly lines up China AI chip commitments as Nvidia's shipments stall - digitimes",
+          "summary": "Intel reportedly lines up China AI chip commitments as Nvidia's shipments stall  digitimes",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTXhPREN5S1Z2ZFpZVmFqcHR3SFU1ZkY1VW85ZVlMWV8xazJlLTVxUFA1WUNoNnpIeTN3ZGtFUGhPNHdiaGp3b1RPTkZxYlZva3hDMDkyWWxrbHowMGtwdWhHWUozMnNxQXJRRzVqVUtpWENBZFNfNGxVRERHQWdyNnc2c3RGelp1U2xPa1pqRQ?oc=5",
+          "publishedAt": "2026-12-23 09:32",
+          "outlet": "DigiTimes"
+        },
         {
           "title": "Intel reportedly taps TSMC for more Nova Lake chips - digitimes",
           "summary": "Intel reportedly taps TSMC for more Nova Lake chips  digitimes",
