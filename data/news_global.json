@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2026-12-26 16:23",
+  "updatedAt": "2026-12-26 23:56",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
-  "coverage": []
+  "coverage": [
+    {
+      "ticker": "AAPL",
+      "name": "애플",
+      "items": [
+        {
+          "title": "BOE reportedly wins Apple's approval to supply iPad Air OLED panels - digitimes",
+          "summary": "BOE reportedly wins Apple's approval to supply iPad Air OLED panels  digitimes",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUWpDVF9MMzZRU1FYVDRVekFQZ2RFVDBGNUp1RmQ1MEJud3dLOXBNdFo2VE1mNEVzSWdqV3VpRjdoN255M2FiLXpmSG1BbDUzWFNldE82aGVHb1BrS0p3SlBlenEzbDNrUFBQTFBHZTFwcmNhazZlMHE2YlV2YzMxX1puZ2g0V29qQzZHY0RTVk0tUjg?oc=5",
+          "publishedAt": "2026-12-24 13:27",
+          "outlet": "DigiTimes"
+        }
+      ]
+    },
+    {
+      "ticker": "COIN",
+      "name": "코인베이스 글로벌",
+      "items": [
+        {
+          "title": "Coinbase Confirms Hack of Corporate Funds - The Information",
+          "summary": "Coinbase Confirms Hack of Corporate Funds  The Information",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUUVkbmo0aDVYeUhBRFRFbVVaMmhmdWJQa0xYQlVQQnNxR3VIN0pRSXF3czFyWVpkSlkxR2E1T1RKNXRvY2x0ZHBxd3ZUekFkWmN4cnAwN0xZT0lmV2E4NzF1T2VacGlpUW44Q3NMNGRRWFo1cVlVM1B3TUtmYkY4VEEwN296Zw?oc=5",
+          "publishedAt": "2026-12-26 04:31",
+          "outlet": "The Information"
+        }
+      ]
+    }
+  ]
 }
