@@ -12,8 +12,8 @@
       "avgCost": 503.80999755859375,
       "firstBought": "2026-08-12",
       "lastPrice": 466.6300048828125,
-      "lastPriceDate": "2026-12-25",
-      "marketValueKRW": 11196488.323959962
+      "lastPriceDate": "2026-12-26",
+      "marketValueKRW": 11194472.482338866
     },
     {
       "ticker": "005930.KS",
@@ -23,7 +23,7 @@
       "avgCost": 255500.0,
       "firstBought": "2026-08-12",
       "lastPrice": 183700.0,
-      "lastPriceDate": "2026-12-25",
+      "lastPriceDate": "2026-12-26",
       "marketValueKRW": 5878400.0
     },
     {
@@ -34,8 +34,8 @@
       "avgCost": 77.82937431335449,
       "firstBought": "2026-08-12",
       "lastPrice": 61.130001068115234,
-      "lastPriceDate": "2026-12-25",
-      "marketValueKRW": 2006237.7310546874
+      "lastPriceDate": "2026-12-26",
+      "marketValueKRW": 2007196.2494714353
     },
     {
       "ticker": "NFLX",
@@ -45,8 +45,8 @@
       "avgCost": 57.97999954223633,
       "firstBought": "2026-12-07",
       "lastPrice": 65.58999633789062,
-      "lastPriceDate": "2026-12-25",
-      "marketValueKRW": 4196773.292080078
+      "lastPriceDate": "2026-12-26",
+      "marketValueKRW": 4196017.695322266
     },
     {
       "ticker": "GOOGL",
@@ -56,8 +56,8 @@
       "avgCost": 285.3900146484375,
       "firstBought": "2026-12-07",
       "lastPrice": 292.9100036621094,
-      "lastPriceDate": "2026-12-25",
-      "marketValueKRW": 3904548.9308166504
+      "lastPriceDate": "2026-12-26",
+      "marketValueKRW": 3903845.9468078613
     },
     {
       "ticker": "JPM",
@@ -67,8 +67,8 @@
       "avgCost": 317.8500061035156,
       "firstBought": "2026-12-07",
       "lastPrice": 311.5,
-      "lastPriceDate": "2026-12-25",
-      "marketValueKRW": 2491414.38
+      "lastPriceDate": "2026-12-26",
+      "marketValueKRW": 2490965.82
     },
     {
       "ticker": "105560.KS",
@@ -78,7 +78,7 @@
       "avgCost": 149300.0,
       "firstBought": "2026-12-07",
       "lastPrice": 143500.0,
-      "lastPriceDate": "2026-12-25",
+      "lastPriceDate": "2026-12-26",
       "marketValueKRW": 2726500.0
     }
   ],
@@ -889,9 +889,15 @@
       "totalValue": 37668110.44748168,
       "cash": 5267747.789570294,
       "equityValue": 32400362.65791138
+    },
+    {
+      "date": "2026-12-26",
+      "totalValue": 37665145.98351072,
+      "cash": 5267747.789570294,
+      "equityValue": 32397398.193940427
     }
   ],
-  "lastUpdated": "2026-12-25T11:41:21.763108+09:00",
+  "lastUpdated": "2026-12-26T11:29:03.199828+09:00",
   "cashFlows": [
     {
       "date": "2026-09-28",
