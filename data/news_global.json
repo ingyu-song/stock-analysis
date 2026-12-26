@@ -1,41 +1,7 @@
 {
-  "updatedAt": "2026-12-26 10:16",
+  "updatedAt": "2026-12-26 16:23",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
-  "coverage": [
-    {
-      "ticker": "AAPL",
-      "name": "애플",
-      "items": [
-        {
-          "title": "How Apple Beat Its Rivals During a Turbulent Year in Tech - WSJ",
-          "summary": "How Apple Beat Its Rivals During a Turbulent Year in Tech  WSJ",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQmN2TWl1NU9IVElVS2xKMGJMMFg4R0ZRUnl3SjZBNGpFRFh0MHFsNHg4X1NxM1hsWTFrQjNiR182cmc2TFdQQTBkR0pzdXBMYUs0WDEwdzU0aWxqTVU0NXVsU25jRFBGR1RyMldBcU9lSEVPT0pSZ0tsMlpDUUxEWTVqN0NVNkxmN3UxeVB2c3dPTGw0YkE?oc=5",
-          "publishedAt": "2026-12-25 11:00",
-          "outlet": "WSJ Markets"
-        },
-        {
-          "title": "Have You Found These Features in Your Phone’s Web Browser?",
-          "summary": "Google Chrome and Apple’s Safari have gained new skills in recent updates, but you need to know where to look for them.",
-          "link": "https://www.nytimes.com/2026/12/24/technology/personaltech/chrome-safari-browser-new-features.html",
-          "publishedAt": "2026-12-24 19:02",
-          "outlet": "NYT Business"
-        }
-      ]
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "알파벳 A",
-      "items": [
-        {
-          "title": "Have You Found These Features in Your Phone’s Web Browser?",
-          "summary": "Google Chrome and Apple’s Safari have gained new skills in recent updates, but you need to know where to look for them.",
-          "link": "https://www.nytimes.com/2026/12/24/technology/personaltech/chrome-safari-browser-new-features.html",
-          "publishedAt": "2026-12-24 19:02",
-          "outlet": "NYT Business"
-        }
-      ]
-    }
-  ]
+  "coverage": []
 }
