@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 05:36",
+  "updatedAt": "2026-12-26 10:16",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -8,6 +8,13 @@
       "ticker": "AAPL",
       "name": "애플",
       "items": [
+        {
+          "title": "How Apple Beat Its Rivals During a Turbulent Year in Tech - WSJ",
+          "summary": "How Apple Beat Its Rivals During a Turbulent Year in Tech  WSJ",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQmN2TWl1NU9IVElVS2xKMGJMMFg4R0ZRUnl3SjZBNGpFRFh0MHFsNHg4X1NxM1hsWTFrQjNiR182cmc2TFdQQTBkR0pzdXBMYUs0WDEwdzU0aWxqTVU0NXVsU25jRFBGR1RyMldBcU9lSEVPT0pSZ0tsMlpDUUxEWTVqN0NVNkxmN3UxeVB2c3dPTGw0YkE?oc=5",
+          "publishedAt": "2026-12-25 11:00",
+          "outlet": "WSJ Markets"
+        },
         {
           "title": "Have You Found These Features in Your Phone’s Web Browser?",
           "summary": "Google Chrome and Apple’s Safari have gained new skills in recent updates, but you need to know where to look for them.",
@@ -27,26 +34,6 @@
           "link": "https://www.nytimes.com/2026/12/24/technology/personaltech/chrome-safari-browser-new-features.html",
           "publishedAt": "2026-12-24 19:02",
           "outlet": "NYT Business"
-        }
-      ]
-    },
-    {
-      "ticker": "INTC",
-      "name": "인텔",
-      "items": [
-        {
-          "title": "Intel reportedly lines up China AI chip commitments as Nvidia's shipments stall - digitimes",
-          "summary": "Intel reportedly lines up China AI chip commitments as Nvidia's shipments stall  digitimes",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTXhPREN5S1Z2ZFpZVmFqcHR3SFU1ZkY1VW85ZVlMWV8xazJlLTVxUFA1WUNoNnpIeTN3ZGtFUGhPNHdiaGp3b1RPTkZxYlZva3hDMDkyWWxrbHowMGtwdWhHWUozMnNxQXJRRzVqVUtpWENBZFNfNGxVRERHQWdyNnc2c3RGelp1U2xPa1pqRQ?oc=5",
-          "publishedAt": "2026-12-23 09:32",
-          "outlet": "DigiTimes"
-        },
-        {
-          "title": "Intel reportedly taps TSMC for more Nova Lake chips - digitimes",
-          "summary": "Intel reportedly taps TSMC for more Nova Lake chips  digitimes",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNek9IRWZJYVl4RFhXQ3pZNDZxNFZDVVczdWI3MHFwUVNDSFAxVUM3SmROMy1CVmh0MkxmbWRTMV82NUo3MldKMHA1OEhOUmdlRjRUUVAzSk8zal9tLVRrc1NJTlp0SnVHM2Q1Ti1mQ3E0dUxOdy1waGsxSW1Ga1RPblp2NTQ2a1dKUVJSd1FadUEtck0?oc=5",
-          "publishedAt": "2026-12-23 09:20",
-          "outlet": "DigiTimes"
         }
       ]
     }
