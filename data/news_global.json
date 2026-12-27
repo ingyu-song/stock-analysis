@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-27 22:30",
+  "updatedAt": "2026-12-28 03:55",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
   "coverage": [
     {
-      "ticker": "AAPL",
-      "name": "애플",
+      "ticker": "GOOGL",
+      "name": "알파벳 A",
       "items": [
         {
-          "title": "Apple iPhone 18 Release Date: New Design Report Sheds Light On March 2027 Launch - Forbes",
-          "summary": "Apple iPhone 18 Release Date: New Design Report Sheds Light On March 2027 Launch  Forbes",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNVBRYmdhSi12NXRJdDZid3o1NWJTd0ozNW41dWw4UHlsdUVPYVZ6YnZwTTFrTDFzOUQwdzlrM20zOGhEcmQ1WEFQR0d2Sl85SEhBYlVPd2JGWU5uR09lR1gxVnhXRGphLUVKLW43WmJ5R2VoUEMxaEF5SGc4dUxibVg5Rm54S2VpSmQ5UmRDNFkxeEVQeGpsdmZNNFkzYjJkYmNLU0cyNG53NFJLRjlrV25Jc2tvT2dxa2J1LXlPcmFSLW5wMDY2NHNScC0?oc=5",
-          "publishedAt": "2026-12-27 05:00",
-          "outlet": "Forbes Markets"
+          "title": "AI is done waiting for your prompts, heralding a new era",
+          "summary": "For the first several years of the generative AI boom, humans have largely been responsible for initiating every interaction. Increasingly, though, AI will be the one starting the conversation.Why it matters: AI is getting smart enough — and knows enough about us — to anticipate what we might want or need. That could make it considerably more useful, but also potentially more intrusive.I'm already",
+          "link": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
+          "publishedAt": "2026-12-27 22:55",
+          "outlet": "Axios"
         }
       ]
     },
@@ -22,25 +22,24 @@
       "name": "코인베이스 글로벌",
       "items": [
         {
-          "title": "Coinbase says hackers exploited bug to steal corporate cash",
-          "summary": "",
-          "link": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169",
-          "publishedAt": "2026-12-27 08:30",
-          "outlet": "Investing.com"
-        },
-        {
-          "title": "Coinbase says hackers exploited bug to steal corporate cash - Reuters",
-          "summary": "Coinbase says hackers exploited bug to steal corporate cash  Reuters",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5RcHp2MGN4WWRwUFVHenktWHhSUndiNVlOX3ptZzBHSnhsRENqcEJ3czY5Y0V6MnhrX0dFdEd0dldna0JneDNMdkZLb0JXM08xaWpYZVdBaEpiS1dmSWk1dnctVU5tcU9iRS1WNlB6czV5ZThSLWpPNmVHeldNS1JRVnB5WG9YbGw4Z2djeWhYQjEycUlXdUtHZDl2cHpXUE9CbkxyUUpKdVo2Q2c?oc=5",
-          "publishedAt": "2026-12-27 08:24",
-          "outlet": "Reuters Business (via Google News)"
-        },
-        {
           "title": "Coinbase Confirms Hack of Corporate Funds - The Information",
           "summary": "Coinbase Confirms Hack of Corporate Funds  The Information",
           "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUUVkbmo0aDVYeUhBRFRFbVVaMmhmdWJQa0xYQlVQQnNxR3VIN0pRSXF3czFyWVpkSlkxR2E1T1RKNXRvY2x0ZHBxd3ZUekFkWmN4cnAwN0xZT0lmV2E4NzF1T2VacGlpUW44Q3NMNGRRWFo1cVlVM1B3TUtmYkY4VEEwN296Zw?oc=5",
           "publishedAt": "2026-12-26 04:31",
           "outlet": "The Information"
+        }
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "name": "테슬라",
+      "items": [
+        {
+          "title": "Tesla renames FSD as TAD in Taiwan, road tests to begin December 28 - digitimes",
+          "summary": "Tesla renames FSD as TAD in Taiwan, road tests to begin December 28  digitimes",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV005ZC1jNHN6ZEU0VW9iSU03RWI1eW1veHFweFptcGFOV0QzdHkycTlFTXdFWlhtSFVEZkluSE9hRl90bTJMOE5YZHFmTi1vd0NrQ05DcGZkYXlMU2tYSHpKbm5obmoxUVFsZVlScmk3ZVlXRS1mWEVLWWp2dEJkcDBYN1lHMU4tbE5B?oc=5",
+          "publishedAt": "2026-12-27 12:12",
+          "outlet": "DigiTimes"
         }
       ]
     }
