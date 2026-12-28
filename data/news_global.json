@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 11:53",
+  "updatedAt": "2026-12-28 20:44",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -9,11 +9,11 @@
       "name": "알파벳 A",
       "items": [
         {
-          "title": "Google Bars Gemini From Helping Break Encryption - The Information",
-          "summary": "Google Bars Gemini From Helping Break Encryption  The Information",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOUpXU0E5NmhoOUpBVzFCdWhBM1hsbHQ5Y0ppMGxibE5aQ1hkV1VWdno4WGdRVDRkRkNYQW55WlZmWkl5b05UVWx1bkJLc3VYYmZkT1BDT3pYNV85NGtmT0FxTk12MmFlWnRrOFlwNGdaQktoemFyMkNhYlNMeGgyN2ZXRFFVcFozeUV4bA?oc=5",
-          "publishedAt": "2026-12-28 05:40",
-          "outlet": "The Information"
+          "title": "How to master AI's five parallel universes",
+          "summary": "The future of AI, our businesses and maybe America comes down to our capacity to quickly understand the ever-expanding capabilities of this technology — and then, by choice or force, ensure it only does what we humans want it to do.This will be determined by mid-2027. To me, this is the only topic that matters in the months ahead. Everything else seems trivial.Why it matters: A big reason so many ",
+          "link": "https://www.axios.com/2026/12/28/ai-labs-politics-public-china",
+          "publishedAt": "2026-12-28 19:30",
+          "outlet": "Axios"
         },
         {
           "title": "Google Is Offering A Free 5-Day AI Course In January 2027—How To Join - Forbes",
@@ -35,13 +35,6 @@
       "ticker": "COIN",
       "name": "코인베이스 글로벌",
       "items": [
-        {
-          "title": "Coinbase says hackers exploited bug to steal corporate cash",
-          "summary": "",
-          "link": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104224",
-          "publishedAt": "2026-12-28 09:37",
-          "outlet": "Investing.com"
-        },
         {
           "title": "Coinbase Confirms Hack of Corporate Funds - The Information",
           "summary": "Coinbase Confirms Hack of Corporate Funds  The Information",
