@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 20:44",
+  "updatedAt": "2026-12-29 07:36",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -16,44 +16,18 @@
           "outlet": "Axios"
         },
         {
-          "title": "Google Is Offering A Free 5-Day AI Course In January 2027—How To Join - Forbes",
-          "summary": "Google Is Offering A Free 5-Day AI Course In January 2027—How To Join  Forbes",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQkxVNlZHNEdOOXpnSXY3TjRmdnIzMkRUQ0lycWhXb0J2Wmx6UUVwQ1dMa1BnRG8xUG5MSGNxZHZtQmVJbmtyTFpLdDRsM3Z2YWhwREVnd1hRdERhOUtJSXc3MmtKVDdhZ2Z5MVlkZUFQZzFOUjZWVFJCd09PTFk2c2stUW84bHR2bVM4MzViZlZ0ZVVOaHRMMnExRjhFNW5qVHF5cHROSTJNcUJEYWF2UjdxTlpNSnN4Z3hQUEZNTQ?oc=5",
-          "publishedAt": "2026-12-28 04:16",
-          "outlet": "Forbes Markets"
+          "title": "Google, Amazon put AI ASICs on course to outship GPUs in 2027 - digitimes",
+          "summary": "Google, Amazon put AI ASICs on course to outship GPUs in 2027  digitimes",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUVJiME5LUE1zaXJ6Z3EtNFpseHM0NkN3a2M3aEcxcGNVSkVKbmI1dldiQnhraDlTV1JjSHNyQVdEbzI0ejBxOEZzdkdXdkJWVVdqdUJRRFdLODBsaUN2SEJvRUY0UDB1SUlSX2JxTWdXSzdqWDM1TjRYS3hpN1N0RHVQam1CUQ?oc=5",
+          "publishedAt": "2026-12-28 10:35",
+          "outlet": "DigiTimes"
         },
         {
-          "title": "AI is done waiting for your prompts, heralding a new era",
-          "summary": "For the first several years of the generative AI boom, humans have largely been responsible for initiating every interaction. Increasingly, though, AI will be the one starting the conversation.Why it matters: AI is getting smart enough — and knows enough about us — to anticipate what we might want or need. That could make it considerably more useful, but also potentially more intrusive.I'm already",
-          "link": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
-          "publishedAt": "2026-12-27 22:55",
-          "outlet": "Axios"
-        }
-      ]
-    },
-    {
-      "ticker": "COIN",
-      "name": "코인베이스 글로벌",
-      "items": [
-        {
-          "title": "Coinbase Confirms Hack of Corporate Funds - The Information",
-          "summary": "Coinbase Confirms Hack of Corporate Funds  The Information",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUUVkbmo0aDVYeUhBRFRFbVVaMmhmdWJQa0xYQlVQQnNxR3VIN0pRSXF3czFyWVpkSlkxR2E1T1RKNXRvY2x0ZHBxd3ZUekFkWmN4cnAwN0xZT0lmV2E4NzF1T2VacGlpUW44Q3NMNGRRWFo1cVlVM1B3TUtmYkY4VEEwN296Zw?oc=5",
-          "publishedAt": "2026-12-26 04:31",
+          "title": "Google Bars Gemini From Helping Break Encryption - The Information",
+          "summary": "Google Bars Gemini From Helping Break Encryption  The Information",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOUpXU0E5NmhoOUpBVzFCdWhBM1hsbHQ5Y0ppMGxibE5aQ1hkV1VWdno4WGdRVDRkRkNYQW55WlZmWkl5b05UVWx1bkJLc3VYYmZkT1BDT3pYNV85NGtmT0FxTk12MmFlWnRrOFlwNGdaQktoemFyMkNhYlNMeGgyN2ZXRFFVcFozeUV4bA?oc=5",
+          "publishedAt": "2026-12-28 05:40",
           "outlet": "The Information"
-        }
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "name": "테슬라",
-      "items": [
-        {
-          "title": "Tesla renames FSD as TAD in Taiwan, road tests to begin December 28 - digitimes",
-          "summary": "Tesla renames FSD as TAD in Taiwan, road tests to begin December 28  digitimes",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV005ZC1jNHN6ZEU0VW9iSU03RWI1eW1veHFweFptcGFOV0QzdHkycTlFTXdFWlhtSFVEZkluSE9hRl90bTJMOE5YZHFmTi1vd0NrQ05DcGZkYXlMU2tYSHpKbm5obmoxUVFsZVlScmk3ZVlXRS1mWEVLWWp2dEJkcDBYN1lHMU4tbE5B?oc=5",
-          "publishedAt": "2026-12-27 12:12",
-          "outlet": "DigiTimes"
         }
       ]
     }
