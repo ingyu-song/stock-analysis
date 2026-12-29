@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 22:38",
+  "updatedAt": "2026-12-30 06:16",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -9,6 +9,41 @@
       "name": "알파벳 A",
       "items": [
         {
+          "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
+          "summary": "",
+          "link": "https://www.investing.com/news/stock-market-news/nvidia-faces-rising-chip-competition-as-customers-weigh-google-and-amd--reuters-5106477",
+          "publishedAt": "2026-12-30 06:00",
+          "outlet": "Investing.com"
+        },
+        {
+          "title": "FBI investigates theft of Google’s state of the art AI model",
+          "summary": "A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber security, coding and scientific reasoning",
+          "link": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-30 04:11",
+          "outlet": "Financial Times"
+        },
+        {
+          "title": "Tech CEOs to testify in Democrats’ first big hearing on AI safety",
+          "summary": "Elon Musk, Mark Zuckerberg and leaders of OpenAI, Anthropic and Google will appear before the new Congress on February 9",
+          "link": "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-30 03:15",
+          "outlet": "Financial Times"
+        },
+        {
+          "title": "Google Discloses New AI Hack As Big Tech Execs—Including Musk, Zuckerberg—Will Testify To Congress - Forbes",
+          "summary": "Google Discloses New AI Hack As Big Tech Execs—Including Musk, Zuckerberg—Will Testify To Congress  Forbes",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYjJhV0tnTTg3SVBIX2czVjFTRS1YZjJwYk9CLU9TTl8zSGdLcDE4eFFtY0FzRHh5M0IwWEpuY0pKUEhUOEpqQzA5UXBBSWJ0b3dCemJrVTVuVTRJOXpDMEtjbC1jbDhSNmNpYTcyNVljTkRENWEzUmFvVzlfYkpKNm5ScFROaUVpeTNNd2R0TUpwZ1pKUmk2NlJpU3ZlRTVKdlVMZUFIMmhyVlo4andITzFYNUxUNlBSSjN5M0plQ25EVG4tZVlCbFRRYWtOandHOFprQk1BVHJ6WEZtVXdERU95U3ZfQQ?oc=5",
+          "publishedAt": "2026-12-30 01:23",
+          "outlet": "Forbes Markets"
+        },
+        {
+          "title": "Hackers Steal Code from Google’s Gemini Models - The Information",
+          "summary": "Hackers Steal Code from Google’s Gemini Models  The Information",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0pMVGtkMkt0YUU3NmUzNXhaM2hjd29VanpNdWdFOWVLWVlHMTlQLVZpRkhnQzd6bzl6SnZhUGxJWm1UNC1feFlVUDhSOU5yYzV0UGdWeWF1RXN5MHUySWdFeEFRaGtlT2s5cElLQ2JleFd6V25kOUhJMjUwOENzX1VVa0wtMElX?oc=5",
+          "publishedAt": "2026-12-30 00:39",
+          "outlet": "The Information"
+        },
+        {
           "title": "Five key questions the market faces in 2027",
           "summary": "Illustration: Sarah Grillo/AxiosStocks endured a wobbly 2026 as uncertainty crept into the AI trade.The big picture: Plenty of unanswered questions await next year. Here are five of the biggest ones:1. Can the AI investment boom continue?Data: U.S. Bureau of Economic Analysis. FRED; Chart: Matt Phillips/AxiosTech investment has ballooned to more than 5% of GDP, with money pouring into data centers",
           "link": "https://www.axios.com/2026/12/29/stocks-5-key-questions-2027",
@@ -16,11 +51,24 @@
           "outlet": "Axios"
         },
         {
-          "title": "Google pranksters trick tourists into visiting ‘puddle’ in Manchester",
-          "summary": "Sightseers left disappointed after travelling for hours to see Levenshulme Waterfall following rapturous online reviewsIt has been described as “incredible” and “breathtaking”, a waterfall to beat Victoria Falls in Zambia, attracting visitors to Manchester from as far afield as the Netherlands, Spain, Pakistan and Cambodia.However, make the journey to Levenshulme Waterfall and the reality may not ",
-          "link": "https://www.theguardian.com/uk-news/2026/dec/29/google-pranksters-trick-tourists-levenshulme-waterfall-puddle-manchester",
-          "publishedAt": "2026-12-29 19:04",
-          "outlet": "The Guardian Business"
+          "title": "Google Bars Gemini From Helping Break Encryption - The Information",
+          "summary": "Google Bars Gemini From Helping Break Encryption  The Information",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOUpXU0E5NmhoOUpBVzFCdWhBM1hsbHQ5Y0ppMGxibE5aQ1hkV1VWdno4WGdRVDRkRkNYQW55WlZmWkl5b05UVWx1bkJLc3VYYmZkT1BDT3pYNV85NGtmT0FxTk12MmFlWnRrOFlwNGdaQktoemFyMkNhYlNMeGgyN2ZXRFFVcFozeUV4bA?oc=5",
+          "publishedAt": "2026-12-28 05:40",
+          "outlet": "The Information"
+        }
+      ]
+    },
+    {
+      "ticker": "COIN",
+      "name": "코인베이스 글로벌",
+      "items": [
+        {
+          "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase - Bloomberg.com",
+          "summary": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase  Bloomberg.com",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYmJpTmZxQ1RnVV9YN0N1SW5ZaGY0Q0EtUDZueFBocjIzbmoxTHN6YTdfLXVYSDRqVVFKSGw3VUtGNUdqYlJhaEtKZ21oTzlGVTFLa28wWFJQWTNIdWF1SDhhNUlSYlpSTENEMzdSaloxYmtsZnVaT1Q5clBDVXpSZlN0dDNfNFVuMVdLZmRDaUtrN2N3TlJTUHdYZnVKeGZFNi00VVM5WGFkMVk?oc=5",
+          "publishedAt": "2026-12-30 05:40",
+          "outlet": "Bloomberg (via Google News)"
         }
       ]
     },
