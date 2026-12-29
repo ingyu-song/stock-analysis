@@ -1,35 +1,7 @@
 {
-  "updatedAt": "2026-12-29 07:36",
+  "updatedAt": "2026-12-29 13:41",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
-  "coverage": [
-    {
-      "ticker": "GOOGL",
-      "name": "알파벳 A",
-      "items": [
-        {
-          "title": "How to master AI's five parallel universes",
-          "summary": "The future of AI, our businesses and maybe America comes down to our capacity to quickly understand the ever-expanding capabilities of this technology — and then, by choice or force, ensure it only does what we humans want it to do.This will be determined by mid-2027. To me, this is the only topic that matters in the months ahead. Everything else seems trivial.Why it matters: A big reason so many ",
-          "link": "https://www.axios.com/2026/12/28/ai-labs-politics-public-china",
-          "publishedAt": "2026-12-28 19:30",
-          "outlet": "Axios"
-        },
-        {
-          "title": "Google, Amazon put AI ASICs on course to outship GPUs in 2027 - digitimes",
-          "summary": "Google, Amazon put AI ASICs on course to outship GPUs in 2027  digitimes",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUVJiME5LUE1zaXJ6Z3EtNFpseHM0NkN3a2M3aEcxcGNVSkVKbmI1dldiQnhraDlTV1JjSHNyQVdEbzI0ejBxOEZzdkdXdkJWVVdqdUJRRFdLODBsaUN2SEJvRUY0UDB1SUlSX2JxTWdXSzdqWDM1TjRYS3hpN1N0RHVQam1CUQ?oc=5",
-          "publishedAt": "2026-12-28 10:35",
-          "outlet": "DigiTimes"
-        },
-        {
-          "title": "Google Bars Gemini From Helping Break Encryption - The Information",
-          "summary": "Google Bars Gemini From Helping Break Encryption  The Information",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOUpXU0E5NmhoOUpBVzFCdWhBM1hsbHQ5Y0ppMGxibE5aQ1hkV1VWdno4WGdRVDRkRkNYQW55WlZmWkl5b05UVWx1bkJLc3VYYmZkT1BDT3pYNV85NGtmT0FxTk12MmFlWnRrOFlwNGdaQktoemFyMkNhYlNMeGgyN2ZXRFFVcFozeUV4bA?oc=5",
-          "publishedAt": "2026-12-28 05:40",
-          "outlet": "The Information"
-        }
-      ]
-    }
-  ]
+  "coverage": []
 }
