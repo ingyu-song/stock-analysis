@@ -225,7 +225,7 @@ def _norm_cash(cash):
 
 
 def write_public_summary(book, rates, prev_rates):
-    """Export aggregate fund-level metrics only (no holdings or account names) for IGS Equities."""
+    """Export returns and weights only for IGS Equities: this file and the log are public, so no amounts."""
     fx_now = {"KRW": 1.0, "USD": float(book.get("fxRate") or rates.get("USD") or 0), "EUR": float(book.get("fxRateEUR") or rates.get("EUR") or 0), "SGD": float(rates.get("SGD") or 0)}
     fx_prev = {"KRW": 1.0, "USD": float(book.get("fxRatePrev") or prev_rates.get("USD") or fx_now["USD"]), "EUR": float(book.get("fxRateEURPrev") or prev_rates.get("EUR") or fx_now["EUR"]), "SGD": float(prev_rates.get("SGD") or fx_now["SGD"])}
 
@@ -323,14 +323,8 @@ def write_public_summary(book, rates, prev_rates):
         "updatedAt": book.get("updatedAt"),
         "inceptionDate": inception_str,
         "currency": "KRW",
-        "totalAUM": round(total_aum),
-        "equityValue": round(equity_val),
-        "cashValue": round(cash_val),
         "cashPct": round(cash_pct, 2),
-        "totalCost": round(cost_val),
-        "pnlBase": round(pnl_base),
         "pnlPct": round(pnl_pct, 2),
-        "dailyPnl": round(daily_pnl),
         "dailyPct": round(daily_pct, 2),
         "positionsCount": len(holdings),
         "fxUSD": round(fx_now["USD"], 2),
@@ -338,7 +332,7 @@ def write_public_summary(book, rates, prev_rates):
         "periods": periods,
     }
     PUBLIC_SUMMARY_PATH.write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"  public-summary.json updated: AUM ₩{summary['totalAUM']:,} (1D {periods['1D']['returnPct']:+.2f}%, 1W {periods['1W']['returnPct']:+.2f}%, 1M {periods['1M']['returnPct']:+.2f}%, 6M {periods['6M']['returnPct']:+.2f}%)")
+    print(f"  public-summary.json updated (1D {periods['1D']['returnPct']:+.2f}%, 1W {periods['1W']['returnPct']:+.2f}%, 1M {periods['1M']['returnPct']:+.2f}%, 6M {periods['6M']['returnPct']:+.2f}%)")
 
 
 def refresh_claude(rates, failures, dry_run):
