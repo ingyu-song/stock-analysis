@@ -1,7 +1,7 @@
 {
   "startDate": "2026-08-12",
   "note": "시작일 종가를 100으로 본 수익률. 매일 갱신.",
-  "updatedAt": "2026-12-26 11:29",
+  "updatedAt": "2026-12-29 13:18",
   "items": [
     {
       "key": "sp500",
@@ -9,37 +9,37 @@
       "ticker": "^GSPC",
       "currency": "USD",
       "startPrice": 7748.5,
-      "price": 7430.93,
-      "returnPct": -4.1,
-      "returnPctKRW": -9.25,
+      "price": 7418.97,
+      "returnPct": -4.25,
+      "returnPctKRW": -9.68,
       "startDateActual": "2026-08-12",
       "periods": {
         "1D": {
-          "basePrice": 7378.44,
-          "baseDate": "2026-12-23",
-          "returnPct": 0.71,
-          "returnPctKRW": 0.71,
+          "basePrice": 7430.93,
+          "baseDate": "2026-12-24",
+          "returnPct": -0.16,
+          "returnPctKRW": -0.24,
           "cappedToInception": false
         },
         "1W": {
-          "basePrice": 7196.6,
-          "baseDate": "2026-12-17",
-          "returnPct": 3.26,
-          "returnPctKRW": 1.96,
+          "basePrice": 7349.16,
+          "baseDate": "2026-12-21",
+          "returnPct": 0.95,
+          "returnPctKRW": 1.0,
           "cappedToInception": false
         },
         "1M": {
-          "basePrice": 7201.09,
-          "baseDate": "2026-11-24",
-          "returnPct": 3.19,
-          "returnPctKRW": 2.82,
+          "basePrice": 7297.49,
+          "baseDate": "2026-11-27",
+          "returnPct": 1.66,
+          "returnPctKRW": 0.81,
           "cappedToInception": false
         },
         "6M": {
           "basePrice": 7748.5,
           "baseDate": "2026-08-12",
-          "returnPct": -4.1,
-          "returnPctKRW": -9.25,
+          "returnPct": -4.25,
+          "returnPctKRW": -9.68,
           "cappedToInception": true
         }
       }
@@ -50,37 +50,37 @@
       "ticker": "^NDX",
       "currency": "USD",
       "startPrice": 29742.6,
-      "price": 28003.51,
-      "returnPct": -5.85,
-      "returnPctKRW": -10.91,
+      "price": 27924.63,
+      "returnPct": -6.11,
+      "returnPctKRW": -11.43,
       "startDateActual": "2026-08-12",
       "periods": {
         "1D": {
-          "basePrice": 27865.04,
-          "baseDate": "2026-12-23",
-          "returnPct": 0.5,
-          "returnPctKRW": 0.49,
+          "basePrice": 28003.51,
+          "baseDate": "2026-12-24",
+          "returnPct": -0.28,
+          "returnPctKRW": -0.36,
           "cappedToInception": false
         },
         "1W": {
-          "basePrice": 27406.29,
-          "baseDate": "2026-12-17",
-          "returnPct": 2.18,
-          "returnPctKRW": 0.9,
+          "basePrice": 27897.92,
+          "baseDate": "2026-12-21",
+          "returnPct": 0.1,
+          "returnPctKRW": 0.15,
           "cappedToInception": false
         },
         "1M": {
-          "basePrice": 26214.17,
-          "baseDate": "2026-11-24",
-          "returnPct": 6.83,
-          "returnPctKRW": 6.45,
+          "basePrice": 26726.39,
+          "baseDate": "2026-11-27",
+          "returnPct": 4.48,
+          "returnPctKRW": 3.6,
           "cappedToInception": false
         },
         "6M": {
           "basePrice": 29742.6,
           "baseDate": "2026-08-12",
-          "returnPct": -5.85,
-          "returnPctKRW": -10.91,
+          "returnPct": -6.11,
+          "returnPctKRW": -11.43,
           "cappedToInception": true
         }
       }
@@ -91,71 +91,71 @@
       "ticker": "^KS11",
       "currency": "KRW",
       "startPrice": 6579.04,
-      "price": 5246.43,
-      "returnPct": -20.26,
-      "returnPctKRW": -20.26,
+      "price": 5216.67,
+      "returnPct": -20.71,
+      "returnPctKRW": -20.71,
       "startDateActual": "2026-08-12",
       "periods": {
         "1D": {
-          "basePrice": 5223.44,
-          "baseDate": "2026-12-23",
-          "returnPct": 0.44,
-          "returnPctKRW": 0.44,
+          "basePrice": 5139.09,
+          "baseDate": "2026-12-28",
+          "returnPct": 1.51,
+          "returnPctKRW": 1.51,
           "cappedToInception": false
         },
         "1W": {
-          "basePrice": 5153.66,
-          "baseDate": "2026-12-17",
-          "returnPct": 1.8,
-          "returnPctKRW": 1.8,
+          "basePrice": 5173.41,
+          "baseDate": "2026-12-22",
+          "returnPct": 0.84,
+          "returnPctKRW": 0.84,
           "cappedToInception": false
         },
         "1M": {
-          "basePrice": 5006.03,
-          "baseDate": "2026-11-24",
-          "returnPct": 4.8,
-          "returnPctKRW": 4.8,
+          "basePrice": 4915.68,
+          "baseDate": "2026-11-27",
+          "returnPct": 6.12,
+          "returnPctKRW": 6.12,
           "cappedToInception": false
         },
         "6M": {
           "basePrice": 6579.04,
           "baseDate": "2026-08-12",
-          "returnPct": -20.26,
-          "returnPctKRW": -20.26,
+          "returnPct": -20.71,
+          "returnPctKRW": -20.71,
           "cappedToInception": true
         }
       }
     }
   ],
   "fxStart": 1412.18,
-  "fxNow": 1336.25,
-  "fxReturnPct": -5.38,
+  "fxNow": 1332.17,
+  "fxReturnPct": -5.67,
   "periodsMeta": {
     "1D": {
-      "fxBase": 1336.33,
-      "fxNow": 1336.25,
-      "fxReturnPct": -0.01,
-      "baseDate": "2026-12-23",
+      "fxBase": 1333.25,
+      "fxNow": 1332.17,
+      "fxReturnPct": -0.08,
+      "baseDate": "2026-12-28",
       "cappedToInception": false
     },
     "1W": {
-      "fxBase": 1353.2,
-      "fxNow": 1336.25,
-      "fxReturnPct": -1.25,
-      "baseDate": "2026-12-17",
+      "fxBase": 1331.51,
+      "fxNow": 1332.17,
+      "fxReturnPct": 0.05,
+      "baseDate": "2026-12-22",
       "cappedToInception": false
     },
     "1M": {
-      "fxBase": 1341.02,
-      "fxNow": 1336.25,
-      "fxReturnPct": -0.36,
-      "baseDate": "2026-11-24",
+      "fxBase": 1343.53,
+      "fxNow": 1332.17,
+      "fxReturnPct": -0.85,
+      "baseDate": "2026-11-27",
       "cappedToInception": false
     },
     "6M": {
       "fxBase": 1412.18,
-      "fxNow": 1336.25,
-      "fxReturnPct": -5.38,
+      "fxNow": 1332.17,
+      "fxReturnPct": -5.67,
       "baseDate": "2026-08-12",
       "cappedToInception": true
     }
