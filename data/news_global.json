@@ -1,7 +1,41 @@
 {
-  "updatedAt": "2026-12-29 13:41",
+  "updatedAt": "2026-12-29 22:38",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
-  "coverage": []
+  "coverage": [
+    {
+      "ticker": "GOOGL",
+      "name": "알파벳 A",
+      "items": [
+        {
+          "title": "Five key questions the market faces in 2027",
+          "summary": "Illustration: Sarah Grillo/AxiosStocks endured a wobbly 2026 as uncertainty crept into the AI trade.The big picture: Plenty of unanswered questions await next year. Here are five of the biggest ones:1. Can the AI investment boom continue?Data: U.S. Bureau of Economic Analysis. FRED; Chart: Matt Phillips/AxiosTech investment has ballooned to more than 5% of GDP, with money pouring into data centers",
+          "link": "https://www.axios.com/2026/12/29/stocks-5-key-questions-2027",
+          "publishedAt": "2026-12-29 19:10",
+          "outlet": "Axios"
+        },
+        {
+          "title": "Google pranksters trick tourists into visiting ‘puddle’ in Manchester",
+          "summary": "Sightseers left disappointed after travelling for hours to see Levenshulme Waterfall following rapturous online reviewsIt has been described as “incredible” and “breathtaking”, a waterfall to beat Victoria Falls in Zambia, attracting visitors to Manchester from as far afield as the Netherlands, Spain, Pakistan and Cambodia.However, make the journey to Levenshulme Waterfall and the reality may not ",
+          "link": "https://www.theguardian.com/uk-news/2026/dec/29/google-pranksters-trick-tourists-levenshulme-waterfall-puddle-manchester",
+          "publishedAt": "2026-12-29 19:04",
+          "outlet": "The Guardian Business"
+        }
+      ]
+    },
+    {
+      "ticker": "CRWD",
+      "name": "크라우드스트라이크",
+      "items": [
+        {
+          "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
+          "summary": "Anthropic's race to keep its powerful AI models out of the wrong hands is raising significant privacy and surveillance concerns and undermining the trust it's built with some of its most loyal customers.Why it matters: AI companies are gaining unprecedented access to their customers' computers right as they face mounting pressure to police who's using their technology and how.Driving the news: Sec",
+          "link": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+          "publishedAt": "2026-12-29 19:10",
+          "outlet": "Axios"
+        }
+      ]
+    }
+  ]
 }
