@@ -1,46 +1,40 @@
 {
-  "updatedAt": "2026-12-30 18:27",
+  "updatedAt": "2026-12-31 02:43",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
   "coverage": [
     {
-      "ticker": "AAPL",
-      "name": "애플",
-      "items": [
-        {
-          "title": "Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report",
-          "summary": "",
-          "link": "https://www.investing.com/news/stock-market-news/apple-to-pay-samsung-about-30-more-for-mobile-dram-as-supply-tightens--report-5107147",
-          "publishedAt": "2026-12-30 17:54",
-          "outlet": "Investing.com"
-        }
-      ]
-    },
-    {
       "ticker": "GOOGL",
       "name": "알파벳 A",
       "items": [
         {
-          "title": "AI boom puts five tech giants on track to outspend rest of S&P 500 combined",
-          "summary": "Amazon, Alphabet, Meta, Microsoft and Oracle’s collective capital expenditure is expected to be $1.2tn in 2027",
-          "link": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-30 14:00",
-          "outlet": "Financial Times"
-        },
-        {
           "title": "Google says cutting-edge AI code stolen in Christmas hack",
           "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
           "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-30 12:43",
+          "publishedAt": "2026-12-30 19:47",
           "outlet": "BBC Business"
         },
         {
-          "title": "Google Discloses New AI Hack As Big Tech Execs—Including Musk, Zuckerberg—Will Testify To Congress - Forbes",
-          "summary": "Google Discloses New AI Hack As Big Tech Execs—Including Musk, Zuckerberg—Will Testify To Congress  Forbes",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYjJhV0tnTTg3SVBIX2czVjFTRS1YZjJwYk9CLU9TTl8zSGdLcDE4eFFtY0FzRHh5M0IwWEpuY0pKUEhUOEpqQzA5UXBBSWJ0b3dCemJrVTVuVTRJOXpDMEtjbC1jbDhSNmNpYTcyNVljTkRENWEzUmFvVzlfYkpKNm5ScFROaUVpeTNNd2R0TUpwZ1pKUmk2NlJpU3ZlRTVKdlVMZUFIMmhyVlo4andITzFYNUxUNlBSSjN5M0plQ25EVG4tZVlCbFRRYWtOandHOFprQk1BVHJ6WEZtVXdERU95U3ZfQQ?oc=5",
-          "publishedAt": "2026-12-30 01:23",
-          "outlet": "Forbes Markets"
+          "title": "AI models are teaching themselves to drive real cars",
+          "summary": "A group of AI researchers recently pulled a few all-nighters in a Toyota Corolla and made a startling discovery: a general-purpose AI model was able to figure out how to drive.Why it matters: The milestone challenges a core assumption of AI skeptics: that today's frontier systems will never be capable of reliably navigating the physical world.This belief has supported billions in specialized AI in",
+          "link": "https://www.axios.com/2026/12/30/ai-language-models-drive-car-test",
+          "publishedAt": "2026-12-30 19:20",
+          "outlet": "Axios"
+        },
+        {
+          "title": "The stories that captured America's attention in 2026",
+          "summary": "Data: Google. Chart: Erin Davis/AxiosThe World Cup dominated America's attention in 2026, according to Axios' annual analysis of Google Trends data.Why it matters: America's attention pendulum swung wildly. Even with a war and midterms, many of the year's biggest search topics were sports and entertainment.Zoom in: The World Cup drew the most search interest of the 66 topics Axios analyzed. \"GTA V",
+          "link": "https://www.axios.com/2026/12/30/google-trends-2026-iran-world-cup-trump-ai",
+          "publishedAt": "2026-12-30 19:00",
+          "outlet": "Axios"
+        },
+        {
+          "title": "Google could match Nvidia's AI chip output in 2027 - digitimes",
+          "summary": "Google could match Nvidia's AI chip output in 2027  digitimes",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQjljemh1S0c4UThrTGxsYWo4RWZmcWl6amtTUV9SQWNPQ2F0SjZldE43VkVGdWlEUVB3SVVDUnVqUlQ5WUpTVnpMbHFPb05BNFpYS2FvOXp5TV9yM1lZaGNSUTB4RDdla0hVYTdvcjRWRGQtTDdUeFhaYWZhQzFjZ0FoQjB2MTBTai1yUTc2NzM2dw?oc=5",
+          "publishedAt": "2026-12-30 17:06",
+          "outlet": "DigiTimes"
         },
         {
           "title": "Hackers Steal Code from Google’s Gemini Models - The Information",
@@ -48,13 +42,26 @@
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0pMVGtkMkt0YUU3NmUzNXhaM2hjd29VanpNdWdFOWVLWVlHMTlQLVZpRkhnQzd6bzl6SnZhUGxJWm1UNC1feFlVUDhSOU5yYzV0UGdWeWF1RXN5MHUySWdFeEFRaGtlT2s5cElLQ2JleFd6V25kOUhJMjUwOENzX1VVa0wtMElX?oc=5",
           "publishedAt": "2026-12-30 00:39",
           "outlet": "The Information"
+        }
+      ]
+    },
+    {
+      "ticker": "COIN",
+      "name": "코인베이스 글로벌",
+      "items": [
+        {
+          "title": "It’s ‘Over’—Coinbase CEO Suddenly Flips, Issues Serious Crypto Warning As Bitcoin Braces For 2027 Price Shock - Forbes",
+          "summary": "It’s ‘Over’—Coinbase CEO Suddenly Flips, Issues Serious Crypto Warning As Bitcoin Braces For 2027 Price Shock  Forbes",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUTRSSEFmUzEtMlVob1YxUW5SaDBtVm5rdlVZVDk2QlpPQmxsVy0yRVAyWElzckNfUzBSdXhxOGdlM1VWNF9vdEFkU25qWjlEYU9QTDgzMU13eVRuVVJUTGI3LVRJcXFtTndILURMaXlvOGNlQ0ZSTThnMkJPazF5aHAwTm02dkJ2WFg1aWN0OHJJeVFmVS1kY1JWUXBBWHloRUJiOXlOSDA0X2pTOC1jSG45b2Y4dHNWVDB3UVdaU01NeVFrWmxBNmVSeEtnOVhoMTkxckFUOEtfYXhWZ0ZNVExxNGN0NlMtQWU3MGZjeXBTRVk?oc=5",
+          "publishedAt": "2026-12-30 22:19",
+          "outlet": "Forbes Markets"
         },
         {
-          "title": "Five key questions the market faces in 2027",
-          "summary": "Illustration: Sarah Grillo/AxiosStocks endured a wobbly 2026 as uncertainty crept into the AI trade.The big picture: Plenty of unanswered questions await next year. Here are five of the biggest ones:1. Can the AI investment boom continue?Data: U.S. Bureau of Economic Analysis. FRED; Chart: Matt Phillips/AxiosTech investment has ballooned to more than 5% of GDP, with money pouring into data centers",
-          "link": "https://www.axios.com/2026/12/29/stocks-5-key-questions-2027",
-          "publishedAt": "2026-12-29 19:10",
-          "outlet": "Axios"
+          "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase - Bloomberg.com",
+          "summary": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase  Bloomberg.com",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYmJpTmZxQ1RnVV9YN0N1SW5ZaGY0Q0EtUDZueFBocjIzbmoxTHN6YTdfLXVYSDRqVVFKSGw3VUtGNUdqYlJhaEtKZ21oTzlGVTFLa28wWFJQWTNIdWF1SDhhNUlSYlpSTENEMzdSaloxYmtsZnVaT1Q5clBDVXpSZlN0dDNfNFVuMVdLZmRDaUtrN2N3TlJTUHdYZnVKeGZFNi00VVM5WGFkMVk?oc=5",
+          "publishedAt": "2026-12-30 05:40",
+          "outlet": "Bloomberg (via Google News)"
         }
       ]
     },
@@ -67,6 +74,26 @@
           "summary": "Anthropic's race to keep its powerful AI models out of the wrong hands is raising significant privacy and surveillance concerns and undermining the trust it's built with some of its most loyal customers.Why it matters: AI companies are gaining unprecedented access to their customers' computers right as they face mounting pressure to police who's using their technology and how.Driving the news: Sec",
           "link": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
           "publishedAt": "2026-12-30 11:28",
+          "outlet": "Axios"
+        }
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "name": "테슬라",
+      "items": [
+        {
+          "title": "Musk's Tesla set to end delivery slump as Europe gains offset China, US declines - Reuters",
+          "summary": "Musk's Tesla set to end delivery slump as Europe gains offset China, US declines  Reuters",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSnBQdlBvT0xnVzNOdjlESjBDcUxYRzl5cHBITFl2ZjAyYTQtcVRrOEMzOEUxNk15OEhHSjRXZmNWOUNwNXByRldWTVhEby04aGg5NG9PVURoR1RpM2cxQXozTERmVWZnX3hVdlN2dFlJM3JheDYtOHhvZDVyRnJTMWdWXy1GRUdXWlFXQTVtUkJrbXNFTWdNTXdlbXk1bFRnYllFRFY4dzZuSXZnd1JhdE9GSl9lWnZjSVpzbU5lS3dnaFdBamRaUHhKWFRvWXpKeEFPVw?oc=5",
+          "publishedAt": "2026-12-30 20:00",
+          "outlet": "Reuters Business (via Google News)"
+        },
+        {
+          "title": "AI models are teaching themselves to drive real cars",
+          "summary": "A group of AI researchers recently pulled a few all-nighters in a Toyota Corolla and made a startling discovery: a general-purpose AI model was able to figure out how to drive.Why it matters: The milestone challenges a core assumption of AI skeptics: that today's frontier systems will never be capable of reliably navigating the physical world.This belief has supported billions in specialized AI in",
+          "link": "https://www.axios.com/2026/12/30/ai-language-models-drive-car-test",
+          "publishedAt": "2026-12-30 19:20",
           "outlet": "Axios"
         }
       ]
