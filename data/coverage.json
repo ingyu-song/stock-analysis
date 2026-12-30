@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-29 13:18",
+  "updatedAt": "2026-12-30 11:52",
   "note": "내 커버리지 — 보유 중이거나 보유했던 단일 종목 + 직접 지정한 종목. ETF는 제외.",
   "names": [
     {
       "ticker": "278470.KS",
       "name": "에이피알",
       "currency": "KRW",
-      "price": 290500.0,
-      "prevClose": 282500.0,
+      "price": 305000.0,
+      "prevClose": 292000.0,
       "newsQuery": "에이피알 메디큐브",
       "newsMatch": [
         "에이피알",
@@ -16,15 +16,14 @@
       "newsAliases": [
         "Medicube",
         "APR Corp"
-      ],
-      "nextEarnings": "2027-02-03"
+      ]
     },
     {
       "ticker": "AAPL",
       "name": "애플",
       "currency": "USD",
-      "price": 343.76,
-      "prevClose": 345.53,
+      "price": 343.4,
+      "prevClose": 343.71,
       "newsQuery": "애플 AAPL",
       "newsMatch": [
         "애플",
@@ -33,15 +32,14 @@
       "newsAliases": [
         "Apple",
         "AAPL"
-      ],
-      "nextEarnings": "2027-01-28"
+      ]
     },
     {
       "ticker": "GOOGL",
       "name": "알파벳 A",
       "currency": "USD",
-      "price": 290.16,
-      "prevClose": 291.73,
+      "price": 285.55,
+      "prevClose": 290.1322,
       "newsQuery": "구글 알파벳 주가",
       "newsMatch": [
         "알파벳",
@@ -52,15 +50,14 @@
         "Alphabet",
         "Google",
         "GOOGL"
-      ],
-      "nextEarnings": "2027-02-03"
+      ]
     },
     {
       "ticker": "COIN",
       "name": "코인베이스 글로벌",
       "currency": "USD",
-      "price": 98.08,
-      "prevClose": 100.8329,
+      "price": 96.4,
+      "prevClose": 98.5,
       "newsQuery": "코인베이스 COIN",
       "newsMatch": [
         "코인베이스",
@@ -69,15 +66,14 @@
       "newsAliases": [
         "Coinbase",
         "COIN)"
-      ],
-      "nextEarnings": "2027-02-11"
+      ]
     },
     {
       "ticker": "CRCL",
       "name": "서클 인터넷 그룹",
       "currency": "USD",
-      "price": 46.28,
-      "prevClose": 47.48,
+      "price": 45.03,
+      "prevClose": 46.46,
       "newsQuery": "서클 CRCL",
       "newsMatch": [
         "서클",
@@ -87,15 +83,14 @@
         "Circle Internet",
         "CRCL",
         "USDC"
-      ],
-      "nextEarnings": "2027-02-24"
+      ]
     },
     {
       "ticker": "CRWD",
       "name": "크라우드스트라이크",
       "currency": "USD",
-      "price": 259.28,
-      "prevClose": 259.5,
+      "price": 263.13,
+      "prevClose": 259.28,
       "newsQuery": "크라우드스트라이크",
       "newsMatch": [
         "크라우드스트라이크",
@@ -104,15 +99,14 @@
       "newsAliases": [
         "CrowdStrike",
         "CRWD"
-      ],
-      "nextEarnings": "2027-03-02"
+      ]
     },
     {
       "ticker": "PANW",
       "name": "팰로 앨토 네트웍스",
       "currency": "USD",
-      "price": 500.11,
-      "prevClose": 502.5001,
+      "price": 507.71,
+      "prevClose": 499.5768,
       "newsQuery": "팔로알토네트웍스",
       "newsMatch": [
         "팔로알토",
@@ -123,15 +117,14 @@
       "newsAliases": [
         "Palo Alto Networks",
         "PANW"
-      ],
-      "nextEarnings": "2027-02-16"
+      ]
     },
     {
       "ticker": "PG",
       "name": "프록터 앤드 갬블",
       "currency": "USD",
-      "price": 175.35,
-      "prevClose": 176.49,
+      "price": 175.31,
+      "prevClose": 175.35,
       "newsQuery": "프록터앤드갬블 PG",
       "newsMatch": [
         "프록터",
@@ -142,15 +135,14 @@
         "Procter & Gamble",
         "Procter and Gamble",
         "P&G"
-      ],
-      "nextEarnings": "2027-01-22"
+      ]
     },
     {
       "ticker": "MC.PA",
       "name": "LVMH 모에헤네시",
       "currency": "EUR",
-      "price": 375.5,
-      "prevClose": 373.2,
+      "price": 372.3,
+      "prevClose": 374.9,
       "newsQuery": "LVMH 주가",
       "newsMatch": [
         "LVMH",
@@ -159,15 +151,14 @@
       "newsAliases": [
         "LVMH",
         "Louis Vuitton"
-      ],
-      "nextEarnings": "2027-01-26"
+      ]
     },
     {
       "ticker": "INTC",
       "name": "인텔",
       "currency": "USD",
-      "price": 58.44,
-      "prevClose": 56.7395,
+      "price": 57.5,
+      "prevClose": 58.4,
       "newsQuery": "인텔 INTC",
       "newsMatch": [
         "인텔",
@@ -176,15 +167,14 @@
       "newsAliases": [
         "Intel",
         "INTC"
-      ],
-      "nextEarnings": "2027-01-28"
+      ]
     },
     {
       "ticker": "GLW",
       "name": "코닝",
       "currency": "USD",
-      "price": 107.07,
-      "prevClose": 106.49,
+      "price": 105.91,
+      "prevClose": 106.85,
       "newsQuery": "코닝",
       "newsMatch": [
         "코닝",
@@ -193,15 +183,14 @@
       "newsAliases": [
         "Corning",
         "GLW"
-      ],
-      "nextEarnings": "2027-01-27"
+      ]
     },
     {
       "ticker": "SONY",
       "name": "소니",
       "currency": "USD",
-      "price": 26.39,
-      "prevClose": 26.311,
+      "price": 26.4,
+      "prevClose": 26.27,
       "newsQuery": "소니 SONY",
       "newsMatch": [
         "소니",
@@ -210,15 +199,14 @@
       "newsAliases": [
         "Sony",
         "SONY"
-      ],
-      "nextEarnings": "2027-02-04"
+      ]
     },
     {
       "ticker": "080220.KQ",
       "name": "제주반도체",
       "currency": "KRW",
-      "price": 49400.0,
-      "prevClose": 48050.0,
+      "price": 48500.0,
+      "prevClose": 49350.0,
       "newsQuery": "제주반도체",
       "newsMatch": [
         "제주반도체"
@@ -231,16 +219,15 @@
       "ticker": "012450.KS",
       "name": "한화에어로스페이스",
       "currency": "KRW",
-      "price": 776000.0,
-      "prevClose": 733000.0,
+      "price": 751000.0,
+      "prevClose": 778000.0,
       "newsQuery": "한화에어로스페이스",
       "newsMatch": [
         "한화에어로스페이스"
       ],
       "newsAliases": [
         "Hanwha Aerospace"
-      ],
-      "nextEarnings": "2027-02-12"
+      ]
     },
     {
       "ticker": "HWM",
@@ -256,9 +243,8 @@
         "Howmet Aerospace",
         "Howmet"
       ],
-      "price": 249.42,
-      "prevClose": 249.84,
-      "nextEarnings": "2027-02-18"
+      "price": 248.17,
+      "prevClose": 250.0
     },
     {
       "ticker": "108490.KQ",
@@ -271,15 +257,15 @@
       "newsAliases": [
         "Robotis"
       ],
-      "price": 288500.0,
-      "prevClose": 284500.0
+      "price": 282500.0,
+      "prevClose": 286500.0
     },
     {
       "ticker": "UNH",
       "name": "유나이티드헬스",
       "currency": "USD",
-      "price": 355.21,
-      "prevClose": 350.4,
+      "price": 353.85,
+      "prevClose": 354.6,
       "newsQuery": "유나이티드헬스 UNH",
       "newsMatch": [
         "유나이티드헬스",
@@ -288,15 +274,14 @@
       "newsAliases": [
         "UnitedHealth",
         "UNH"
-      ],
-      "nextEarnings": "2027-01-15"
+      ]
     },
     {
       "ticker": "SMR",
       "name": "뉴스케일 파워",
       "currency": "USD",
-      "price": 3.05,
-      "prevClose": 2.9999,
+      "price": 3.0,
+      "prevClose": 3.02,
       "newsQuery": "뉴스케일 파워 SMR",
       "newsMatch": [
         "뉴스케일",
@@ -305,15 +290,14 @@
       "newsAliases": [
         "NuScale",
         "SMR"
-      ],
-      "nextEarnings": "2027-02-25"
+      ]
     },
     {
       "ticker": "TSLA",
       "name": "테슬라",
       "currency": "USD",
-      "price": 385.83,
-      "prevClose": 392.14,
+      "price": 384.24,
+      "prevClose": 384.78,
       "newsQuery": "테슬라 TSLA",
       "newsMatch": [
         "테슬라",
@@ -322,15 +306,14 @@
       "newsAliases": [
         "Tesla",
         "TSLA"
-      ],
-      "nextEarnings": "2027-01-27"
+      ]
     },
     {
       "ticker": "VIXY",
       "name": "ProShares VIX 단기선물 ETF",
       "currency": "USD",
-      "price": 16.9,
-      "prevClose": 17.55,
+      "price": 17.1,
+      "prevClose": 16.9492,
       "newsQuery": "VIX 변동성지수",
       "newsMatch": [
         "VIX",
@@ -345,8 +328,8 @@
       "ticker": "411060.KS",
       "name": "ACE KRX금현물",
       "currency": "KRW",
-      "price": 21705.0,
-      "prevClose": 21670.0,
+      "price": 21375.0,
+      "prevClose": 21630.0,
       "newsQuery": "금값 금 현물",
       "newsMatch": [
         "금값",
@@ -363,8 +346,8 @@
       "ticker": "418670.KS",
       "name": "TIGER 글로벌AI사이버보안",
       "currency": "KRW",
-      "price": 25770.0,
-      "prevClose": 24720.0,
+      "price": 25760.0,
+      "prevClose": 24705.0,
       "newsQuery": "TIGER 글로벌AI사이버보안",
       "newsMatch": [
         "TIGER 글로벌AI사이버보안"
