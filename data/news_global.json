@@ -1,40 +1,39 @@
 {
-  "updatedAt": "2026-12-30 10:57",
+  "updatedAt": "2026-12-30 18:27",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
   "coverage": [
     {
+      "ticker": "AAPL",
+      "name": "애플",
+      "items": [
+        {
+          "title": "Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report",
+          "summary": "",
+          "link": "https://www.investing.com/news/stock-market-news/apple-to-pay-samsung-about-30-more-for-mobile-dram-as-supply-tightens--report-5107147",
+          "publishedAt": "2026-12-30 17:54",
+          "outlet": "Investing.com"
+        }
+      ]
+    },
+    {
       "ticker": "GOOGL",
       "name": "알파벳 A",
       "items": [
         {
+          "title": "AI boom puts five tech giants on track to outspend rest of S&P 500 combined",
+          "summary": "Amazon, Alphabet, Meta, Microsoft and Oracle’s collective capital expenditure is expected to be $1.2tn in 2027",
+          "link": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-30 14:00",
+          "outlet": "Financial Times"
+        },
+        {
           "title": "Google says cutting-edge AI code stolen in Christmas hack",
           "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
           "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-30 10:21",
+          "publishedAt": "2026-12-30 12:43",
           "outlet": "BBC Business"
-        },
-        {
-          "title": "Google says hacker stole code of two Gemini AI models in data breach",
-          "summary": "",
-          "link": "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129",
-          "publishedAt": "2026-12-30 07:18",
-          "outlet": "Investing.com"
-        },
-        {
-          "title": "FBI investigates theft of Google’s state of the art AI model",
-          "summary": "A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber security, coding and scientific reasoning",
-          "link": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-30 04:11",
-          "outlet": "Financial Times"
-        },
-        {
-          "title": "Tech CEOs to testify in Democrats’ first big hearing on AI safety",
-          "summary": "Elon Musk, Mark Zuckerberg and leaders of OpenAI, Anthropic and Google will appear before the new Congress on February 9",
-          "link": "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-30 03:15",
-          "outlet": "Financial Times"
         },
         {
           "title": "Google Discloses New AI Hack As Big Tech Execs—Including Musk, Zuckerberg—Will Testify To Congress - Forbes",
@@ -60,26 +59,6 @@
       ]
     },
     {
-      "ticker": "COIN",
-      "name": "코인베이스 글로벌",
-      "items": [
-        {
-          "title": "US judge blocks Kalshi, Coinbase stock perpetuals",
-          "summary": "",
-          "link": "https://www.investing.com/news/stock-market-news/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-5106441",
-          "publishedAt": "2026-12-30 07:00",
-          "outlet": "Investing.com"
-        },
-        {
-          "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase - Bloomberg",
-          "summary": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase  Bloomberg",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYmJpTmZxQ1RnVV9YN0N1SW5ZaGY0Q0EtUDZueFBocjIzbmoxTHN6YTdfLXVYSDRqVVFKSGw3VUtGNUdqYlJhaEtKZ21oTzlGVTFLa28wWFJQWTNIdWF1SDhhNUlSYlpSTENEMzdSaloxYmtsZnVaT1Q5clBDVXpSZlN0dDNfNFVuMVdLZmRDaUtrN2N3TlJTUHdYZnVKeGZFNi00VVM5WGFkMVk?oc=5",
-          "publishedAt": "2026-12-30 05:40",
-          "outlet": "Bloomberg (via Google News)"
-        }
-      ]
-    },
-    {
       "ticker": "CRWD",
       "name": "크라우드스트라이크",
       "items": [
@@ -87,7 +66,7 @@
           "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
           "summary": "Anthropic's race to keep its powerful AI models out of the wrong hands is raising significant privacy and surveillance concerns and undermining the trust it's built with some of its most loyal customers.Why it matters: AI companies are gaining unprecedented access to their customers' computers right as they face mounting pressure to police who's using their technology and how.Driving the news: Sec",
           "link": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
-          "publishedAt": "2026-12-29 19:10",
+          "publishedAt": "2026-12-30 11:28",
           "outlet": "Axios"
         }
       ]
