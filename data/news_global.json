@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 06:16",
+  "updatedAt": "2026-12-30 10:57",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -9,10 +9,17 @@
       "name": "알파벳 A",
       "items": [
         {
-          "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+          "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-30 10:21",
+          "outlet": "BBC Business"
+        },
+        {
+          "title": "Google says hacker stole code of two Gemini AI models in data breach",
           "summary": "",
-          "link": "https://www.investing.com/news/stock-market-news/nvidia-faces-rising-chip-competition-as-customers-weigh-google-and-amd--reuters-5106477",
-          "publishedAt": "2026-12-30 06:00",
+          "link": "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129",
+          "publishedAt": "2026-12-30 07:18",
           "outlet": "Investing.com"
         },
         {
@@ -49,13 +56,6 @@
           "link": "https://www.axios.com/2026/12/29/stocks-5-key-questions-2027",
           "publishedAt": "2026-12-29 19:10",
           "outlet": "Axios"
-        },
-        {
-          "title": "Google Bars Gemini From Helping Break Encryption - The Information",
-          "summary": "Google Bars Gemini From Helping Break Encryption  The Information",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOUpXU0E5NmhoOUpBVzFCdWhBM1hsbHQ5Y0ppMGxibE5aQ1hkV1VWdno4WGdRVDRkRkNYQW55WlZmWkl5b05UVWx1bkJLc3VYYmZkT1BDT3pYNV85NGtmT0FxTk12MmFlWnRrOFlwNGdaQktoemFyMkNhYlNMeGgyN2ZXRFFVcFozeUV4bA?oc=5",
-          "publishedAt": "2026-12-28 05:40",
-          "outlet": "The Information"
         }
       ]
     },
@@ -64,8 +64,15 @@
       "name": "코인베이스 글로벌",
       "items": [
         {
-          "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase - Bloomberg.com",
-          "summary": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase  Bloomberg.com",
+          "title": "US judge blocks Kalshi, Coinbase stock perpetuals",
+          "summary": "",
+          "link": "https://www.investing.com/news/stock-market-news/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-5106441",
+          "publishedAt": "2026-12-30 07:00",
+          "outlet": "Investing.com"
+        },
+        {
+          "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase - Bloomberg",
+          "summary": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase  Bloomberg",
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYmJpTmZxQ1RnVV9YN0N1SW5ZaGY0Q0EtUDZueFBocjIzbmoxTHN6YTdfLXVYSDRqVVFKSGw3VUtGNUdqYlJhaEtKZ21oTzlGVTFLa28wWFJQWTNIdWF1SDhhNUlSYlpSTENEMzdSaloxYmtsZnVaT1Q5clBDVXpSZlN0dDNfNFVuMVdLZmRDaUtrN2N3TlJTUHdYZnVKeGZFNi00VVM5WGFkMVk?oc=5",
           "publishedAt": "2026-12-30 05:40",
           "outlet": "Bloomberg (via Google News)"
