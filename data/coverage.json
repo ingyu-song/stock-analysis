@@ -358,6 +358,20 @@
         "gold price",
         "KRX금현물"
       ]
+    },
+    {
+      "ticker": "418670.KS",
+      "name": "TIGER 글로벌AI사이버보안",
+      "currency": "KRW",
+      "price": 25770.0,
+      "prevClose": 24720.0,
+      "newsQuery": "TIGER 글로벌AI사이버보안",
+      "newsMatch": [
+        "TIGER 글로벌AI사이버보안"
+      ],
+      "newsAliases": [
+        "TIGER 글로벌AI사이버보안"
+      ]
     }
   ]
 }
