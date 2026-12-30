@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 02:43",
+  "updatedAt": "2026-12-31 08:42",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -8,6 +8,20 @@
       "ticker": "GOOGL",
       "name": "알파벳 A",
       "items": [
+        {
+          "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+          "summary": "",
+          "link": "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249",
+          "publishedAt": "2026-12-31 08:00",
+          "outlet": "Investing.com"
+        },
+        {
+          "title": "What we know about the hack that hit Google's AI models - Reuters",
+          "summary": "What we know about the hack that hit Google's AI models  Reuters",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTdaVmd4RzI4R0ZPQkZrenJlenlXRllCVndsVmE3ZEVGMEU4MERQTzBJRkZLM280SENmbUctS2FBT1dlRDdqY0JpbmtmLWhDaFZjYjFlcWt3QU8wa2hYVktfdlAzcC1Cb3FpcE5YaHJXRUtLNzVLUUpJQ3FtbDJ0WGtMckJkejUwQVNUXzFkOXdtSlN1QndGV09pdw?oc=5",
+          "publishedAt": "2026-12-31 00:27",
+          "outlet": "Reuters Business (via Google News)"
+        },
         {
           "title": "Google says cutting-edge AI code stolen in Christmas hack",
           "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
@@ -55,13 +69,6 @@
           "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUTRSSEFmUzEtMlVob1YxUW5SaDBtVm5rdlVZVDk2QlpPQmxsVy0yRVAyWElzckNfUzBSdXhxOGdlM1VWNF9vdEFkU25qWjlEYU9QTDgzMU13eVRuVVJUTGI3LVRJcXFtTndILURMaXlvOGNlQ0ZSTThnMkJPazF5aHAwTm02dkJ2WFg1aWN0OHJJeVFmVS1kY1JWUXBBWHloRUJiOXlOSDA0X2pTOC1jSG45b2Y4dHNWVDB3UVdaU01NeVFrWmxBNmVSeEtnOVhoMTkxckFUOEtfYXhWZ0ZNVExxNGN0NlMtQWU3MGZjeXBTRVk?oc=5",
           "publishedAt": "2026-12-30 22:19",
           "outlet": "Forbes Markets"
-        },
-        {
-          "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase - Bloomberg.com",
-          "summary": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase  Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYmJpTmZxQ1RnVV9YN0N1SW5ZaGY0Q0EtUDZueFBocjIzbmoxTHN6YTdfLXVYSDRqVVFKSGw3VUtGNUdqYlJhaEtKZ21oTzlGVTFLa28wWFJQWTNIdWF1SDhhNUlSYlpSTENEMzdSaloxYmtsZnVaT1Q5clBDVXpSZlN0dDNfNFVuMVdLZmRDaUtrN2N3TlJTUHdYZnVKeGZFNi00VVM5WGFkMVk?oc=5",
-          "publishedAt": "2026-12-30 05:40",
-          "outlet": "Bloomberg (via Google News)"
         }
       ]
     },
@@ -79,9 +86,29 @@
       ]
     },
     {
+      "ticker": "INTC",
+      "name": "인텔",
+      "items": [
+        {
+          "title": "Intel CEO Talks Up a Startup Acquisition That Could Help Its CPU Slump - The Information",
+          "summary": "Intel CEO Talks Up a Startup Acquisition That Could Help Its CPU Slump  The Information",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM3J2d3RHbkFKekt2and0Wmw2cTgwLWhZOTdpVnBRdEw3SDF0Nk9xajhxU2phVHhsS2QwaHZVZ1dKTzZlczRXUmR6Qjl0RklkR1BKdDEtUHRkR0hHa0xSNU9NZjFNRG1aVjl3M1ZUc3BMbXo2Sm5EZ2JxRG01VGdMVlp6SDdpWGJOSTB4NUNHVVNSWFdZ?oc=5",
+          "publishedAt": "2026-12-30 23:01",
+          "outlet": "The Information"
+        }
+      ]
+    },
+    {
       "ticker": "TSLA",
       "name": "테슬라",
       "items": [
+        {
+          "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute - Reuters",
+          "summary": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute  Reuters",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
+          "publishedAt": "2026-12-31 04:48",
+          "outlet": "Reuters Business (via Google News)"
+        },
         {
           "title": "Musk's Tesla set to end delivery slump as Europe gains offset China, US declines - Reuters",
           "summary": "Musk's Tesla set to end delivery slump as Europe gains offset China, US declines  Reuters",
