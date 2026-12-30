@@ -90,3 +90,10 @@ jobs:
             attempt=$((attempt + 1))
             sleep $((RANDOM % 8 + 3))
           done
+
+      - name: Report a failed track record
+        # Last, so the prices are already saved. The failed run is what the ax bot alert looks for.
+        if: ${{ steps.track.outcome == 'failure' }}
+        run: |
+          echo "::error::track record not extended; see the 'Extend the track record' step"
+          exit 1
