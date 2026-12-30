@@ -1,33 +1,9 @@
 {
-  "updatedAt": "2026-12-30 11:52",
-  "inceptionDate": "2026-08-12",
+  "updatedAt": "2026-12-31 00:14",
   "currency": "KRW",
-  "cashPct": 39.72,
-  "pnlPct": -1.71,
-  "dailyPct": 0.32,
+  "cashPct": 39.79,
+  "dailyPct": 0.17,
   "positionsCount": 13,
-  "fxUSD": 1335.81,
-  "fxEUR": 1418.4,
-  "periods": {
-    "1D": {
-      "returnPct": 0.32,
-      "baseDate": "2026-12-29",
-      "cappedToInception": false
-    },
-    "1W": {
-      "returnPct": 0.17,
-      "baseDate": "2026-12-23",
-      "cappedToInception": false
-    },
-    "1M": {
-      "returnPct": 0.69,
-      "baseDate": "2026-11-30",
-      "cappedToInception": false
-    },
-    "6M": {
-      "returnPct": -1.71,
-      "baseDate": "2026-08-12",
-      "cappedToInception": true
-    }
-  }
+  "fxUSD": 1333.88,
+  "fxEUR": 1414.7
 }
