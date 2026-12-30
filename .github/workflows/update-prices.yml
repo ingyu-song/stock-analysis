@@ -43,6 +43,14 @@ jobs:
             python scripts/update_prices.py
           fi
 
+      - name: Extend the track record
+        # A failed day is not lost: the next run fills every missing day from the encrypted state.
+        id: track
+        continue-on-error: true
+        env:
+          PORTFOLIO_PASSWORD: ${{ secrets.PORTFOLIO_PASSWORD }}
+        run: python scripts/track_record.py ${{ inputs.dry_run == true && '--dry-run' || '' }}
+
       - name: Explain the day's moves
         # Prices above are already good; a model or API failure here must not
         # throw them away, so this step is allowed to fail on its own.
@@ -62,7 +70,7 @@ jobs:
         run: |
           git config user.name "price-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/my-portfolio.enc.json data/claude-portfolio.json data/coverage.json data/benchmarks.json data/move_reasons.enc.json data/public-summary.json
+          git add data/my-portfolio.enc.json data/claude-portfolio.json data/coverage.json data/benchmarks.json data/move_reasons.enc.json data/public-summary.json data/track-record.json data/track-state.enc.json
 
           if git diff --cached --quiet; then
             echo "Prices unchanged — nothing to commit"

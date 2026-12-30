@@ -225,7 +225,8 @@ def _norm_cash(cash):
 
 
 def write_public_summary(book, rates, prev_rates):
-    """Export returns and weights only for IGS Equities: this file and the log are public, so no amounts."""
+    """Weights and today's move for IGS Equities: this file and the log are public, so no amounts.
+    The return is scripts/track_record.py. P&L over cost is left out: it drops every sold name, so it is not a return."""
     fx_now = {"KRW": 1.0, "USD": float(book.get("fxRate") or rates.get("USD") or 0), "EUR": float(book.get("fxRateEUR") or rates.get("EUR") or 0), "SGD": float(rates.get("SGD") or 0)}
     fx_prev = {"KRW": 1.0, "USD": float(book.get("fxRatePrev") or prev_rates.get("USD") or fx_now["USD"]), "EUR": float(book.get("fxRateEURPrev") or prev_rates.get("EUR") or fx_now["EUR"]), "SGD": float(prev_rates.get("SGD") or fx_now["SGD"])}
 
@@ -241,7 +242,6 @@ def write_public_summary(book, rates, prev_rates):
     fx_on_cash = cash_val - cash_prev
 
     equity_val = 0.0
-    cost_val = 0.0
     day_now = 0.0
     day_prev = 0.0
     holdings = book.get("holdings") or []
@@ -250,89 +250,28 @@ def write_public_summary(book, rates, prev_rates):
         px = float(h.get("price") or 0)
         cur = h.get("currency") or "KRW"
         equity_val += sh * px * fx_now.get(cur, 1.0)
-        cost_val += float(h.get("costKRW") or 0)
         pc = float(h.get("prevClose") or 0)
         if pc > 0:
             day_now += sh * px * fx_now.get(cur, 1.0)
             day_prev += sh * pc * fx_prev.get(cur, 1.0)
 
     total_aum = cash_val + equity_val
-    pnl_base = equity_val - cost_val
-    pnl_pct = (pnl_base / cost_val * 100.0) if cost_val > 0 else 0.0
     cash_pct = (cash_val / total_aum * 100.0) if total_aum > 0 else 0.0
     daily_pnl = (day_now - day_prev) + fx_on_cash
     daily_base = day_prev + cash_prev
     daily_pct = (daily_pnl / daily_base * 100.0) if daily_base > 0 else 0.0
 
-    # Multi-timeframe aggregate returns: 1D, 1W, 1M, 6M (capped at inception date)
-    inception_str = "2026-08-12"
-    try:
-        bm_meta = json.loads(BENCHMARK_PATH.read_text(encoding="utf-8"))
-        inception_str = bm_meta.get("startDate") or inception_str
-    except Exception:
-        pass
-    inception_date = datetime.date.fromisoformat(inception_str)
-
-    fx_hist = {
-        "USD": get_history_closes(FX_TICKERS["USD"]),
-        "EUR": get_history_closes(FX_TICKERS["EUR"]),
-        "SGD": get_history_closes(FX_TICKERS["SGD"]),
-    }
-
-    def portfolio_window_return(win_key):
-        if win_key == "1D":
-            _, _, bd, _ = close_for_window(fx_hist["USD"], "1D", inception_date)
-            return {"returnPct": round(daily_pct, 2), "baseDate": bd or now_kst().date().isoformat(), "cappedToInception": False}
-        if win_key == "6M":
-            raw_6m = now_kst().date() - datetime.timedelta(days=183)
-            if raw_6m < inception_date:
-                return {"returnPct": round(pnl_pct, 2), "baseDate": inception_str, "cappedToInception": True}
-
-        fx_base = {"KRW": 1.0}
-        base_dates = []
-        capped_flag = False
-        for cur in ("USD", "EUR", "SGD"):
-            bpx, _, bd, cap = close_for_window(fx_hist[cur], win_key, inception_date)
-            fx_base[cur] = bpx if bpx else fx_now.get(cur, 1.0)
-            if bd:
-                base_dates.append(bd)
-            if cap:
-                capped_flag = True
-
-        cash_b = sum(amt * fx_base.get(cur, 1.0) for cur, amt in cash_by_cur.items())
-        eq_b = 0.0
-        for h in holdings:
-            sh = float(h.get("shares") or 0)
-            cur = h.get("currency") or "KRW"
-            pts = get_history_closes(h["ticker"])
-            bpx, _, _, _ = close_for_window(pts, win_key, inception_date)
-            ref_px = bpx if bpx else float(h.get("price") or 0)
-            eq_b += sh * ref_px * fx_base.get(cur, 1.0)
-
-        base_total = cash_b + eq_b
-        ret_w = ((total_aum / base_total) - 1.0) * 100.0 if base_total > 0 else 0.0
-        return {
-            "returnPct": round(ret_w, 2),
-            "baseDate": min(base_dates) if base_dates else inception_str,
-            "cappedToInception": capped_flag,
-        }
-
-    periods = {k: portfolio_window_return(k) for k in ("1D", "1W", "1M", "6M")}
-
     summary = {
         "updatedAt": book.get("updatedAt"),
-        "inceptionDate": inception_str,
         "currency": "KRW",
         "cashPct": round(cash_pct, 2),
-        "pnlPct": round(pnl_pct, 2),
         "dailyPct": round(daily_pct, 2),
         "positionsCount": len(holdings),
         "fxUSD": round(fx_now["USD"], 2),
         "fxEUR": round(fx_now["EUR"], 2),
-        "periods": periods,
     }
     PUBLIC_SUMMARY_PATH.write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"  public-summary.json updated (1D {periods['1D']['returnPct']:+.2f}%, 1W {periods['1W']['returnPct']:+.2f}%, 1M {periods['1M']['returnPct']:+.2f}%, 6M {periods['6M']['returnPct']:+.2f}%)")
+    print(f"  public-summary.json updated (1D {summary['dailyPct']:+.2f}%, cash {summary['cashPct']:.0f}%)")
 
 
 def refresh_claude(rates, failures, dry_run):
