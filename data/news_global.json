@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 00:23",
+  "updatedAt": "2027-01-01 06:54",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -9,24 +9,10 @@
       "name": "알파벳 A",
       "items": [
         {
-          "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
-          "summary": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consentAt the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough. But the tech giant had something few of its rivals in artificial intelligence had – a captive audience of tens of millions of children and students who already used Google’s",
-          "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-          "publishedAt": "2026-12-31 21:00",
-          "outlet": "The Guardian Business"
-        },
-        {
-          "title": "Predictions 2027: Google Will Buy Instinct - The Information",
-          "summary": "Predictions 2027: Google Will Buy Instinct  The Information",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNamxfVmxsd2duRmUyODNjd0NQREhabkw1S3JLY19XWDFWN1QzNlA1RGFrUGpobms5dm9XOG9Hd2l3djQwRWNPV0V0bFE5N1V6WXhseXp2U1l3MUVmZk9XQ3QwRmZGVlpKVEZEN1lJcnZKb0E2RVVqZ2Q2R1QtOUNBWl9ITDRlNTN5?oc=5",
-          "publishedAt": "2026-12-31 01:14",
-          "outlet": "The Information"
-        },
-        {
-          "title": "What we know about the hack that hit Google's AI models - Reuters",
-          "summary": "What we know about the hack that hit Google's AI models  Reuters",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTdaVmd4RzI4R0ZPQkZrenJlenlXRllCVndsVmE3ZEVGMEU4MERQTzBJRkZLM280SENmbUctS2FBT1dlRDdqY0JpbmtmLWhDaFZjYjFlcWt3QU8wa2hYVktfdlAzcC1Cb3FpcE5YaHJXRUtLNzVLUUpJQ3FtbDJ0WGtMckJkejUwQVNUXzFkOXdtSlN1QndGV09pdw?oc=5",
-          "publishedAt": "2026-12-31 00:27",
+          "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says - Reuters",
+          "summary": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says  Reuters",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+          "publishedAt": "2026-12-31 12:49",
           "outlet": "Reuters Business (via Google News)"
         },
         {
@@ -42,20 +28,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2026-12-30 19:47",
           "outlet": "BBC Business"
-        },
-        {
-          "title": "AI models are teaching themselves to drive real cars",
-          "summary": "A group of AI researchers recently pulled a few all-nighters in a Toyota Corolla and made a startling discovery: a general-purpose AI model was able to figure out how to drive.Why it matters: The milestone challenges a core assumption of AI skeptics: that today's frontier systems will never be capable of reliably navigating the physical world.This belief has supported billions in specialized AI in",
-          "link": "https://www.axios.com/2026/12/30/ai-language-models-drive-car-test",
-          "publishedAt": "2026-12-30 19:20",
-          "outlet": "Axios"
-        },
-        {
-          "title": "The stories that captured America's attention in 2026",
-          "summary": "Data: Google. Chart: Erin Davis/AxiosThe World Cup dominated America's attention in 2026, according to Axios' annual analysis of Google Trends data.Why it matters: America's attention pendulum swung wildly. Even with a war and midterms, many of the year's biggest search topics were sports and entertainment.Zoom in: The World Cup drew the most search interest of the 66 topics Axios analyzed. \"GTA V",
-          "link": "https://www.axios.com/2026/12/30/google-trends-2026-iran-world-cup-trump-ai",
-          "publishedAt": "2026-12-30 19:00",
-          "outlet": "Axios"
         },
         {
           "title": "Google could match Nvidia's AI chip output in 2027 - digitimes",
@@ -74,27 +46,14 @@
       ]
     },
     {
-      "ticker": "CRCL",
-      "name": "서클 인터넷 그룹",
-      "items": [
-        {
-          "title": "Why is Circle Internet stock rallying today?",
-          "summary": "",
-          "link": "https://www.investing.com/news/stock-market-news/why-is-circle-internet-stock-rallying-today-93CH-5108820",
-          "publishedAt": "2026-12-31 23:39",
-          "outlet": "Investing.com"
-        }
-      ]
-    },
-    {
       "ticker": "CRWD",
       "name": "크라우드스트라이크",
       "items": [
         {
-          "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
-          "summary": "Anthropic's race to keep its powerful AI models out of the wrong hands is raising significant privacy and surveillance concerns and undermining the trust it's built with some of its most loyal customers.Why it matters: AI companies are gaining unprecedented access to their customers' computers right as they face mounting pressure to police who's using their technology and how.Driving the news: Sec",
-          "link": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
-          "publishedAt": "2026-12-30 11:28",
+          "title": "Virginia is the 5th state this month to declare a cyber emergency",
+          "summary": "Virginia Gov. Abigail Spanberger declared a cyber emergency after a series of attacks on state agencies, making it the fifth state this month to invoke emergency powers as AI supercharges hacking around the world.Why it matters: State and federal agencies have found themselves on the front lines of a December surge in cyberattacks that experts warn could foreshadow an even more disruptive 2027.Spa",
+          "link": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia",
+          "publishedAt": "2027-01-01 05:41",
           "outlet": "Axios"
         }
       ]
@@ -117,18 +76,18 @@
       "name": "테슬라",
       "items": [
         {
-          "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute - Reuters",
-          "summary": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute  Reuters",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
-          "publishedAt": "2026-12-31 04:48",
-          "outlet": "Reuters Business (via Google News)"
+          "title": "Tesla’s new Gen 3 Optimus robot can play soccer. Can it work a full shift?",
+          "summary": "",
+          "link": "https://www.investing.com/news/stock-market-news/teslas-new-gen-3-optimus-robot-can-play-soccer-can-it-work-a-full-shift-5109146",
+          "publishedAt": "2027-01-01 06:16",
+          "outlet": "Investing.com"
         },
         {
-          "title": "AI models are teaching themselves to drive real cars",
-          "summary": "A group of AI researchers recently pulled a few all-nighters in a Toyota Corolla and made a startling discovery: a general-purpose AI model was able to figure out how to drive.Why it matters: The milestone challenges a core assumption of AI skeptics: that today's frontier systems will never be capable of reliably navigating the physical world.This belief has supported billions in specialized AI in",
-          "link": "https://www.axios.com/2026/12/30/ai-language-models-drive-car-test",
-          "publishedAt": "2026-12-30 19:20",
-          "outlet": "Axios"
+          "title": "Tesla Finally Shows Optimus Gen 3: Soccer, Sofas, And Sorting Groceries - Forbes",
+          "summary": "Tesla Finally Shows Optimus Gen 3: Soccer, Sofas, And Sorting Groceries  Forbes",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOENuSVotMmNIZGdmc19NazRsc3pxcFNHZ2RkVWNlbkF1WEtIQkItczFza3BRWGZoQUpUdTNZTDhFUHhOcER0RzJnUlFiOWx0Y1hjcS1tWENTMUhTT3hNbER5U2dNczM0bC1rX3JWemhmbTNaN3praFdwNlZGcFdidHVVQnQ5VU55cG56WjZRUHpWbUQ2NTBELWZfRWRWSENhNlMwOUJVUkotSVhIeDQwbDVPYVBPbzZQVzRTdmQycw?oc=5",
+          "publishedAt": "2027-01-01 02:48",
+          "outlet": "Forbes Markets"
         }
       ]
     }
