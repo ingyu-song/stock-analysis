@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 15:38",
+  "updatedAt": "2027-01-01 00:23",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -9,11 +9,11 @@
       "name": "알파벳 A",
       "items": [
         {
-          "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
-          "summary": "",
-          "link": "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249",
-          "publishedAt": "2026-12-31 12:25",
-          "outlet": "Investing.com"
+          "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+          "summary": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consentAt the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough. But the tech giant had something few of its rivals in artificial intelligence had – a captive audience of tens of millions of children and students who already used Google’s",
+          "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+          "publishedAt": "2026-12-31 21:00",
+          "outlet": "The Guardian Business"
         },
         {
           "title": "Predictions 2027: Google Will Buy Instinct - The Information",
@@ -21,6 +21,13 @@
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNamxfVmxsd2duRmUyODNjd0NQREhabkw1S3JLY19XWDFWN1QzNlA1RGFrUGpobms5dm9XOG9Hd2l3djQwRWNPV0V0bFE5N1V6WXhseXp2U1l3MUVmZk9XQ3QwRmZGVlpKVEZEN1lJcnZKb0E2RVVqZ2Q2R1QtOUNBWl9ITDRlNTN5?oc=5",
           "publishedAt": "2026-12-31 01:14",
           "outlet": "The Information"
+        },
+        {
+          "title": "What we know about the hack that hit Google's AI models - Reuters",
+          "summary": "What we know about the hack that hit Google's AI models  Reuters",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTdaVmd4RzI4R0ZPQkZrenJlenlXRllCVndsVmE3ZEVGMEU4MERQTzBJRkZLM280SENmbUctS2FBT1dlRDdqY0JpbmtmLWhDaFZjYjFlcWt3QU8wa2hYVktfdlAzcC1Cb3FpcE5YaHJXRUtLNzVLUUpJQ3FtbDJ0WGtMckJkejUwQVNUXzFkOXdtSlN1QndGV09pdw?oc=5",
+          "publishedAt": "2026-12-31 00:27",
+          "outlet": "Reuters Business (via Google News)"
         },
         {
           "title": "The Google Model Hack Should Spur Better Security, Experts Say - The Information",
@@ -67,15 +74,15 @@
       ]
     },
     {
-      "ticker": "COIN",
-      "name": "코인베이스 글로벌",
+      "ticker": "CRCL",
+      "name": "서클 인터넷 그룹",
       "items": [
         {
-          "title": "It’s ‘Over’—Coinbase CEO Suddenly Flips, Issues Serious Crypto Warning As Bitcoin Braces For 2027 Price Shock - Forbes",
-          "summary": "It’s ‘Over’—Coinbase CEO Suddenly Flips, Issues Serious Crypto Warning As Bitcoin Braces For 2027 Price Shock  Forbes",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUTRSSEFmUzEtMlVob1YxUW5SaDBtVm5rdlVZVDk2QlpPQmxsVy0yRVAyWElzckNfUzBSdXhxOGdlM1VWNF9vdEFkU25qWjlEYU9QTDgzMU13eVRuVVJUTGI3LVRJcXFtTndILURMaXlvOGNlQ0ZSTThnMkJPazF5aHAwTm02dkJ2WFg1aWN0OHJJeVFmVS1kY1JWUXBBWHloRUJiOXlOSDA0X2pTOC1jSG45b2Y4dHNWVDB3UVdaU01NeVFrWmxBNmVSeEtnOVhoMTkxckFUOEtfYXhWZ0ZNVExxNGN0NlMtQWU3MGZjeXBTRVk?oc=5",
-          "publishedAt": "2026-12-30 22:19",
-          "outlet": "Forbes Markets"
+          "title": "Why is Circle Internet stock rallying today?",
+          "summary": "",
+          "link": "https://www.investing.com/news/stock-market-news/why-is-circle-internet-stock-rallying-today-93CH-5108820",
+          "publishedAt": "2026-12-31 23:39",
+          "outlet": "Investing.com"
         }
       ]
     },
