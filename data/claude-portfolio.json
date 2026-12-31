@@ -11,9 +11,9 @@
       "shares": 18,
       "avgCost": 503.80999755859375,
       "firstBought": "2026-08-12",
-      "lastPrice": 465.1099853515625,
+      "lastPrice": 462.1700134277344,
       "lastPriceDate": "2026-12-31",
-      "marketValueKRW": 11167216.33069336
+      "marketValueKRW": 11073085.134713745
     },
     {
       "ticker": "005930.KS",
@@ -33,9 +33,9 @@
       "shares": 32,
       "avgCost": 77.82937431335449,
       "firstBought": "2026-08-12",
-      "lastPrice": 61.720001220703125,
+      "lastPrice": 61.63999938964844,
       "lastPriceDate": "2026-12-31",
-      "marketValueKRW": 2023547.0224218748
+      "marketValueKRW": 2016979.1288281248
     },
     {
       "ticker": "NFLX",
@@ -44,9 +44,9 @@
       "shares": 48,
       "avgCost": 57.97999954223633,
       "firstBought": "2026-12-07",
-      "lastPrice": 62.654998779296875,
+      "lastPrice": 62.279998779296875,
       "lastPriceDate": "2026-12-31",
-      "marketValueKRW": 4011563.989042969
+      "marketValueKRW": 3979094.034008789
     },
     {
       "ticker": "GOOGL",
@@ -55,9 +55,9 @@
       "shares": 10,
       "avgCost": 285.3900146484375,
       "firstBought": "2026-12-07",
-      "lastPrice": 283.92999267578125,
+      "lastPrice": 282.04998779296875,
       "lastPriceDate": "2026-12-31",
-      "marketValueKRW": 3787285.386303711
+      "marketValueKRW": 3754226.3625183105
     },
     {
       "ticker": "JPM",
@@ -66,9 +66,9 @@
       "shares": 6,
       "avgCost": 317.8500061035156,
       "firstBought": "2026-12-07",
-      "lastPrice": 310.6300048828125,
+      "lastPrice": 308.2200012207031,
       "lastPriceDate": "2026-12-31",
-      "marketValueKRW": 2486058.9054785157
+      "marketValueKRW": 2461537.395748901
     },
     {
       "ticker": "105560.KS",
@@ -910,12 +910,12 @@
     },
     {
       "date": "2026-12-31",
-      "totalValue": 37084219.42351073,
+      "totalValue": 36893469.84538816,
       "cash": 5267747.789570294,
-      "equityValue": 31816471.633940432
+      "equityValue": 31625722.05581787
     }
   ],
-  "lastUpdated": "2026-12-31T00:14:45.681588+09:00",
+  "lastUpdated": "2026-12-31T11:52:46.995121+09:00",
   "cashFlows": [
     {
       "date": "2026-09-28",
