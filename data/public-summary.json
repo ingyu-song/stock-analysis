@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-31 11:52",
+  "updatedAt": "2027-01-01 11:59",
   "currency": "KRW",
-  "cashPct": 39.78,
-  "dailyPct": -0.11,
+  "cashPct": 39.77,
+  "dailyPct": 0.03,
   "positionsCount": 13,
-  "fxUSD": 1331.05,
-  "fxEUR": 1409.5
+  "fxUSD": 1330.31,
+  "fxEUR": 1401.7
 }
