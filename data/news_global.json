@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 06:54",
+  "updatedAt": "2027-01-01 11:48",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -8,13 +8,6 @@
       "ticker": "GOOGL",
       "name": "알파벳 A",
       "items": [
-        {
-          "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says - Reuters",
-          "summary": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says  Reuters",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
-          "publishedAt": "2026-12-31 12:49",
-          "outlet": "Reuters Business (via Google News)"
-        },
         {
           "title": "The Google Model Hack Should Spur Better Security, Experts Say - The Information",
           "summary": "The Google Model Hack Should Spur Better Security, Experts Say  The Information",
@@ -72,16 +65,22 @@
       ]
     },
     {
+      "ticker": "SONY",
+      "name": "소니",
+      "items": [
+        {
+          "title": "Samsung takes on Sony with new 200MP image sensor - digitimes",
+          "summary": "Samsung takes on Sony with new 200MP image sensor  digitimes",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX2F1Zm9mSHEtVzE2Y2FNekhXc1o5YzZfSTgtNFhkX01tYmoxVFJEclo5dWlqWFNLLWlVZVNLTy05Z0dtSVJVWTJTZmpQaEZnWXZjUHJrcUkxanFvanhFSUZ2bE02cWFkai0tOHNEQWN6OVlzRTBoLWtRdjNpOXV2LWcySXVxY253QTNXTE1rTl9SUQ?oc=5",
+          "publishedAt": "2026-12-29 11:57",
+          "outlet": "DigiTimes"
+        }
+      ]
+    },
+    {
       "ticker": "TSLA",
       "name": "테슬라",
       "items": [
-        {
-          "title": "Tesla’s new Gen 3 Optimus robot can play soccer. Can it work a full shift?",
-          "summary": "",
-          "link": "https://www.investing.com/news/stock-market-news/teslas-new-gen-3-optimus-robot-can-play-soccer-can-it-work-a-full-shift-5109146",
-          "publishedAt": "2027-01-01 06:16",
-          "outlet": "Investing.com"
-        },
         {
           "title": "Tesla Finally Shows Optimus Gen 3: Soccer, Sofas, And Sorting Groceries - Forbes",
           "summary": "Tesla Finally Shows Optimus Gen 3: Soccer, Sofas, And Sorting Groceries  Forbes",
