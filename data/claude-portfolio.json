@@ -12,8 +12,8 @@
       "avgCost": 503.80999755859375,
       "firstBought": "2026-08-12",
       "lastPrice": 457.30999755859375,
-      "lastPriceDate": "2027-01-01",
-      "marketValueKRW": 5460830.343812987
+      "lastPriceDate": "2027-01-02",
+      "marketValueKRW": 5460830.142846679
     },
     {
       "ticker": "005930.KS",
@@ -23,7 +23,7 @@
       "avgCost": 255500.0,
       "firstBought": "2026-08-12",
       "lastPrice": 176100.0,
-      "lastPriceDate": "2027-01-01",
+      "lastPriceDate": "2027-01-02",
       "marketValueKRW": 5635200.0
     },
     {
@@ -34,8 +34,8 @@
       "avgCost": 77.82937431335449,
       "firstBought": "2026-08-12",
       "lastPrice": 61.630001068115234,
-      "lastPriceDate": "2027-01-01",
-      "marketValueKRW": 2006416.444343701
+      "lastPriceDate": "2027-01-02",
+      "marketValueKRW": 2006416.4539733888
     },
     {
       "ticker": "NFLX",
@@ -45,8 +45,8 @@
       "avgCost": 57.97999954223633,
       "firstBought": "2026-12-07",
       "lastPrice": 62.34000015258789,
-      "lastPriceDate": "2027-01-01",
-      "marketValueKRW": 3970210.331827149
+      "lastPriceDate": "2027-01-02",
+      "marketValueKRW": 3970210.185717773
     },
     {
       "ticker": "GOOGL",
@@ -56,8 +56,8 @@
       "avgCost": 285.3900146484375,
       "firstBought": "2026-12-07",
       "lastPrice": 281.25,
-      "lastPriceDate": "2027-01-01",
-      "marketValueKRW": 3731625.1373291016
+      "lastPriceDate": "2027-01-02",
+      "marketValueKRW": 3731625.0
     },
     {
       "ticker": "JPM",
@@ -67,8 +67,8 @@
       "avgCost": 317.8500061035156,
       "firstBought": "2026-12-07",
       "lastPrice": 305.2900085449219,
-      "lastPriceDate": "2027-01-01",
-      "marketValueKRW": 2430352.7894648463
+      "lastPriceDate": "2027-01-02",
+      "marketValueKRW": 2430352.700024414
     },
     {
       "ticker": "105560.KS",
@@ -78,7 +78,7 @@
       "avgCost": 146629.03225806452,
       "firstBought": "2026-12-07",
       "lastPrice": 142400.0,
-      "lastPriceDate": "2027-01-01",
+      "lastPriceDate": "2027-01-02",
       "marketValueKRW": 4414400.0
     },
     {
@@ -89,8 +89,8 @@
       "avgCost": 1326.72998046875,
       "firstBought": "2027-01-01",
       "lastPrice": 1326.72998046875,
-      "lastPriceDate": "2027-01-01",
-      "marketValueKRW": 3520610.8057353497
+      "lastPriceDate": "2027-01-02",
+      "marketValueKRW": 3520610.676171875
     },
     {
       "ticker": "META",
@@ -100,8 +100,8 @@
       "avgCost": 703.1300048828125,
       "firstBought": "2027-01-01",
       "lastPrice": 703.1300048828125,
-      "lastPriceDate": "2027-01-01",
-      "marketValueKRW": 2798738.774433106
+      "lastPriceDate": "2027-01-02",
+      "marketValueKRW": 2798738.6714355466
     }
   ],
   "decisions": [
@@ -1058,9 +1058,15 @@
       "totalValue": 36668813,
       "cash": 2700429,
       "equityValue": 33968385
+    },
+    {
+      "date": "2027-01-02",
+      "totalValue": 36668812.3833845,
+      "cash": 2700428.5532148257,
+      "equityValue": 33968383.83016968
     }
   ],
-  "lastUpdated": "2027-01-01T06:45:17.458111+00:00",
+  "lastUpdated": "2027-01-02T11:47:27.716299+09:00",
   "cashFlows": [
     {
       "date": "2026-09-28",
