@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 16:49",
+  "updatedAt": "2027-01-03 00:25",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -22,11 +22,11 @@
       "name": "알파벳 A",
       "items": [
         {
-          "title": "India Delays Payments Cap for Walmart’s PhonePe, Google Pay - Bloomberg.com",
-          "summary": "India Delays Payments Cap for Walmart’s PhonePe, Google Pay  Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSXJpN01lRzFqeWRhNWVHR2xUQTNOdjR5VHpfejBlV1BaLVlOVkY4TXVxNlhRUHJLSmhIQ0FiNlY5Ujc3eGZPQUxLNTA2UEpHeVlKTjdIZ0I1MUotZ3h0MjJJMzhLNkZncnBjVnNYRWlNb3pMTlJMQmNzbFFfQXJKODlxX2tUNThXQlFlVjhLUWJGSVdfWWhHY3hNa0ktU2V5bjdUVklEWW14WHFvUEE?oc=5",
-          "publishedAt": "2027-01-01 16:59",
-          "outlet": "Bloomberg (via Google News)"
+          "title": "Android Circuit: Galaxy S27 Ultra Leaks, Firefox Browser’s Success, Google Removes Gemini AI Features - Forbes",
+          "summary": "Android Circuit: Galaxy S27 Ultra Leaks, Firefox Browser’s Success, Google Removes Gemini AI Features  Forbes",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON09Dai1NTFhwLXpCX0FDVTAtMm9lRVhlSF9jSEY5TkxDNzExSGhtMzhVU3licnpwSE1BQnQ1U0oxZzd2SFhqX2VYcDQ4YjVpX0NXc3hpZjdOc0JHY2w4TWM2SEgwWTFWVDY0NzNBU09UZ0tHT1g3b1k2Y1RxYmFsZW0xYVI0bVVQeU5zaC1ZUXJESEFGOE1oTkJWYnp4SU9yY1NGd2ZJYjRQU3BCNVlEYVR0ZWZxaV9waTZRaklHZVVaa1VxbUhNYlg0VU85VnVQcEZRZGV6ODJRQQ?oc=5",
+          "publishedAt": "2027-01-02 08:15",
+          "outlet": "Forbes Markets"
         },
         {
           "title": "Predictions 2027: Google Will Buy Instinct - The Information",
@@ -34,27 +34,6 @@
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNamxfVmxsd2duRmUyODNjd0NQREhabkw1S3JLY19XWDFWN1QzNlA1RGFrUGpobms5dm9XOG9Hd2l3djQwRWNPV0V0bFE5N1V6WXhseXp2U1l3MUVmZk9XQ3QwRmZGVlpKVEZEN1lJcnZKb0E2RVVqZ2Q2R1QtOUNBWl9ITDRlNTN5?oc=5",
           "publishedAt": "2026-12-31 01:14",
           "outlet": "The Information"
-        },
-        {
-          "title": "The Google Model Hack Should Spur Better Security, Experts Say - The Information",
-          "summary": "The Google Model Hack Should Spur Better Security, Experts Say  The Information",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaFVNTXlfd0Fsem94ZTIyLUk1S2QtS3JaX2lCSTNLT0J0aDF5VThyVXh5a0FzelJrVnY1ekpFdnR5Um8weTZvU1J2enMzalh0TExnNkJWd2I0X2Q3SXVabEpmdjRMdlkwbG5MUE1oMXJrdUNoOEVVM2VNbEpuZHR6SmJVdTJqcktERGpsZW1LejNFYnVWMG03SnQ2Z21xX3I5N0NlNTNR?oc=5",
-          "publishedAt": "2026-12-31 00:01",
-          "outlet": "The Information"
-        },
-        {
-          "title": "Google says cutting-edge AI code stolen in Christmas hack",
-          "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-          "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-30 19:47",
-          "outlet": "BBC Business"
-        },
-        {
-          "title": "Google could match Nvidia's AI chip output in 2027 - digitimes",
-          "summary": "Google could match Nvidia's AI chip output in 2027  digitimes",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQjljemh1S0c4UThrTGxsYWo4RWZmcWl6amtTUV9SQWNPQ2F0SjZldE43VkVGdWlEUVB3SVVDUnVqUlQ5WUpTVnpMbHFPb05BNFpYS2FvOXp5TV9yM1lZaGNSUTB4RDdla0hVYTdvcjRWRGQtTDdUeFhaYWZhQzFjZ0FoQjB2MTBTai1yUTc2NzM2dw?oc=5",
-          "publishedAt": "2026-12-30 17:06",
-          "outlet": "DigiTimes"
         }
       ]
     },
@@ -68,13 +47,26 @@
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ3pTT1BBb1E0RFlpbzBsVEZ5Z1dYMUxKNldBTmgyM1BMQjJCN01mcUZ3MTduUnhRSzZUN3E2VnV5ZjY4dFZzcGpMSHlYT3l2NFhXOGR4ME5QMFNFei10dWRrMk85ZGdwcGhBSVZWT0VZVWctaXhHVFJOYXU4YlU0VENR?oc=5",
           "publishedAt": "2026-12-31 11:12",
           "outlet": "DigiTimes"
+        }
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "name": "테슬라",
+      "items": [
+        {
+          "title": "Tesla beats quarterly delivery estimates as Europe recovery fuels growth",
+          "summary": "",
+          "link": "https://www.investing.com/news/stock-market-news/tesla-beats-quarterly-delivery-estimates-5109759",
+          "publishedAt": "2027-01-03 00:00",
+          "outlet": "Investing.com"
         },
         {
-          "title": "Intel CEO Talks Up a Startup Acquisition That Could Help Its CPU Slump - The Information",
-          "summary": "Intel CEO Talks Up a Startup Acquisition That Could Help Its CPU Slump  The Information",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM3J2d3RHbkFKekt2and0Wmw2cTgwLWhZOTdpVnBRdEw3SDF0Nk9xajhxU2phVHhsS2QwaHZVZ1dKTzZlczRXUmR6Qjl0RklkR1BKdDEtUHRkR0hHa0xSNU9NZjFNRG1aVjl3M1ZUc3BMbXo2Sm5EZ2JxRG01VGdMVlp6SDdpWGJOSTB4NUNHVVNSWFdZ?oc=5",
-          "publishedAt": "2026-12-30 23:01",
-          "outlet": "The Information"
+          "title": "Tesla posts record sales but fails to reclaim EV crown from BYD",
+          "summary": "US carmaker delivered 1.84mn fully electric cars in 2026, with sales boosted by rising fuel prices",
+          "link": "https://www.ft.com/content/1aff7b05-fdfb-4e57-bd17-b3e7ee918444?syn-25a6b1a6=1",
+          "publishedAt": "2027-01-02 23:57",
+          "outlet": "Financial Times"
         }
       ]
     }
