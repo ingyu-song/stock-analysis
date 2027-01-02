@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 03:56",
+  "updatedAt": "2027-01-02 09:47",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
@@ -8,6 +8,13 @@
       "ticker": "GOOGL",
       "name": "알파벳 A",
       "items": [
+        {
+          "title": "Predictions 2027: Google Will Buy Instinct - The Information",
+          "summary": "Predictions 2027: Google Will Buy Instinct  The Information",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNamxfVmxsd2duRmUyODNjd0NQREhabkw1S3JLY19XWDFWN1QzNlA1RGFrUGpobms5dm9XOG9Hd2l3djQwRWNPV0V0bFE5N1V6WXhseXp2U1l3MUVmZk9XQ3QwRmZGVlpKVEZEN1lJcnZKb0E2RVVqZ2Q2R1QtOUNBWl9ITDRlNTN5?oc=5",
+          "publishedAt": "2026-12-31 01:14",
+          "outlet": "The Information"
+        },
         {
           "title": "The Google Model Hack Should Spur Better Security, Experts Say - The Information",
           "summary": "The Google Model Hack Should Spur Better Security, Experts Say  The Information",
