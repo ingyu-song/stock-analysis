@@ -1,13 +1,33 @@
 {
-  "updatedAt": "2027-01-02 09:47",
+  "updatedAt": "2027-01-02 16:49",
   "windowDays": 5,
   "source": "글로벌 매체 RSS",
   "sourceCount": 18,
   "coverage": [
     {
+      "ticker": "AAPL",
+      "name": "애플",
+      "items": [
+        {
+          "title": "Apple reportedly accepts Samsung memory price increase of about 30%, Sigmaintell says - digitimes",
+          "summary": "Apple reportedly accepts Samsung memory price increase of about 30%, Sigmaintell says  digitimes",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVWpDNmNxRTJvOHdXek9wOXhoaDNiMVJuaTQ4T3M4RlFVNEZ6NUs0LXpTNVQ0LWczcTY0b1ZxOG01ekd3cE5VQjhDZlN4WmNCMnBjX1hPenBoMGFUV3o2RXRPdWRrQjJiaFJURkwxUlVEMzR5WFBPbzRqaHZ1eUQzajcydmZWWXd3ME4wTlNuRGU?oc=5",
+          "publishedAt": "2027-01-01 17:41",
+          "outlet": "DigiTimes"
+        }
+      ]
+    },
+    {
       "ticker": "GOOGL",
       "name": "알파벳 A",
       "items": [
+        {
+          "title": "India Delays Payments Cap for Walmart’s PhonePe, Google Pay - Bloomberg.com",
+          "summary": "India Delays Payments Cap for Walmart’s PhonePe, Google Pay  Bloomberg.com",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSXJpN01lRzFqeWRhNWVHR2xUQTNOdjR5VHpfejBlV1BaLVlOVkY4TXVxNlhRUHJLSmhIQ0FiNlY5Ujc3eGZPQUxLNTA2UEpHeVlKTjdIZ0I1MUotZ3h0MjJJMzhLNkZncnBjVnNYRWlNb3pMTlJMQmNzbFFfQXJKODlxX2tUNThXQlFlVjhLUWJGSVdfWWhHY3hNa0ktU2V5bjdUVklEWW14WHFvUEE?oc=5",
+          "publishedAt": "2027-01-01 16:59",
+          "outlet": "Bloomberg (via Google News)"
+        },
         {
           "title": "Predictions 2027: Google Will Buy Instinct - The Information",
           "summary": "Predictions 2027: Google Will Buy Instinct  The Information",
@@ -35,19 +55,6 @@
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQjljemh1S0c4UThrTGxsYWo4RWZmcWl6amtTUV9SQWNPQ2F0SjZldE43VkVGdWlEUVB3SVVDUnVqUlQ5WUpTVnpMbHFPb05BNFpYS2FvOXp5TV9yM1lZaGNSUTB4RDdla0hVYTdvcjRWRGQtTDdUeFhaYWZhQzFjZ0FoQjB2MTBTai1yUTc2NzM2dw?oc=5",
           "publishedAt": "2026-12-30 17:06",
           "outlet": "DigiTimes"
-        }
-      ]
-    },
-    {
-      "ticker": "CRWD",
-      "name": "크라우드스트라이크",
-      "items": [
-        {
-          "title": "Virginia is the 5th state this month to declare a cyber emergency",
-          "summary": "Virginia Gov. Abigail Spanberger declared a cyber emergency after a series of attacks on state agencies, making it the fifth state this month to invoke emergency powers as AI supercharges hacking around the world.Why it matters: State and federal agencies have found themselves on the front lines of a December surge in cyberattacks that experts warn could foreshadow an even more disruptive 2027.Spa",
-          "link": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia",
-          "publishedAt": "2027-01-01 05:41",
-          "outlet": "Axios"
         }
       ]
     },
